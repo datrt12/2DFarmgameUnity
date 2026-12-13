@@ -1,0 +1,445 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 543cc770730349349980b722fcbd828c, type: 3}
+  m_Name: FishingDatabase
+  m_EditorClassIdentifier: Assembly-CSharp::FarmGame.Fishing.FishingDatabase
+  entries:
+  - fishId: fish_carp
+    displayName: "C\xE1 ch\xE9p"
+    item: {fileID: 11400000, guid: 1c6856e2433c9df44b319d44fb162ff9, type: 2}
+    rarity: 0
+    behavior: 0
+    difficulty: 15
+    minSizeCm: 25
+    maxSizeCm: 85
+    spring: 1
+    summer: 1
+    autumn: 1
+    winter: 1
+    requireRain: 0
+    minHour: 0
+    maxHour: 24
+    weight: 3
+    skipMinigame: 0
+  - fishId: fish_sunfish
+    displayName: "C\xE1 th\xE1i d\u01B0\u01A1ng"
+    item: {fileID: 11400000, guid: 3d10109c17afea34aae657c8d97c3572, type: 2}
+    rarity: 0
+    behavior: 1
+    difficulty: 25
+    minSizeCm: 15
+    maxSizeCm: 38
+    spring: 1
+    summer: 1
+    autumn: 0
+    winter: 0
+    requireRain: 0
+    minHour: 6
+    maxHour: 19
+    weight: 2.6
+    skipMinigame: 0
+  - fishId: fish_chub
+    displayName: "C\xE1 chub"
+    item: {fileID: 11400000, guid: 8a8e5c39e973f454ba0c2467bc6f88c6, type: 2}
+    rarity: 0
+    behavior: 4
+    difficulty: 30
+    minSizeCm: 20
+    maxSizeCm: 48
+    spring: 1
+    summer: 1
+    autumn: 1
+    winter: 1
+    requireRain: 0
+    minHour: 0
+    maxHour: 24
+    weight: 2.2
+    skipMinigame: 0
+  - fishId: fish_bream
+    displayName: "C\xE1 v\u1EC1n"
+    item: {fileID: 11400000, guid: e15e59bb92a3e0542b0ce59e24a796af, type: 2}
+    rarity: 0
+    behavior: 0
+    difficulty: 30
+    minSizeCm: 25
+    maxSizeCm: 60
+    spring: 1
+    summer: 1
+    autumn: 1
+    winter: 1
+    requireRain: 0
+    minHour: 18
+    maxHour: 24
+    weight: 2.4
+    skipMinigame: 0
+  - fishId: fish_perch
+    displayName: "C\xE1 r\xF4"
+    item: {fileID: 11400000, guid: 040aeb3be7df82b46acc26b76a408554, type: 2}
+    rarity: 0
+    behavior: 4
+    difficulty: 32
+    minSizeCm: 22
+    maxSizeCm: 50
+    spring: 0
+    summer: 0
+    autumn: 1
+    winter: 1
+    requireRain: 0
+    minHour: 0
+    maxHour: 24
+    weight: 2.4
+    skipMinigame: 0
+  - fishId: fish_smallmouth_bass
+    displayName: "C\xE1 v\u01B0\u1EE3c nh\u1ECF"
+    item: {fileID: 11400000, guid: 4a1381e025ce250439cc3daad63e0849, type: 2}
+    rarity: 0
+    behavior: 1
+    difficulty: 28
+    minSizeCm: 24
+    maxSizeCm: 58
+    spring: 1
+    summer: 0
+    autumn: 1
+    winter: 0
+    requireRain: 0
+    minHour: 0
+    maxHour: 24
+    weight: 2.3
+    skipMinigame: 0
+  - fishId: fish_largemouth_bass
+    displayName: "C\xE1 v\u01B0\u1EE3c l\u1EDBn"
+    item: {fileID: 11400000, guid: 8916a3ded7eb7484fb7ca4cf625aff43, type: 2}
+    rarity: 1
+    behavior: 1
+    difficulty: 45
+    minSizeCm: 28
+    maxSizeCm: 75
+    spring: 1
+    summer: 1
+    autumn: 1
+    winter: 1
+    requireRain: 0
+    minHour: 6
+    maxHour: 19
+    weight: 1.5
+    skipMinigame: 0
+  - fishId: fish_rainbow_trout
+    displayName: "C\xE1 h\u1ED3i v\xE2n"
+    item: {fileID: 11400000, guid: 7bb3561b16ab12a448998d93e4cd8797, type: 2}
+    rarity: 1
+    behavior: 1
+    difficulty: 42
+    minSizeCm: 25
+    maxSizeCm: 62
+    spring: 0
+    summer: 1
+    autumn: 0
+    winter: 0
+    requireRain: 0
+    minHour: 6
+    maxHour: 19
+    weight: 1.8
+    skipMinigame: 0
+  - fishId: fish_salmon
+    displayName: "C\xE1 h\u1ED3i"
+    item: {fileID: 11400000, guid: ffaeda94033b99c478fe44d0cb0a9b29, type: 2}
+    rarity: 1
+    behavior: 1
+    difficulty: 46
+    minSizeCm: 45
+    maxSizeCm: 105
+    spring: 0
+    summer: 0
+    autumn: 1
+    winter: 0
+    requireRain: 0
+    minHour: 6
+    maxHour: 19
+    weight: 1.8
+    skipMinigame: 0
+  - fishId: fish_pike
+    displayName: "C\xE1 ch\xF3"
+    item: {fileID: 11400000, guid: e5967670a12496f4b9ee44f69451ad60, type: 2}
+    rarity: 1
+    behavior: 4
+    difficulty: 55
+    minSizeCm: 40
+    maxSizeCm: 120
+    spring: 0
+    summer: 1
+    autumn: 0
+    winter: 1
+    requireRain: 0
+    minHour: 0
+    maxHour: 24
+    weight: 1.4
+    skipMinigame: 0
+  - fishId: fish_tuna
+    displayName: "C\xE1 ng\u1EEB"
+    item: {fileID: 11400000, guid: 8a2645435ebeeb445be324f75428df73, type: 2}
+    rarity: 1
+    behavior: 0
+    difficulty: 52
+    minSizeCm: 50
+    maxSizeCm: 140
+    spring: 0
+    summer: 1
+    autumn: 0
+    winter: 1
+    requireRain: 0
+    minHour: 6
+    maxHour: 19
+    weight: 1.3
+    skipMinigame: 0
+  - fishId: fish_catfish
+    displayName: "C\xE1 tr\xEA"
+    item: {fileID: 11400000, guid: 37cad2f4009405748843a9ee241ea81d, type: 2}
+    rarity: 2
+    behavior: 1
+    difficulty: 66
+    minSizeCm: 40
+    maxSizeCm: 125
+    spring: 1
+    summer: 0
+    autumn: 1
+    winter: 0
+    requireRain: 1
+    minHour: 6
+    maxHour: 24
+    weight: 1.1
+    skipMinigame: 0
+  - fishId: fish_walleye
+    displayName: "C\xE1 Walleye"
+    item: {fileID: 11400000, guid: d495f6bc5d3258846abf93d3abf88620, type: 2}
+    rarity: 2
+    behavior: 0
+    difficulty: 45
+    minSizeCm: 30
+    maxSizeCm: 82
+    spring: 0
+    summer: 0
+    autumn: 1
+    winter: 0
+    requireRain: 1
+    minHour: 12
+    maxHour: 24
+    weight: 1.2
+    skipMinigame: 0
+  - fishId: fish_sturgeon
+    displayName: "C\xE1 t\u1EA7m"
+    item: {fileID: 11400000, guid: 3953976323ae74b4c93193ce46e1a618, type: 2}
+    rarity: 2
+    behavior: 1
+    difficulty: 70
+    minSizeCm: 55
+    maxSizeCm: 150
+    spring: 0
+    summer: 1
+    autumn: 0
+    winter: 1
+    requireRain: 0
+    minHour: 6
+    maxHour: 19
+    weight: 0.75
+    skipMinigame: 0
+  - fishId: fish_tiger_trout
+    displayName: "C\xE1 h\u1ED3i h\u1ED5"
+    item: {fileID: 11400000, guid: d50a2c86c3ffb264b81097a18526e05e, type: 2}
+    rarity: 2
+    behavior: 4
+    difficulty: 58
+    minSizeCm: 25
+    maxSizeCm: 60
+    spring: 0
+    summer: 0
+    autumn: 1
+    winter: 1
+    requireRain: 0
+    minHour: 6
+    maxHour: 20
+    weight: 0.9
+    skipMinigame: 0
+  - fishId: fish_pufferfish
+    displayName: "C\xE1 n\xF3c"
+    item: {fileID: 11400000, guid: 2d55e86e5c8236345b3d41d83cbd311e, type: 2}
+    rarity: 2
+    behavior: 3
+    difficulty: 72
+    minSizeCm: 18
+    maxSizeCm: 55
+    spring: 0
+    summer: 1
+    autumn: 0
+    winter: 0
+    requireRain: 0
+    minHour: 12
+    maxHour: 16
+    weight: 0.85
+    skipMinigame: 0
+  - fishId: fish_legend
+    displayName: "C\xE1 Huy\u1EC1n Tho\u1EA1i"
+    item: {fileID: 11400000, guid: 43d8f69176afee04abcce484eb750815, type: 2}
+    rarity: 3
+    behavior: 4
+    difficulty: 82
+    minSizeCm: 95
+    maxSizeCm: 145
+    spring: 1
+    summer: 1
+    autumn: 1
+    winter: 1
+    requireRain: 0
+    minHour: 0
+    maxHour: 24
+    weight: 0.18
+    skipMinigame: 0
+  - fishId: seafood_oyster
+    displayName: "H\xE0u t\u01B0\u01A1i"
+    item: {fileID: 11400000, guid: 02eb016e917b7a04592127ea4068ab09, type: 2}
+    rarity: 4
+    behavior: 0
+    difficulty: 22
+    minSizeCm: 8
+    maxSizeCm: 18
+    spring: 1
+    summer: 1
+    autumn: 1
+    winter: 1
+    requireRain: 0
+    minHour: 0
+    maxHour: 24
+    weight: 1.4
+    skipMinigame: 0
+  - fishId: seafood_shrimp
+    displayName: "T\xF4m t\u01B0\u01A1i"
+    item: {fileID: 11400000, guid: 68c0a95366520e04fbe30f56d2aabbb5, type: 2}
+    rarity: 4
+    behavior: 0
+    difficulty: 28
+    minSizeCm: 10
+    maxSizeCm: 22
+    spring: 1
+    summer: 1
+    autumn: 1
+    winter: 1
+    requireRain: 0
+    minHour: 0
+    maxHour: 24
+    weight: 1.3
+    skipMinigame: 0
+  - fishId: seafood_crab
+    displayName: Cua
+    item: {fileID: 11400000, guid: e94df8424d59a8142804fd591bef70e5, type: 2}
+    rarity: 4
+    behavior: 2
+    difficulty: 38
+    minSizeCm: 12
+    maxSizeCm: 28
+    spring: 1
+    summer: 1
+    autumn: 1
+    winter: 1
+    requireRain: 0
+    minHour: 0
+    maxHour: 24
+    weight: 1
+    skipMinigame: 0
+  - fishId: seafood_lobster
+    displayName: "T\xF4m h\xF9m"
+    item: {fileID: 11400000, guid: 68950fcf6399aa7469b9b6d811acd756, type: 2}
+    rarity: 4
+    behavior: 1
+    difficulty: 56
+    minSizeCm: 25
+    maxSizeCm: 55
+    spring: 1
+    summer: 1
+    autumn: 1
+    winter: 1
+    requireRain: 0
+    minHour: 0
+    maxHour: 24
+    weight: 0.65
+    skipMinigame: 0
+  - fishId: seafood_squid
+    displayName: "M\u1EF1c \u1ED1ng"
+    item: {fileID: 11400000, guid: c1a9096e8e0061a4899a00afd22d201d, type: 2}
+    rarity: 4
+    behavior: 2
+    difficulty: 60
+    minSizeCm: 25
+    maxSizeCm: 80
+    spring: 0
+    summer: 0
+    autumn: 1
+    winter: 1
+    requireRain: 0
+    minHour: 18
+    maxHour: 24
+    weight: 0.9
+    skipMinigame: 0
+  - fishId: fish_seaweed
+    displayName: "Rong bi\u1EC3n"
+    item: {fileID: 11400000, guid: db2ae3c11c9cd9e4695c7038f5875874, type: 2}
+    rarity: 5
+    behavior: 0
+    difficulty: 10
+    minSizeCm: 10
+    maxSizeCm: 25
+    spring: 1
+    summer: 1
+    autumn: 1
+    winter: 1
+    requireRain: 0
+    minHour: 0
+    maxHour: 24
+    weight: 0.65
+    skipMinigame: 1
+  - fishId: fish_green_algae
+    displayName: "T\u1EA3o xanh"
+    item: {fileID: 11400000, guid: d687852d88f468346880d190b424f4ff, type: 2}
+    rarity: 5
+    behavior: 0
+    difficulty: 10
+    minSizeCm: 8
+    maxSizeCm: 20
+    spring: 1
+    summer: 1
+    autumn: 1
+    winter: 1
+    requireRain: 0
+    minHour: 0
+    maxHour: 24
+    weight: 0.65
+    skipMinigame: 1
+  bambooBarFrame: {fileID: 21300000, guid: a826cb90bf1660e459e35989fa2c11cd, type: 3}
+  greenCatchBar: {fileID: 21300000, guid: 8c23ff8db901b1b40b567f301dffa5f6, type: 3}
+  fishIcon: {fileID: 21300000, guid: 41a1ee841c0826f4986973f4e8daeda2, type: 3}
+  rareFishIcon: {fileID: 21300000, guid: 720b0f2a58d59794a8dae5689f9d3ecd, type: 3}
+  bobberSprite: {fileID: 21300000, guid: 3fee6a4bedfeead43865928f49ead935, type: 3}
+  treasureChestSprite: {fileID: 21300000, guid: 3fb1d8ab41c18d24db5a8fc84c909802, type: 3}
+  hitBannerSprite: {fileID: 21300000, guid: 732f1355c74c28e43a83c217c83d830e, type: 3}
+  maniaDatabase: {fileID: 11400000, guid: d92a0dd5b42727948b55ae6e0825c98c, type: 2}
+  castClip: {fileID: 8300000, guid: f7bc8661097f87f4cb600a95f8deef74, type: 3}
+  splashClip: {fileID: 8300000, guid: 3a949596d15a7ec44855029b3e8f69a8, type: 3}
+  biteClip: {fileID: 8300000, guid: cfbe26fa459d1904f85bd420096b34a7, type: 3}
+  catchSuccessClip: {fileID: 8300000, guid: f69200fe62d5de94f93bccfedf8a1d1f, type: 3}
+  escapeClip: {fileID: 8300000, guid: a19880acafcea194d9b308125863aa16, type: 3}
+  castStaminaCost: 4
+  minCastDistance: 1.4
+  maxCastDistance: 5.4
+  minBiteWaitSeconds: 1.6
+  maxBiteWaitSeconds: 4.2
+  biteReactionWindow: 1.45
+  baseTreasureChance: 0.16
+  treasureGoldMin: 60
+  treasureGoldMax: 180

@@ -1,0 +1,83 @@
+PASS: 82 checks
+Midnight rollover 0
+Midnight rollover 1
+Midnight rollover 2
+Midnight rollover 3
+Midnight rollover 4
+Midnight rollover 5
+Gregorian century rules
+01/03/2026 is Sunday
+01/06/2026 is Monday
+Season transition month 1
+Season transition month 4
+Season transition month 7
+Season transition month 10
+Fractional frames advance exactly one minute
+Import preserves subminute fraction
+Configurable speed
+Explicit pause stops clock and growth
+Scaled gameplay pause
+Browsing month does not change clock
+April grid starts Wednesday with reusable cells
+Today returns to March Sunday
+Navigation reuses all cells
+HUD refreshes immediately after import
+Load preserves viewed month
+Calendar Today follows imported date
+All dates and rows match 01/2026
+All dates and rows match 02/2026
+All dates and rows match 03/2026
+All dates and rows match 04/2026
+All dates and rows match 05/2026
+All dates and rows match 06/2026
+All dates and rows match 07/2026
+All dates and rows match 08/2026
+All dates and rows match 09/2026
+All dates and rows match 10/2026
+All dates and rows match 11/2026
+All dates and rows match 12/2026
+All dates and rows match 01/2027
+All dates and rows match 02/2027
+All dates and rows match 03/2027
+All dates and rows match 04/2027
+All dates and rows match 05/2027
+All dates and rows match 06/2027
+All dates and rows match 07/2027
+All dates and rows match 08/2027
+All dates and rows match 09/2027
+All dates and rows match 10/2027
+All dates and rows match 11/2027
+All dates and rows match 12/2027
+All dates and rows match 01/2028
+All dates and rows match 02/2028
+All dates and rows match 03/2028
+All dates and rows match 04/2028
+All dates and rows match 05/2028
+All dates and rows match 06/2028
+All dates and rows match 07/2028
+All dates and rows match 08/2028
+All dates and rows match 09/2028
+All dates and rows match 10/2028
+All dates and rows match 11/2028
+All dates and rows match 12/2028
+All dates and rows match 01/2029
+All dates and rows match 02/2029
+All dates and rows match 03/2029
+All dates and rows match 04/2029
+All dates and rows match 05/2029
+All dates and rows match 06/2029
+All dates and rows match 07/2029
+All dates and rows match 08/2029
+All dates and rows match 09/2029
+All dates and rows match 10/2029
+All dates and rows match 11/2029
+All dates and rows match 12/2029
+First supported month
+Last supported month
+Clock button opens calendar
+Navigation buttons preserve the year
+Close hides calendar
+Existing night growth bonus splits at sunset
+Invalid deltas ignored
+Invalid load rejected before mutation
+Exactly one clock instance

@@ -1,0 +1,8 @@
+PASS: instruction strip removed from Scene.
+PASS: notifications have no background Image.
+PASS: invalid hoe action shows CannotHoe text.
+PASS: dry-soil seed attempt no longer displays instructions.
+PASS: empty can shows only CanEmpty text.
+PASS: full can shows only CanFull text.
+PASS: successful refill uses the same plain CanFull notice.
+PASS: actual player save has one watering can in quick slot 7, selected, with 20/20 water.

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f88bae5dbbee7db46a3c01dc988b41b5, type: 3}
+  m_Name: seed-buy
+  m_EditorClassIdentifier: Assembly-CSharp::TradeOffer
+  id: seed-buy
+  displayName: "Mua h\u1EA1t gi\u1ED1ng"
+  description: 
+  active: 1
+  inputs: []
+  outputs:
+  - item: {fileID: 11400000, guid: fd5078667629d454c963cf43072d9363, type: 2}
+    quantity: 1
+  moneyCost: 50
+  moneyReward: 0
+  useLimit: 0

@@ -1,0 +1,43 @@
+@startuml
+!include _style.iuml
+autonumber "<b>[00]</b> "
+
+title BIỂU ĐỒ TUẦN TỰ — GIAO DỊCH MUA VÀ BÁN NGUYÊN TỬ TẠI CỬA HÀNG NPC
+
+actor "Người chơi" as P
+participant "Giao diện Cửa hàng\n(MerchantNPC / UI)" as UI
+participant "Dịch vụ giao dịch\n(ShopTransactionService)" as STS
+participant "Túi đồ\n(Inventory)" as Inv
+participant "Tiền tệ\n(PlayerCurrency)" as Wallet
+
+P -> UI : Tương tác NPC Sigma & mở cửa hàng
+activate UI
+UI -> STS : Lọc danh sách hạt giống theo mùa hiện tại
+STS --> UI : Hiển thị danh sách hàng hóa & 20 ô túi đồ
+
+== Luồng 1: Mua vật phẩm ==
+P -> UI : Chọn mặt hàng, số lượng & nhấn Mua
+UI -> STS : Gửi yêu cầu mua hàng
+activate STS
+STS -> STS : Kiểm tra mùa, đủ vàng & đủ chỗ trống túi đồ
+STS -> Inv : Chụp bản sao dự phòng (Snapshot) & thêm vật phẩm vào túi
+Inv --> STS : Xác nhận cập nhật túi đồ
+STS -> Wallet : Trừ tiền mua hàng (tự hoàn tác Snapshot nếu có lỗi)
+Wallet --> STS : Xác nhận số dư mới
+STS --> UI : Hoàn tất mua hàng & đồng bộ giao diện
+deactivate STS
+
+== Luồng 2: Bán nông sản / tài nguyên ==
+P -> UI : Chọn ô vật phẩm trong túi & nhấn Bán
+UI -> STS : Gửi yêu cầu bán vật phẩm
+activate STS
+STS -> STS : Kiểm tra vật phẩm hợp lệ (không phải Công cụ / Vũ khí)
+STS -> Inv : Chụp bản sao dự phòng & trừ vật phẩm khỏi túi
+Inv --> STS : Xác nhận cập nhật túi đồ
+STS -> Wallet : Cộng tiền bán (kèm hệ số kỹ năng) & ghi nhận doanh thu
+Wallet --> STS : Xác nhận số dư mới
+STS --> UI : Hoàn tất bán hàng & cập nhật giao diện
+deactivate STS
+deactivate UI
+
+@enduml

@@ -1,0 +1,235 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4742353655c39044803ce919a42e8ec, type: 3}
+  m_Name: ToolUpgradeDatabase
+  m_EditorClassIdentifier: Assembly-CSharp::ToolUpgradeDatabase
+  miningBands:
+  - mineralId: vein_copper
+    displayName: "M\u1EA1ch \u0110\u1ED3ng"
+    firstFloor: 1
+    lastFloor: 20
+    health: 8
+    dropAmount: 1
+    hardness: 1
+    minimumPickaxe: 0
+    ore: {fileID: 11400000, guid: 261f7ea668b9400439aa26a52d46335a, type: 2}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    nodeSprite: {fileID: 21300000, guid: 38dc5e082e3a2274abcaceb0c213e37f, type: 3}
+    damagedSprite: {fileID: 21300000, guid: b89645c5e6f99a647a69fa7458710e63, type: 3}
+    bonusDrops:
+    - item: {fileID: 11400000, guid: c7b6588f631843e4a8c8cb36ae4036b0, type: 2}
+      minAmount: 1
+      maxAmount: 1
+      chance: 0.25
+  - mineralId: vein_silver
+    displayName: "M\u1EA1ch B\u1EA1c"
+    firstFloor: 21
+    lastFloor: 35
+    health: 14
+    dropAmount: 1
+    hardness: 2
+    minimumPickaxe: 1
+    ore: {fileID: 11400000, guid: 5b6fa66021e4844409da3672415a1323, type: 2}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    nodeSprite: {fileID: 21300000, guid: d77fb160110df4648a20b9900a977f50, type: 3}
+    damagedSprite: {fileID: 21300000, guid: ec22d511b28d3ce41afa6bad38393081, type: 3}
+    bonusDrops:
+    - item: {fileID: 11400000, guid: c7b6588f631843e4a8c8cb36ae4036b0, type: 2}
+      minAmount: 1
+      maxAmount: 2
+      chance: 0.3
+    - item: {fileID: 11400000, guid: ecac2ff118912de4bad8d4c360b25bc2, type: 2}
+      minAmount: 1
+      maxAmount: 1
+      chance: 0.2
+  - mineralId: vein_gold_mid
+    displayName: "M\u1EA1ch V\xE0ng"
+    firstFloor: 36
+    lastFloor: 50
+    health: 20
+    dropAmount: 2
+    hardness: 3
+    minimumPickaxe: 1
+    ore: {fileID: 11400000, guid: 6a1c3c5f6e86c4f448df0e036949f96e, type: 2}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    nodeSprite: {fileID: 21300000, guid: d60e24f5e82544046989a20d94c64f41, type: 3}
+    damagedSprite: {fileID: 21300000, guid: ffe19bba1060f0942ab7635fbe29ff60, type: 3}
+    bonusDrops:
+    - item: {fileID: 11400000, guid: ecac2ff118912de4bad8d4c360b25bc2, type: 2}
+      minAmount: 1
+      maxAmount: 2
+      chance: 0.3
+  - mineralId: vein_gold_deep
+    displayName: "M\u1EA1ch V\xE0ng \u0110\u1EADm"
+    firstFloor: 51
+    lastFloor: 65
+    health: 26
+    dropAmount: 2
+    hardness: 4
+    minimumPickaxe: 2
+    ore: {fileID: 11400000, guid: 6a1c3c5f6e86c4f448df0e036949f96e, type: 2}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    nodeSprite: {fileID: 21300000, guid: d60e24f5e82544046989a20d94c64f41, type: 3}
+    damagedSprite: {fileID: 21300000, guid: ffe19bba1060f0942ab7635fbe29ff60, type: 3}
+    bonusDrops:
+    - item: {fileID: 11400000, guid: c7b6588f631843e4a8c8cb36ae4036b0, type: 2}
+      minAmount: 1
+      maxAmount: 2
+      chance: 0.35
+    - item: {fileID: 11400000, guid: 320179d6c07f53941b4521d33ba4fe49, type: 2}
+      minAmount: 1
+      maxAmount: 1
+      chance: 0.14
+  - mineralId: vein_diamond
+    displayName: "M\u1EA1ch Kim C\u01B0\u01A1ng"
+    firstFloor: 66
+    lastFloor: 94
+    health: 34
+    dropAmount: 2
+    hardness: 5
+    minimumPickaxe: 3
+    ore: {fileID: 11400000, guid: a3603ac8df423754694c26a54a5ad55d, type: 2}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    nodeSprite: {fileID: 21300000, guid: fc28f232e8c3d2343989d213217f0e71, type: 3}
+    damagedSprite: {fileID: 21300000, guid: c43322eddb10c114aa1ea2dc42e2491d, type: 3}
+    bonusDrops:
+    - item: {fileID: 11400000, guid: 320179d6c07f53941b4521d33ba4fe49, type: 2}
+      minAmount: 1
+      maxAmount: 1
+      chance: 0.25
+  - mineralId: vein_crimson
+    displayName: "M\u1EA1ch Huy\u1EBFt Th\u1EA1ch"
+    firstFloor: 95
+    lastFloor: 100
+    health: 46
+    dropAmount: 3
+    hardness: 6
+    minimumPickaxe: 4
+    ore: {fileID: 11400000, guid: f9dae792434b82946839c0bf15bfbf0f, type: 2}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    nodeSprite: {fileID: 21300000, guid: 46e89f5839f881147a09e0d21e9f1728, type: 3}
+    damagedSprite: {fileID: 21300000, guid: 28695211a76ee5446a9c7e0a47b0b7b5, type: 3}
+    bonusDrops:
+    - item: {fileID: 11400000, guid: 320179d6c07f53941b4521d33ba4fe49, type: 2}
+      minAmount: 1
+      maxAmount: 2
+      chance: 0.45
+  tools:
+  - {fileID: 11400000, guid: d2959632f7a895242b6f6412deb09bac, type: 2}
+  - {fileID: 11400000, guid: e7e1b778ce9e0f741917dcf23cfc4f01, type: 2}
+  - {fileID: 11400000, guid: 6a31409d452000a4799839230a262e69, type: 2}
+  - {fileID: 11400000, guid: fbba135ee65aefb428268fec319c5224, type: 2}
+  - {fileID: 11400000, guid: 0ac35992c46b92e40b3b8ec99fb7e97c, type: 2}
+  - {fileID: 11400000, guid: ed14e1ea168898f43be839f76c2c266b, type: 2}
+  - {fileID: 11400000, guid: b7a661876628dd14da86beb42696a9c8, type: 2}
+  - {fileID: 11400000, guid: 1e54d4b8edce7c14cac3383852c6e9d9, type: 2}
+  - {fileID: 11400000, guid: 9d8e76b6c8bc43b478f4a1956318d2f8, type: 2}
+  - {fileID: 11400000, guid: 0c8e034d9e48d7c49bcbdabccea89d82, type: 2}
+  - {fileID: 11400000, guid: a3ad2b2b2c4b2ea4bb3653a075647e27, type: 2}
+  - {fileID: 11400000, guid: 5aa9336ca3caf0a4eba9815ee0cd6482, type: 2}
+  - {fileID: 11400000, guid: 256d053a2f351644a87403bd21f4d11d, type: 2}
+  - {fileID: 11400000, guid: 875568a537e8bad4ebd79021ea6c23b6, type: 2}
+  - {fileID: 11400000, guid: 76ee6e8b264cb5a49b4f624730705281, type: 2}
+  - {fileID: 11400000, guid: 61bf2963ebb42ad49a50ea7ac6ecc4f3, type: 2}
+  - {fileID: 11400000, guid: 9ad997629d15cbe45b2ed65eb9a28f64, type: 2}
+  - {fileID: 11400000, guid: 62c41cbf6e118554ea641ceb30e18c48, type: 2}
+  - {fileID: 11400000, guid: fc6da7ef3d8e01347a3fc18c0f010d6a, type: 2}
+  - {fileID: 11400000, guid: c87580763475b8544874e758b303dc4e, type: 2}
+  - {fileID: 11400000, guid: 6b78efb4b0cd2674ebd8fd7a1ab3349d, type: 2}
+  - {fileID: 11400000, guid: 62b1b82916fa0064a8574cd2da2703fa, type: 2}
+  - {fileID: 11400000, guid: 46043c09381067a48b19abc86cbabe3e, type: 2}
+  - {fileID: 11400000, guid: 5e552e2e4ce2f3344a494ce3ebfec5d7, type: 2}
+  - {fileID: 11400000, guid: 9c0ba4881b3da514f9031613a7ae8df3, type: 2}
+  - {fileID: 11400000, guid: c161d22db5fa86f47ad41f008381cd1c, type: 2}
+  - {fileID: 11400000, guid: c791bea5654d7eb4fa9882dfdeeaae31, type: 2}
+  - {fileID: 11400000, guid: 0347c7eb64b80a3429bcb7f8bf61f905, type: 2}
+  - {fileID: 11400000, guid: 36eac2a844a4a6244bb5b4c5b2448e8b, type: 2}
+  - {fileID: 11400000, guid: 7ab6d29a76ffc7a449fe791070a85c5f, type: 2}
+  - {fileID: 11400000, guid: aae2aa703a7ba1f4693401e9d9798cdd, type: 2}
+  - {fileID: 11400000, guid: 5a8651a576f6dfa4e8593065678b95e0, type: 2}
+  - {fileID: 11400000, guid: 3c84949fd58baed48b9e55cca7543b1f, type: 2}
+  - {fileID: 11400000, guid: e96fee236084eff4a8e82814e5a6c502, type: 2}
+  - {fileID: 11400000, guid: 0c3d76a3b03221645a374f2f7eac81a6, type: 2}
+  - {fileID: 11400000, guid: 43565361bad2b1c4ca7460dc0051f423, type: 2}
+  - {fileID: 11400000, guid: e8a8afae20eace54d98f0ddbc0da2789, type: 2}
+  - {fileID: 11400000, guid: c2cd9950d5d0ea9409bbec0afa83ca3e, type: 2}
+  - {fileID: 11400000, guid: 4fb513eaf61b9cc43896e6834a522aca, type: 2}
+  - {fileID: 11400000, guid: b6caf85dc971c13418d2315209f69124, type: 2}
+  - {fileID: 11400000, guid: c3e63f4091e9c9f4ca826bb92e9b5d3d, type: 2}
+  - {fileID: 11400000, guid: 9bc614a39d9e0fb4880075954f2106b0, type: 2}
+  wood: {fileID: 11400000, guid: eb648f7c1bc77184e978c230f622d285, type: 2}
+  fibre: {fileID: 11400000, guid: 0e6113e1b0b65d341a73e2e282dba2a8, type: 2}
+  soil: {fileID: 11400000, guid: e0888025ec5b0d649bc8b60a60f7bf07, type: 2}
+  sand: {fileID: 11400000, guid: a655c0ab0dc9a85419f91e0706ecef85, type: 2}
+  coal: {fileID: 11400000, guid: c7b6588f631843e4a8c8cb36ae4036b0, type: 2}
+  quartz: {fileID: 11400000, guid: ecac2ff118912de4bad8d4c360b25bc2, type: 2}
+  gem: {fileID: 11400000, guid: 320179d6c07f53941b4521d33ba4fe49, type: 2}
+  fishingRod: {fileID: 11400000, guid: 21d331cab15804b4fbbf2bfc12a8fa86, type: 2}
+  ores:
+  - {fileID: 11400000, guid: 261f7ea668b9400439aa26a52d46335a, type: 2}
+  - {fileID: 11400000, guid: 5b6fa66021e4844409da3672415a1323, type: 2}
+  - {fileID: 11400000, guid: 6a1c3c5f6e86c4f448df0e036949f96e, type: 2}
+  - {fileID: 11400000, guid: a3603ac8df423754694c26a54a5ad55d, type: 2}
+  - {fileID: 11400000, guid: f9dae792434b82946839c0bf15bfbf0f, type: 2}
+  stoneNodeSprites:
+  - {fileID: 21300000, guid: 7d408892b4f00344f8c729b6b8322247, type: 3}
+  - {fileID: 21300000, guid: d691f082c750a7f40b6b93a1a5ca19c9, type: 3}
+  quartzNodeSprites:
+  - {fileID: 21300000, guid: fc28f232e8c3d2343989d213217f0e71, type: 3}
+  - {fileID: 21300000, guid: 4e47ec5216bbc88479b0472f89c28076, type: 3}
+  - {fileID: 21300000, guid: c43322eddb10c114aa1ea2dc42e2491d, type: 3}
+  - {fileID: 21300000, guid: eef95e07ef9d7ea44b4a00ffaf14f31b, type: 3}
+  recipes:
+  - {fileID: 11400000, guid: 7288fefbeffc1a74d86353d6af9fecd6, type: 2}
+  - {fileID: 11400000, guid: 850ff296710494745a7f7ebd0ef3e5d9, type: 2}
+  - {fileID: 11400000, guid: 815dc893c58d495498bdabf659e89553, type: 2}
+  - {fileID: 11400000, guid: af6e166dc9a08344d8f568338f599c8b, type: 2}
+  - {fileID: 11400000, guid: be009f26a6eeba042a15f554f1a0e349, type: 2}
+  - {fileID: 11400000, guid: f6acedaf5ffdc814c90c4ecbf063b847, type: 2}
+  - {fileID: 11400000, guid: 603bf19e78a8b7b409dc1aec49b360c9, type: 2}
+  - {fileID: 11400000, guid: 57751fcde3c81114a8ced8bc994502c0, type: 2}
+  - {fileID: 11400000, guid: ac1465c151eeea243aa3d4303ebcd00f, type: 2}
+  - {fileID: 11400000, guid: 8884271b3d3e3ca4e84d07734686d7fa, type: 2}
+  - {fileID: 11400000, guid: b171d778b702b5841af1863a857cf000, type: 2}
+  - {fileID: 11400000, guid: 65b6aaf0757dcdf4cbd161e9a2fb6bfe, type: 2}
+  - {fileID: 11400000, guid: 689edada6a42c854baa09f60125cba1b, type: 2}
+  - {fileID: 11400000, guid: 06168da35f1814d46a0d899d5a371ca4, type: 2}
+  - {fileID: 11400000, guid: 2079a833d6f06c84ea7bf0b6c21878fa, type: 2}
+  - {fileID: 11400000, guid: ef2bb8cccdb9b534f970ef2410028fec, type: 2}
+  - {fileID: 11400000, guid: 6552e9d857a30ea41ac9a5fc138de62d, type: 2}
+  - {fileID: 11400000, guid: b31ae7064b5b07a48a908b51ee9bd989, type: 2}
+  - {fileID: 11400000, guid: f2e1f2dc2494d4c4fb794982d62694b5, type: 2}
+  - {fileID: 11400000, guid: ae86c596830807b4d9c1f201f20493dd, type: 2}
+  - {fileID: 11400000, guid: df8d09d526961584ebff22263695c8b8, type: 2}
+  - {fileID: 11400000, guid: 1880ff977e980bd498b53a981494e669, type: 2}
+  - {fileID: 11400000, guid: 1df42065d73474648a2d4cf6ae608824, type: 2}
+  - {fileID: 11400000, guid: ffdf886ab8cfd5b4d81e417a74152431, type: 2}
+  - {fileID: 11400000, guid: 0f6ee325129ed574497fa0fa961e0404, type: 2}
+  - {fileID: 11400000, guid: f9d138bc89c4fce44863a630b1cb5497, type: 2}
+  - {fileID: 11400000, guid: 616f1166f7f866143be8c0b5dc52e24f, type: 2}
+  - {fileID: 11400000, guid: efb3818b39458bc47831dde0491989af, type: 2}
+  - {fileID: 11400000, guid: 9e72c27289db26e4196b3420dc65fd1b, type: 2}
+  - {fileID: 11400000, guid: 928a54d7810a17f4c9f2e3958c66b22d, type: 2}
+  - {fileID: 11400000, guid: cd03d5173b7615740a43806600bb23a4, type: 2}
+  - {fileID: 11400000, guid: 01dd3bb77d7518f4298e5828442bfffa, type: 2}
+  - {fileID: 11400000, guid: a4a5561bec5c79d40ae7f13f49d8a087, type: 2}
+  - {fileID: 11400000, guid: fd70c3673a57b364fa11ff74fcd5b3eb, type: 2}
+  - {fileID: 11400000, guid: 3bd46b1881e698440816bcd2616638c9, type: 2}
+  - {fileID: 11400000, guid: a354446e23c62d34fadf51c78cd963df, type: 2}
+  - {fileID: 11400000, guid: 34e9826a783dc1848a5c038df89c7eb2, type: 2}
+  - {fileID: 11400000, guid: e9e188abf48436c4eadd1f4a1fd049d7, type: 2}
+  - {fileID: 11400000, guid: ee5c9dd79c56d734c9a936bef6a948d3, type: 2}
+  - {fileID: 11400000, guid: 21421d6d1741f924481e3abb77933c2e, type: 2}
+  - {fileID: 11400000, guid: b9268fb449c20434d8979ac17f12423e, type: 2}
+  - {fileID: 11400000, guid: 068268757482f9945900758b49b14777, type: 2}
+  - {fileID: 11400000, guid: c01227aafc3823849915f84a32ba3c93, type: 2}
+  - {fileID: 11400000, guid: 932083c160e4cc24181a7092da40e87e, type: 2}

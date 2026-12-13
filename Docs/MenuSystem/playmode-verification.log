@@ -1,0 +1,15 @@
+﻿=== Live Play Mode Menu & Regression Verification (2026-12-03 23:55:53) ===
+[PASS] MainMenu scene active at launch
+[PASS] FarmGameTime paused on MainMenu
+[PASS] PlayerHUD hidden on MainMenu
+[PASS] Start opens Character Creation UI
+[PASS] Load Game opens starry Save Slot list
+[PASS] Settings opens shared 4-tab panel
+[PASS] Vung1 gameplay loads with DungeonPlayer Ready
+[PASS] Inventory 20-slot capacity preserved — slots=20
+[PASS] Custom Farmer appearance applied to gameplay Player
+[FAIL] Player BoxCollider2D size preserved
+[PASS] Pause Menu opens and freezes Time.timeScale = 0
+[PASS] Pause Menu blocks DungeonPlayer controls
+[PASS] Resume restores Time.timeScale = 1 and unblocks controls
+=== PLAY MODE SUMMARY: 12 PASSED, 1 FAILED ===

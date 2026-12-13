@@ -1,0 +1,27 @@
+[gd_scene load_steps=6 format=3 uid="uid://cv8g38nq75anl"]
+
+[ext_resource type="Script" uid="uid://c2q5ef4rou4wh" path="res://scripts/clock.gd" id="1_er1xc"]
+[ext_resource type="Texture2D" uid="uid://c5gb5s5jq2b0d" path="res://assets/sprites/clock_sprites/clock_frame.png" id="2_r7ruc"]
+[ext_resource type="Texture2D" uid="uid://cta0dy6kv0hrx" path="res://assets/sprites/clock_sprites/nub.png" id="3_ma5gl"]
+[ext_resource type="Texture2D" uid="uid://cmw8xs1ry3826" path="res://assets/sprites/clock_sprites/minute_hand.png" id="4_yv4iy"]
+[ext_resource type="Texture2D" uid="uid://bf5ysxmo5mlji" path="res://assets/sprites/clock_sprites/hour_hand.png" id="5_fbmig"]
+
+[node name="Clock" type="Node2D"]
+script = ExtResource("1_er1xc")
+
+[node name="frame" type="Sprite2D" parent="."]
+texture = ExtResource("2_r7ruc")
+
+[node name="nub" type="Sprite2D" parent="."]
+z_index = 4
+texture = ExtResource("3_ma5gl")
+
+[node name="Timer" type="Timer" parent="."]
+wait_time = 1.778
+
+[node name="minute_hand" type="Sprite2D" parent="."]
+texture = ExtResource("4_yv4iy")
+
+[node name="hour_hand" type="Sprite2D" parent="."]
+texture = ExtResource("5_fbmig")
+flip_h = true

@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e748c3c27310bf64dbd1d71403852475, type: 3}
+  m_Name: TomatoCrop
+  m_EditorClassIdentifier: Assembly-CSharp::CropData
+  cropID: crop_tomato
+  cropName: "C\xE0 chua"
+  englishName: Tomato
+  seedItem: {fileID: 11400000, guid: 0f6fe2817b7f8f2469a7c262d98b51ab, type: 2}
+  growthSprites:
+  - {fileID: 21300000, guid: 6594ad7ead8731647887c8594a0c6869, type: 3}
+  - {fileID: 21300000, guid: a13744609eb0f4a4ab8b0b2c4e0a6a4e, type: 3}
+  - {fileID: 21300000, guid: b0b0558a710383449854d7ed3fdc595b, type: 3}
+  - {fileID: 21300000, guid: 5e0a0cad79ebeef42a5cad41355468e4, type: 3}
+  - {fileID: 21300000, guid: 2d1627693c3ce49438a3bcc888d6e941, type: 3}
+  - {fileID: 21300000, guid: 179cf5bda8be57949aa88788db3f5d69, type: 3}
+  stageDuration: 2592
+  legacyStageSeconds: 10
+  requireWaterToGrow: 1
+  regrowsAfterHarvest: 1
+  regrowDurationMinutes: 4320
+  regrowSprite: {fileID: 21300000, guid: 0dc64e295cd12894b91778daa5338e18, type: 3}
+  growInSpring: 0
+  growInSummer: 1
+  growInAutumn: 0
+  growInWinter: 0
+  allowInGreenhouse: 1
+  harvestItem: {fileID: 11400000, guid: fca4fc48c14baa84c872eb06bcf7038f, type: 2}
+  harvestAmount: 1
+  matureDropDelay: 0

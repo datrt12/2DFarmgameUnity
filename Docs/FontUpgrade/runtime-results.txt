@@ -1,0 +1,14 @@
+PASS: authored and dynamic TMP labels use m5x7.
+PASS: visible TMP glyphs contain no accented/non-ASCII text.
+PASS: Legacy Unity UI uses the supplied m5x7 font and unaccented Vietnamese.
+PASS: Inventory, guide, NPC dialogue, trading and mine entrance reviewed in Play Mode.
+PASS: Dungeon scene travel retains font and language.
+PASS: 145 data assets retain their original IDs.
+PASS: actual existing save loads; all saved item IDs resolve and watering can remains equipped in slot 7.
+PASS: accent conversion, rich-text tags and Vietnamese 'ep' preserved correctly.
+PASS: remaining English mine item names/descriptions translated; all item metadata conversion is idempotent.
+PASS: EditMode 26/26 tests passed (Calendar, Trading, Dungeon).
+PASS: crop tooltip uses m5x7 and unaccented Vietnamese at 960x540 without text overflow.
+PASS: calendar and guide category buttons use the new font without clipped labels.
+PASS: English lettering baked into calendar artwork covered by a localized m5x7 caption; no clipping.
+PASS: final Editor scene uses only m5x7 and unaccented display strings; compile clean and original save remains compatible.

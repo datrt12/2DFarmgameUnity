@@ -1,0 +1,8 @@
+Map: 224 x 224
+Houses: 100
+Tree and shrub instances: 1050
+Vegetation families: 7
+Nearest neighbor average: 14.86 units
+Nearest neighbor minimum: 11.67 units
+Seasonal sprite bindings: 1188
+Trail tiles: 7930

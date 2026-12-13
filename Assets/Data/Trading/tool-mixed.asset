@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f88bae5dbbee7db46a3c01dc988b41b5, type: 3}
+  m_Name: tool-mixed
+  m_EditorClassIdentifier: Assembly-CSharp::TradeOffer
+  minimumDungeonFloor: 0
+  id: tool-mixed
+  displayName: Doi cuoc
+  description: 
+  active: 1
+  inputs:
+  - item: {fileID: 11400000, guid: 0d2ad6d9eaad1bd4db4a42b48c164607, type: 2}
+    quantity: 3
+  outputs:
+  - item: {fileID: 11400000, guid: 9eea837a504afc24388b80719ead414c, type: 2}
+    quantity: 1
+  moneyCost: 100
+  moneyReward: 0
+  useLimit: 0

@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e748c3c27310bf64dbd1d71403852475, type: 3}
+  m_Name: PumpkinCrop
+  m_EditorClassIdentifier: Assembly-CSharp::CropData
+  cropID: crop_pumpkin
+  cropName: "B\xED ng\xF4"
+  englishName: Pumpkin
+  seedItem: {fileID: 11400000, guid: d081aa41732642bf89f012061c1de9e8, type: 2}
+  growthSprites:
+  - {fileID: 21300000, guid: adf4c8c799bbc0a44a4c4ccebfd363da, type: 3}
+  - {fileID: 21300000, guid: 3c3e2e0a20c8012419e13fe45318aa95, type: 3}
+  - {fileID: 21300000, guid: 5d3765c7c3e11d64bb99d7fce7255c2d, type: 3}
+  - {fileID: 21300000, guid: d183b7eafc8fd4049b09f2219f9ad5ec, type: 3}
+  - {fileID: 21300000, guid: f95b1987ff27bfe42aa54a8316b08108, type: 3}
+  - {fileID: 21300000, guid: da527abc9a131b54bb5be1f4b132322e, type: 3}
+  stageDuration: 3456
+  legacyStageSeconds: 3
+  requireWaterToGrow: 1
+  regrowsAfterHarvest: 0
+  regrowDurationMinutes: 4320
+  regrowSprite: {fileID: 0}
+  growInSpring: 0
+  growInSummer: 0
+  growInAutumn: 1
+  growInWinter: 0
+  allowInGreenhouse: 1
+  harvestItem: {fileID: 11400000, guid: 364e8fc926d1a5d469f9aeef329f134c, type: 2}
+  harvestAmount: 1
+  matureDropDelay: 0

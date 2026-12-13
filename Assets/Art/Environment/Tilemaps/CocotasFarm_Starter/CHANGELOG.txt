@@ -1,0 +1,8 @@
+Cocotas Farm — Starter
+
+v1.0.1 — 2026-11-12
+- Demo: a click on the hotbar now only switches the tool. Before, it also reached the field and the Farmer
+  walked to it (the Hotbar node's mouse_filter is now Stop).
+
+v1.0 — 2026-11-12
+- First release.

@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e748c3c27310bf64dbd1d71403852475, type: 3}
+  m_Name: CabbageCrop
+  m_EditorClassIdentifier: Assembly-CSharp::CropData
+  cropID: crop_cabbage
+  cropName: "B\u1EAFp c\u1EA3i t\xEDm"
+  englishName: Red Cabbage
+  seedItem: {fileID: 11400000, guid: c5d47cf59ff9403b8d03122ce56f73f0, type: 2}
+  growthSprites:
+  - {fileID: 21300000, guid: f6fe2afbd629da2479c0c62576625d2f, type: 3}
+  - {fileID: 21300000, guid: fc3d28e62a8276c45bc5eb4450599a1c, type: 3}
+  - {fileID: 21300000, guid: 7cbe9260d4007c54b933da00b0b8b51c, type: 3}
+  - {fileID: 21300000, guid: 0509ed0959203384fa138db93a84cebd, type: 3}
+  - {fileID: 21300000, guid: c0bf37b87ab016145a2f59c8c9b45757, type: 3}
+  - {fileID: 21300000, guid: 57ea28ef18bcf87489ee4396771e127f, type: 3}
+  stageDuration: 2592
+  legacyStageSeconds: 3
+  requireWaterToGrow: 1
+  regrowsAfterHarvest: 0
+  regrowDurationMinutes: 4320
+  regrowSprite: {fileID: 0}
+  growInSpring: 0
+  growInSummer: 1
+  growInAutumn: 0
+  growInWinter: 0
+  allowInGreenhouse: 1
+  harvestItem: {fileID: 11400000, guid: d116053953fe9ff498c2a32e0b6b437b, type: 2}
+  harvestAmount: 1
+  matureDropDelay: 0

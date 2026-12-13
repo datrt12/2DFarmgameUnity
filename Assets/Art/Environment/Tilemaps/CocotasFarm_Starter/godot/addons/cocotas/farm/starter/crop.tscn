@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="../../core/crop.gd" id="plant_gd"]
+[ext_resource type="SpriteFrames" path="crops.tres" id="crops"]
+
+[node name="Plant" type="Node2D"]
+y_sort_enabled = true
+script = ExtResource("plant_gd")
+
+[node name="Sprite" type="AnimatedSprite2D" parent="."]
+position = Vector2(0, 18)
+sprite_frames = ExtResource("crops")
+animation = &"carrot_sprout"
+centered = false
+offset = Vector2(-32, -114)

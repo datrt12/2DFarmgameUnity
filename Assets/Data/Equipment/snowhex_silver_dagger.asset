@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 95e3627bb61910146b1363fe850b9c1a, type: 3}
+  m_Name: snowhex_silver_dagger
+  m_EditorClassIdentifier: Assembly-CSharp::FarmDungeon.WeaponData
+  equipment: {fileID: 11400000, guid: 61bf2963ebb42ad49a50ea7ac6ecc4f3, type: 2}
+  itemID: snowhex_silver_dagger
+  itemName: Dao gam - Bac
+  icon: {fileID: 21300000, guid: 91d9405e7a3d1744888f3473e768463d, type: 3}
+  description: Dam nhanh, tam ngan. Nhan tiep trong nhip danh de noi toi da 3 don.
+  maxStack: 1
+  collectablePrefab: {fileID: 27699714833526950, guid: af11fd1100cd2f643a683def35fa8045, type: 3}
+  itemCategory: 1
+  toolType: 7
+  buyPrice: 0
+  sellPrice: 450
+  damage: 13
+  criticalChance: 0.19600001
+  criticalMultiplier: 2.25
+  attackDuration: 0.256
+  range: 1
+  knockback: 1.5

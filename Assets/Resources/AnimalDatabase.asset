@@ -1,0 +1,745 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0d773dd11994ad94c9b0c37e76ee6bcd, type: 3}
+  m_Name: AnimalDatabase
+  m_EditorClassIdentifier: Assembly-CSharp::FarmGame.Animals.AnimalDatabase
+  species:
+  - species: 0
+    displayName: "G\xE0 tr\u1EAFng"
+    description: "Gia c\u1EA7m d\u1EC5 nu\xF4i, \u0111\u1EBB tr\u1EE9ng tr\u1EAFng
+      \u0111\u1EC1u \u0111\u1EB7n m\u1ED7i ng\xE0y."
+    isLargeAnimal: 0
+    buyPrice: 800
+    maturityDays: 2
+    produceIntervalDays: 1
+    harvestMode: 0
+    harvestActionVerb: "Nh\u1EB7t tr\u1EE9ng"
+    baseProduct: {fileID: 11400000, guid: f41a0eca4cf859d49840197b64c3b243, type: 2}
+    deluxeProduct: {fileID: 11400000, guid: d950da14799de8341a11b23bb8fee770, type: 2}
+    maxDeluxeChance: 0.45
+    icon: {fileID: 21300000, guid: 650ca31a9eefcd34f923b57b9f7e088d, type: 3}
+    adultSprites:
+      walkDown:
+      - {fileID: 21300000, guid: 6ea162e2c7e104c4cbc841c3a0abbdf6, type: 3}
+      - {fileID: 21300000, guid: 45fa707c533872c46b66624a7c369d94, type: 3}
+      - {fileID: 21300000, guid: 16e2876365b1ad24ba42e71f46d840ee, type: 3}
+      - {fileID: 21300000, guid: 505a63acc74dcd749a2d04da9637f1c0, type: 3}
+      walkSide:
+      - {fileID: 21300000, guid: 650ca31a9eefcd34f923b57b9f7e088d, type: 3}
+      - {fileID: 21300000, guid: 855fe44ec0140064bb326f5b7abdaa6c, type: 3}
+      - {fileID: 21300000, guid: f0f8ade8ce0145f47b5d2c77f235f087, type: 3}
+      - {fileID: 21300000, guid: b884691ef830f2f4085bea06f32c7380, type: 3}
+      walkUp:
+      - {fileID: 21300000, guid: fd8fbcd7d69576a4697d3e3e3e8083be, type: 3}
+      - {fileID: 21300000, guid: 0661e834c7a243448b6f44e35e140c66, type: 3}
+      - {fileID: 21300000, guid: 9536f63fbe5b4f9418d0e43eb9995fc9, type: 3}
+      - {fileID: 21300000, guid: b01800b458ed99b40a62b67b16fb135f, type: 3}
+      sleep:
+      - {fileID: 21300000, guid: 737bb5d32a4976e459db4b813ee00176, type: 3}
+      - {fileID: 21300000, guid: befeb14ff706b0d4aad64818fe221240, type: 3}
+      eat:
+      - {fileID: 21300000, guid: cba3dd8a1cab2184a85b0c8bcf783173, type: 3}
+      - {fileID: 21300000, guid: cfe4349a0fd44704c840f1ca47bcd1d7, type: 3}
+    babySprites:
+      walkDown:
+      - {fileID: 21300000, guid: d87a2f980a577a846b739c4d866800cd, type: 3}
+      - {fileID: 21300000, guid: 96e32c020fd0ec2429d8afc12b532e72, type: 3}
+      - {fileID: 21300000, guid: 8cc20e771ea6e57498acb73684a62d50, type: 3}
+      - {fileID: 21300000, guid: 217f93ca09aecad45b7d04d91bb09ac6, type: 3}
+      walkSide:
+      - {fileID: 21300000, guid: bfa0de75f3c161b469421274d644383c, type: 3}
+      - {fileID: 21300000, guid: 9141b62064586f849a0b5477168ca433, type: 3}
+      - {fileID: 21300000, guid: e82f803563be7204883a5cb9a33234f0, type: 3}
+      - {fileID: 21300000, guid: 16bf02b658431c34a86e6d63e5db5820, type: 3}
+      walkUp:
+      - {fileID: 21300000, guid: abd641b3ddac6d543ab9f665c22cbb54, type: 3}
+      - {fileID: 21300000, guid: 3ccc9dd032e1f6643922eb73d4ba9681, type: 3}
+      - {fileID: 21300000, guid: 1db39f208f3bb74478eb72982f0da5dc, type: 3}
+      - {fileID: 21300000, guid: 1a5aac4e1724ff44c87eab7f9d41cf62, type: 3}
+      sleep:
+      - {fileID: 21300000, guid: cfbc5fefded767c4fb6c666d1453a078, type: 3}
+      - {fileID: 21300000, guid: 1630a51a8d290b34c823342d16b058ce, type: 3}
+      eat:
+      - {fileID: 21300000, guid: e7db5ede9f6f3214ca5d1ceeb11eb513, type: 3}
+      - {fileID: 21300000, guid: 9f0321ce18bc04247ae5f0a34075c5cd, type: 3}
+    shearedSprites:
+      walkDown:
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      walkSide:
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      walkUp:
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      sleep:
+      - {fileID: 0}
+      - {fileID: 0}
+      eat:
+      - {fileID: 0}
+      - {fileID: 0}
+  - species: 1
+    displayName: "G\xE0 n\xE2u"
+    description: "Gia c\u1EA7m kh\u1ECFe m\u1EA1nh, \u0111\u1EBB tr\u1EE9ng n\xE2u
+      th\u01A1m ngon m\u1ED7i ng\xE0y."
+    isLargeAnimal: 0
+    buyPrice: 800
+    maturityDays: 2
+    produceIntervalDays: 1
+    harvestMode: 0
+    harvestActionVerb: "Nh\u1EB7t tr\u1EE9ng"
+    baseProduct: {fileID: 11400000, guid: 985f63bece777f441bc91523cb6e5ae6, type: 2}
+    deluxeProduct: {fileID: 11400000, guid: 376a3fb02c5b5e24e8fd66f36b993fd4, type: 2}
+    maxDeluxeChance: 0.45
+    icon: {fileID: 21300000, guid: 092a6e0d6e0424f4fa9bbdfdb9945117, type: 3}
+    adultSprites:
+      walkDown:
+      - {fileID: 21300000, guid: 28136fb216612174fa580082323ab76e, type: 3}
+      - {fileID: 21300000, guid: 5e830f2540b3bf44f8d388c0072e4c9c, type: 3}
+      - {fileID: 21300000, guid: e27e1cf684ca62f4dbab25e4d4e50a13, type: 3}
+      - {fileID: 21300000, guid: 95e9d8f86eb235a468456165512f814b, type: 3}
+      walkSide:
+      - {fileID: 21300000, guid: 092a6e0d6e0424f4fa9bbdfdb9945117, type: 3}
+      - {fileID: 21300000, guid: a836bf2f7d563e546a37d80a4b2bcb15, type: 3}
+      - {fileID: 21300000, guid: b03c5e4deda5ebc40b3a6962b0398872, type: 3}
+      - {fileID: 21300000, guid: f0ce1d7d10ca6fa41bbbf4b796693831, type: 3}
+      walkUp:
+      - {fileID: 21300000, guid: 17900a68a8aad4d4fa444bb739bb4292, type: 3}
+      - {fileID: 21300000, guid: 467e21366486ac3459c1138177073b41, type: 3}
+      - {fileID: 21300000, guid: 85e8412e8bbe24245b3ec93e437f5e00, type: 3}
+      - {fileID: 21300000, guid: 0dff58f53675c994aba7055bc30efd35, type: 3}
+      sleep:
+      - {fileID: 21300000, guid: 7bcc8b6f5f6e1c746a371d14c558c62f, type: 3}
+      - {fileID: 21300000, guid: c729376476286de4eb4b247d1da916d6, type: 3}
+      eat:
+      - {fileID: 21300000, guid: d6725757c202da745880252673ad2641, type: 3}
+      - {fileID: 21300000, guid: 6757fa266abdb6e45bbff8b67dd26832, type: 3}
+    babySprites:
+      walkDown:
+      - {fileID: 21300000, guid: 66ff790e5bcde574e9dc556b6509e33c, type: 3}
+      - {fileID: 21300000, guid: ad5d37672c3b594498a437cf4b56d09f, type: 3}
+      - {fileID: 21300000, guid: 0fc5232104698a945a3f55ab2106d744, type: 3}
+      - {fileID: 21300000, guid: 7e6713f31af274f42a22caa387073149, type: 3}
+      walkSide:
+      - {fileID: 21300000, guid: 9c0049a1f58671048b0068274bf1b910, type: 3}
+      - {fileID: 21300000, guid: 2a87fb5189068dd4fa3b2d588ea7dc84, type: 3}
+      - {fileID: 21300000, guid: 2a04cc71f73e6524d9766c336901f2e7, type: 3}
+      - {fileID: 21300000, guid: f278212ca420a0144a9de3c8b5bb5ab3, type: 3}
+      walkUp:
+      - {fileID: 21300000, guid: 50dfcb226f8179a479a356e60e0f5edc, type: 3}
+      - {fileID: 21300000, guid: c69b924052435324ead4037844adbf0d, type: 3}
+      - {fileID: 21300000, guid: 03bf4302cc850fa4491ce57122b75559, type: 3}
+      - {fileID: 21300000, guid: 08d51304bf9fa194db28fbd746a7a298, type: 3}
+      sleep:
+      - {fileID: 21300000, guid: 7f825df23531c714c8df04f5354e3620, type: 3}
+      - {fileID: 21300000, guid: 63b303e88a5d0c34e8605451c8f63bb0, type: 3}
+      eat:
+      - {fileID: 21300000, guid: ac527161a3e0a744ea595eff7f70c3f4, type: 3}
+      - {fileID: 21300000, guid: c5de4b5e43282194392cbf4dd90d2a7f, type: 3}
+    shearedSprites:
+      walkDown:
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      walkSide:
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      walkUp:
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      sleep:
+      - {fileID: 0}
+      - {fileID: 0}
+      eat:
+      - {fileID: 0}
+      - {fileID: 0}
+  - species: 2
+    displayName: "V\u1ECBt"
+    description: "\u0110\u1EBB tr\u1EE9ng v\u1ECBt m\u1ED7i 2 ng\xE0y v\xE0 c\xF3
+      c\u01A1 h\u1ED9i r\u1EDBt L\xF4ng v\u1ECBt qu\xFD."
+    isLargeAnimal: 0
+    buyPrice: 1200
+    maturityDays: 3
+    produceIntervalDays: 2
+    harvestMode: 0
+    harvestActionVerb: "Nh\u1EB7t tr\u1EE9ng"
+    baseProduct: {fileID: 11400000, guid: cf8c1ce74214ce345895cb0565f85733, type: 2}
+    deluxeProduct: {fileID: 11400000, guid: fffbbc6c293707340b1c63dc1f5de773, type: 2}
+    maxDeluxeChance: 0.35
+    icon: {fileID: 21300000, guid: 80f3467ebe8697e4a88f7f37f54969c4, type: 3}
+    adultSprites:
+      walkDown:
+      - {fileID: 21300000, guid: f6208a8bae4ec0a4ba85b439bd7cd42b, type: 3}
+      - {fileID: 21300000, guid: 4a50cc3156c878d468f03debac1e262a, type: 3}
+      - {fileID: 21300000, guid: 02db1314241aff64f902f226ed9f44d6, type: 3}
+      - {fileID: 21300000, guid: 359f8ba66c04b994e99120f6b3613b3f, type: 3}
+      walkSide:
+      - {fileID: 21300000, guid: 80f3467ebe8697e4a88f7f37f54969c4, type: 3}
+      - {fileID: 21300000, guid: 495b219ff6c786c4f83f9fde1fee5fed, type: 3}
+      - {fileID: 21300000, guid: 6f131ea69c1260f4ca3ef03c3839342d, type: 3}
+      - {fileID: 21300000, guid: e3820f3c7c02f3f4185d79a7954920eb, type: 3}
+      walkUp:
+      - {fileID: 21300000, guid: ee562da7c72884a4cb8f71e18d57d7e2, type: 3}
+      - {fileID: 21300000, guid: 6c11faedcf5f9894d9468aaa951d8770, type: 3}
+      - {fileID: 21300000, guid: c9039307354c66242a88e414ed0bd0b7, type: 3}
+      - {fileID: 21300000, guid: d3b980c46fae2fa4e860ca279eff5e8b, type: 3}
+      sleep:
+      - {fileID: 21300000, guid: 9fb256538ecd0824b853af1a4634cdec, type: 3}
+      - {fileID: 21300000, guid: 962998463db9e024f9d49c76d73e8aab, type: 3}
+      eat:
+      - {fileID: 21300000, guid: cf236f40b98fc144691990b038aa0ff8, type: 3}
+      - {fileID: 21300000, guid: 6741963c31f4bbf479c988062902a22c, type: 3}
+    babySprites:
+      walkDown:
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      walkSide:
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      walkUp:
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      sleep:
+      - {fileID: 0}
+      - {fileID: 0}
+      eat:
+      - {fileID: 0}
+      - {fileID: 0}
+    shearedSprites:
+      walkDown:
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      walkSide:
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      walkUp:
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      sleep:
+      - {fileID: 0}
+      - {fileID: 0}
+      eat:
+      - {fileID: 0}
+      - {fileID: 0}
+  - species: 3
+    displayName: "Th\u1ECF"
+    description: "T\u1EA1o Len m\u1EC1m m\u1ED7i 2 ng\xE0y v\xE0 c\xF3 th\u1EC3 r\u1EDBt
+      Ch\xE2n th\u1ECF may m\u1EAFn."
+    isLargeAnimal: 0
+    buyPrice: 2000
+    maturityDays: 3
+    produceIntervalDays: 2
+    harvestMode: 0
+    harvestActionVerb: "Nh\u1EB7t len"
+    baseProduct: {fileID: 11400000, guid: 0b8d36c5e84adf34f8f1df16cddb1dea, type: 2}
+    deluxeProduct: {fileID: 11400000, guid: 3f8f3d9ed443fcc41875b88a6aaac474, type: 2}
+    maxDeluxeChance: 0.28
+    icon: {fileID: 21300000, guid: 66dd150a72f96474995418e58868309b, type: 3}
+    adultSprites:
+      walkDown:
+      - {fileID: 21300000, guid: d84b29e2b6b49594f936e9d30ea0cb6d, type: 3}
+      - {fileID: 21300000, guid: 24e0fcb98cbe6eb45ac10b40b50d52a5, type: 3}
+      - {fileID: 21300000, guid: bcbf8a15ea514f842bf75bb99817be8d, type: 3}
+      - {fileID: 21300000, guid: c5f45e394acea39449e0bb6944be14cf, type: 3}
+      walkSide:
+      - {fileID: 21300000, guid: 66dd150a72f96474995418e58868309b, type: 3}
+      - {fileID: 21300000, guid: c2e392cfece16c248a48c5aa5748cf69, type: 3}
+      - {fileID: 21300000, guid: 9c30ab6a161a7594d9b332735e3ccca5, type: 3}
+      - {fileID: 21300000, guid: 78f4cb5f0f8662046ac3e0a392527dd0, type: 3}
+      walkUp:
+      - {fileID: 21300000, guid: 3e809248c1cb5024790bdef038f0beb9, type: 3}
+      - {fileID: 21300000, guid: d56546fe42c7ff54c85ec36981f70d3c, type: 3}
+      - {fileID: 21300000, guid: 949a0688cfbe34c49994f6131bd95cc1, type: 3}
+      - {fileID: 21300000, guid: 08f7c8efaecc5394aae8ac3c00f322ab, type: 3}
+      sleep:
+      - {fileID: 21300000, guid: 301cd49f47a900a47bc11bb21ba7a890, type: 3}
+      - {fileID: 21300000, guid: c6b2200f94a629a42b891963fb15ecb9, type: 3}
+      eat:
+      - {fileID: 21300000, guid: f9d882229d0e8994dad415eac48517cf, type: 3}
+      - {fileID: 21300000, guid: c7c25690e5a9a7a42a7ed3051087525e, type: 3}
+    babySprites:
+      walkDown:
+      - {fileID: 21300000, guid: d35a0d78b5897484e903e271fc5ed14b, type: 3}
+      - {fileID: 21300000, guid: f43dad050c5c4804b82be862768959b0, type: 3}
+      - {fileID: 21300000, guid: cf825e2900fb7d54e9e4bc89664ac867, type: 3}
+      - {fileID: 21300000, guid: 8f94981eaa3d88948ac07f0a44d017df, type: 3}
+      walkSide:
+      - {fileID: 21300000, guid: 0952285c981472d4d917b6c83c3a7a2e, type: 3}
+      - {fileID: 21300000, guid: 5243b5c93fa14c846adb6cb6e758a8c5, type: 3}
+      - {fileID: 21300000, guid: 86b76f498df65924cb11630aea976599, type: 3}
+      - {fileID: 21300000, guid: e9193d0e4452f4d4c868d723d0fc7646, type: 3}
+      walkUp:
+      - {fileID: 21300000, guid: adc4484f04ead444ba60a416619f1fce, type: 3}
+      - {fileID: 21300000, guid: 6273d3bcaea4d414383c02ff61316468, type: 3}
+      - {fileID: 21300000, guid: c2f64843766c8734a91132a44a442f4b, type: 3}
+      - {fileID: 21300000, guid: 388fe54966057304ba72124a238326d6, type: 3}
+      sleep:
+      - {fileID: 21300000, guid: d38fa0930bb6b874492491cc5b7d66e5, type: 3}
+      - {fileID: 21300000, guid: 724ad8e8a92f38041bbaf51b8ca49e2c, type: 3}
+      eat:
+      - {fileID: 21300000, guid: 8e52f56ba87e7d944b6ced7290601de8, type: 3}
+      - {fileID: 21300000, guid: ac28e04224c96414da6f6a849d52f61e, type: 3}
+    shearedSprites:
+      walkDown:
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      walkSide:
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      walkUp:
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      sleep:
+      - {fileID: 0}
+      - {fileID: 0}
+      eat:
+      - {fileID: 0}
+      - {fileID: 0}
+  - species: 4
+    displayName: "B\xF2 tr\u1EAFng"
+    description: "Cho S\u1EEFa b\xF2 t\u01B0\u01A1i m\u1ED7i ng\xE0y. \u0110\u1EBFn
+      g\u1EA7n nh\u1EA5n [E] \u0111\u1EC3 v\u1EAFt s\u1EEFa."
+    isLargeAnimal: 1
+    buyPrice: 1500
+    maturityDays: 3
+    produceIntervalDays: 1
+    harvestMode: 1
+    harvestActionVerb: "V\u1EAFt s\u1EEFa b\xF2"
+    baseProduct: {fileID: 11400000, guid: 501b60ad82cf3904584cd1f29b116fe7, type: 2}
+    deluxeProduct: {fileID: 11400000, guid: d1a30ed931e4efc4a89b592d7511e9cb, type: 2}
+    maxDeluxeChance: 0.45
+    icon: {fileID: 21300000, guid: c038b60caf3e4d54f8790c7bc1a9c1b0, type: 3}
+    adultSprites:
+      walkDown:
+      - {fileID: 21300000, guid: 446ddfb86e7ed9b42bfa0acead1c3c2b, type: 3}
+      - {fileID: 21300000, guid: 3cd87633f571de742a3225d4e42bd167, type: 3}
+      - {fileID: 21300000, guid: 3f3525874365eac4d9aaba2e15b2168c, type: 3}
+      - {fileID: 21300000, guid: 0a186a6954905754fa1b7454a7d27ebb, type: 3}
+      walkSide:
+      - {fileID: 21300000, guid: c038b60caf3e4d54f8790c7bc1a9c1b0, type: 3}
+      - {fileID: 21300000, guid: 29e5b620214cdee4ab4f1a731d8f7e86, type: 3}
+      - {fileID: 21300000, guid: 451f1d1ca3841384fb710d88b81493e2, type: 3}
+      - {fileID: 21300000, guid: 10b0ea18f5e4c4d4885b6b0999c0cf22, type: 3}
+      walkUp:
+      - {fileID: 21300000, guid: 72fd73e18a4916640942f0a5015c2039, type: 3}
+      - {fileID: 21300000, guid: 8ed9ac3a52ef1c6479aea58c2630ec79, type: 3}
+      - {fileID: 21300000, guid: 77de2e8b2dff9784e908bb0697c07cd2, type: 3}
+      - {fileID: 21300000, guid: 86af025346d4de445adb13181106a42e, type: 3}
+      sleep:
+      - {fileID: 21300000, guid: c832bc6a5ab64d8469e7baa4e0cf1cd0, type: 3}
+      - {fileID: 21300000, guid: 9ee8aa4f5ea92184da294f7a23d3c3d7, type: 3}
+      eat:
+      - {fileID: 21300000, guid: 685b0e857d26f4f419c0b5d1a7e42bbd, type: 3}
+      - {fileID: 21300000, guid: ac6408d0c84f6db4c9b15c5eafb20160, type: 3}
+    babySprites:
+      walkDown:
+      - {fileID: 21300000, guid: 72b775cbd79fb4d429d7824764f1d454, type: 3}
+      - {fileID: 21300000, guid: eeab21dd2fed0ec408283613aceb7178, type: 3}
+      - {fileID: 21300000, guid: 17ea2e810118ca143916d36a9bf28e4a, type: 3}
+      - {fileID: 21300000, guid: 57ffa85c7c070a4409c2046d356c4394, type: 3}
+      walkSide:
+      - {fileID: 21300000, guid: 8c45686874f02224f9b0f9982c8c51ac, type: 3}
+      - {fileID: 21300000, guid: 786061f05ee66f04882841144813e7ef, type: 3}
+      - {fileID: 21300000, guid: 8e6dfed0218f2b34bb4a155b9827b987, type: 3}
+      - {fileID: 21300000, guid: 4d07ab6e4b6f98046a83e77ca91efde8, type: 3}
+      walkUp:
+      - {fileID: 21300000, guid: e10ce0511dadd584cac722606e700424, type: 3}
+      - {fileID: 21300000, guid: 07e81ae9746278a45b998fc423ded348, type: 3}
+      - {fileID: 21300000, guid: 00e4e179d3ec53d4cacf8f7a1911b8a9, type: 3}
+      - {fileID: 21300000, guid: 0f160da1a7833cd42b46af05080710f2, type: 3}
+      sleep:
+      - {fileID: 21300000, guid: 15f44a5829c822e48a36296c012ac66b, type: 3}
+      - {fileID: 21300000, guid: 6f30ff59901233f459ed3ccac2f83f08, type: 3}
+      eat:
+      - {fileID: 21300000, guid: 33c4290b9ca039a44a85c88caf7295ab, type: 3}
+      - {fileID: 21300000, guid: 5c2b22d0f2e2e5f4fa59066c0ceb2cda, type: 3}
+    shearedSprites:
+      walkDown:
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      walkSide:
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      walkUp:
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      sleep:
+      - {fileID: 0}
+      - {fileID: 0}
+      eat:
+      - {fileID: 0}
+      - {fileID: 0}
+  - species: 5
+    displayName: "B\xF2 n\xE2u"
+    description: "Gi\u1ED1ng b\xF2 s\u1EEFa hi\u1EC1n l\xE0nh, cho S\u1EEFa b\xF2
+      \u0111\u1EC1u \u0111\u1EB7n m\u1ED7i ng\xE0y."
+    isLargeAnimal: 1
+    buyPrice: 1500
+    maturityDays: 3
+    produceIntervalDays: 1
+    harvestMode: 1
+    harvestActionVerb: "V\u1EAFt s\u1EEFa b\xF2"
+    baseProduct: {fileID: 11400000, guid: 501b60ad82cf3904584cd1f29b116fe7, type: 2}
+    deluxeProduct: {fileID: 11400000, guid: d1a30ed931e4efc4a89b592d7511e9cb, type: 2}
+    maxDeluxeChance: 0.45
+    icon: {fileID: 21300000, guid: c9bf384754f18194fb2ecdf8d29a72b3, type: 3}
+    adultSprites:
+      walkDown:
+      - {fileID: 21300000, guid: ef37108e34b10be4892b5edea8b6a348, type: 3}
+      - {fileID: 21300000, guid: 9329d439a8833804884984d6957116bf, type: 3}
+      - {fileID: 21300000, guid: f6bcbddc3fb91cc4db6bc431363a9f41, type: 3}
+      - {fileID: 21300000, guid: 001b912c94f4bc64ea1bc8119f83893f, type: 3}
+      walkSide:
+      - {fileID: 21300000, guid: c9bf384754f18194fb2ecdf8d29a72b3, type: 3}
+      - {fileID: 21300000, guid: 9989567da4bb5354384bba493d80ee10, type: 3}
+      - {fileID: 21300000, guid: 57c76a4a3c72bcb4ab5d6696297757d6, type: 3}
+      - {fileID: 21300000, guid: 422fe0f811e008149b34b41f46b0035a, type: 3}
+      walkUp:
+      - {fileID: 21300000, guid: fb2606ea5f055bb4a9d20041bb2e5681, type: 3}
+      - {fileID: 21300000, guid: ccb2631954a60574b95bac3d2e8b55d5, type: 3}
+      - {fileID: 21300000, guid: d5aca9b09a396704093a352c731b99d6, type: 3}
+      - {fileID: 21300000, guid: c589ad4e1af09934eb766563ab7fe872, type: 3}
+      sleep:
+      - {fileID: 21300000, guid: 78e520f26fa3a084c88733ed0ba1e9bf, type: 3}
+      - {fileID: 21300000, guid: 1d77d0bc00cb62046866da2b8ca23e80, type: 3}
+      eat:
+      - {fileID: 21300000, guid: 777c4f66e74d35d42b3018756681d17c, type: 3}
+      - {fileID: 21300000, guid: 7bd02f15871af254fbaab29d90f75452, type: 3}
+    babySprites:
+      walkDown:
+      - {fileID: 21300000, guid: b0b59c5775a00c448871a15afd44f5ba, type: 3}
+      - {fileID: 21300000, guid: e18ab6b4664f8bd498fe8807393cdd4c, type: 3}
+      - {fileID: 21300000, guid: 11ae573467309784eafeb9a9c293aae9, type: 3}
+      - {fileID: 21300000, guid: 4707d6abf4370fe4abbc4fa363f50496, type: 3}
+      walkSide:
+      - {fileID: 21300000, guid: 887b9a0998075ba42b1caf3e6bd916fe, type: 3}
+      - {fileID: 21300000, guid: 9f3bb5a5423d46446ba0dfaf6dc5747d, type: 3}
+      - {fileID: 21300000, guid: 53b5e85ae737ec04686f076007911849, type: 3}
+      - {fileID: 21300000, guid: 5d89c25bfeaae3c4f99f1d7012274773, type: 3}
+      walkUp:
+      - {fileID: 21300000, guid: 1371f3e762647c446b6eb40d2ea87eb8, type: 3}
+      - {fileID: 21300000, guid: 1d66684b70ddb3e43abd313d1426e61d, type: 3}
+      - {fileID: 21300000, guid: b7720410647257d429dac230116ba321, type: 3}
+      - {fileID: 21300000, guid: 8e3ed2bc6b8f0cb4a98470ef45f27f6e, type: 3}
+      sleep:
+      - {fileID: 21300000, guid: 33b0b573a0a05fd4c961d8aa57d1f245, type: 3}
+      - {fileID: 21300000, guid: b7ed3be46e1fe3040a3b5dfcb060652f, type: 3}
+      eat:
+      - {fileID: 21300000, guid: 2ab4532644831924597996f77faf7ca0, type: 3}
+      - {fileID: 21300000, guid: 2abed9cd2fee8bf44b30360dba7c2e54, type: 3}
+    shearedSprites:
+      walkDown:
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      walkSide:
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      walkUp:
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      sleep:
+      - {fileID: 0}
+      - {fileID: 0}
+      eat:
+      - {fileID: 0}
+      - {fileID: 0}
+  - species: 6
+    displayName: "D\xEA"
+    description: "Cho S\u1EEFa d\xEA gi\xE1 tr\u1ECB cao m\u1ED7i 2 ng\xE0y. Nh\u1EA5n
+      [E] \u0111\u1EC3 v\u1EAFt s\u1EEFa."
+    isLargeAnimal: 1
+    buyPrice: 2500
+    maturityDays: 3
+    produceIntervalDays: 2
+    harvestMode: 1
+    harvestActionVerb: "V\u1EAFt s\u1EEFa d\xEA"
+    baseProduct: {fileID: 11400000, guid: d4de3e235d6ffc9469562de4c7d44fba, type: 2}
+    deluxeProduct: {fileID: 11400000, guid: 2b83254b1233a0d47b15dc9c006b02f8, type: 2}
+    maxDeluxeChance: 0.42
+    icon: {fileID: 21300000, guid: 09df862d2a48b3448ac83933e2af6f8d, type: 3}
+    adultSprites:
+      walkDown:
+      - {fileID: 21300000, guid: 11dba1a6f0762714db924de7c6e569ec, type: 3}
+      - {fileID: 21300000, guid: 246b74975eda50a4fb897aaa54d3e280, type: 3}
+      - {fileID: 21300000, guid: aeca9f11b470c1843ad26b0776bce025, type: 3}
+      - {fileID: 21300000, guid: 8c712b42ce0d0a141bc7e9404ab05e62, type: 3}
+      walkSide:
+      - {fileID: 21300000, guid: 09df862d2a48b3448ac83933e2af6f8d, type: 3}
+      - {fileID: 21300000, guid: b266c1c5def485445a40fd04d80a3229, type: 3}
+      - {fileID: 21300000, guid: 58a6e7cf0faf97a4eb859da231ed9133, type: 3}
+      - {fileID: 21300000, guid: e46433bdf7423a44ab33cf34327f7283, type: 3}
+      walkUp:
+      - {fileID: 21300000, guid: 38106a68a9a936742ac3ba3643fad580, type: 3}
+      - {fileID: 21300000, guid: 6f0468d064b16444ca62b4a1ddd3b38d, type: 3}
+      - {fileID: 21300000, guid: aa3894f00cc77e0408d7df44252e0608, type: 3}
+      - {fileID: 21300000, guid: 730dc5e421ecc7b44a88ba2cfed23dde, type: 3}
+      sleep:
+      - {fileID: 21300000, guid: 12724c5ec9d5ffe48ae8e15bbf8fbf55, type: 3}
+      - {fileID: 21300000, guid: bb4564d742cfa3a4fbf5286c7020b3ec, type: 3}
+      eat:
+      - {fileID: 21300000, guid: 97ec375235c1ace4f93adfbaf5f369f1, type: 3}
+      - {fileID: 21300000, guid: f361836b6ea0e8e48ab5abdfc80e88fc, type: 3}
+    babySprites:
+      walkDown:
+      - {fileID: 21300000, guid: 9de6df40ec8fb9247888291e8c70c8a4, type: 3}
+      - {fileID: 21300000, guid: b82ff585e1e6ea44ab730aea6592d933, type: 3}
+      - {fileID: 21300000, guid: 59de80546a9738f4d8848feda0f49131, type: 3}
+      - {fileID: 21300000, guid: a43d89a8b9e825b49b966e99d75dd64e, type: 3}
+      walkSide:
+      - {fileID: 21300000, guid: 238b4ec678eeefc4098551f439c1e828, type: 3}
+      - {fileID: 21300000, guid: 7b5ee6909f2386746afd058284302a83, type: 3}
+      - {fileID: 21300000, guid: 2e43e8b6428529145821eaa8c16156bd, type: 3}
+      - {fileID: 21300000, guid: 4b4d0735bb311a240b8e96558f06f9e4, type: 3}
+      walkUp:
+      - {fileID: 21300000, guid: 9f346b1b787aef147ba75b520df85e21, type: 3}
+      - {fileID: 21300000, guid: d7b79c33e5929f146a127a38f7e8a0c1, type: 3}
+      - {fileID: 21300000, guid: 3110a2acf76ac6d4da71ad9fa2b68d9c, type: 3}
+      - {fileID: 21300000, guid: b29eefdfdc7458245be63b9005ace785, type: 3}
+      sleep:
+      - {fileID: 21300000, guid: 86b13f728ee96534e9d4e840ed88cc0d, type: 3}
+      - {fileID: 21300000, guid: 09c81b82f1d23dd45a73d7b611130b44, type: 3}
+      eat:
+      - {fileID: 21300000, guid: 37701ef8b8d483d43b69a127dacea14d, type: 3}
+      - {fileID: 21300000, guid: bc7e92ab16956e04d9f24d78175ba7ab, type: 3}
+    shearedSprites:
+      walkDown:
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      walkSide:
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      walkUp:
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      sleep:
+      - {fileID: 0}
+      - {fileID: 0}
+      eat:
+      - {fileID: 0}
+      - {fileID: 0}
+  - species: 7
+    displayName: "C\u1EEBu"
+    description: "Cho Len c\u1EEBu m\u1EC1m m\u1ECBn m\u1ED7i 2 ng\xE0y. Nh\u1EA5n
+      [E] \u0111\u1EC3 x\xE9n l\xF4ng!"
+    isLargeAnimal: 1
+    buyPrice: 3000
+    maturityDays: 3
+    produceIntervalDays: 2
+    harvestMode: 1
+    harvestActionVerb: "X\xE9n l\xF4ng c\u1EEBu"
+    baseProduct: {fileID: 11400000, guid: 0b8d36c5e84adf34f8f1df16cddb1dea, type: 2}
+    deluxeProduct: {fileID: 0}
+    maxDeluxeChance: 0
+    icon: {fileID: 21300000, guid: 9e965005b161f0046ba8ce0b5443d261, type: 3}
+    adultSprites:
+      walkDown:
+      - {fileID: 21300000, guid: e778764dc10c3bd4ca4552b71c45861d, type: 3}
+      - {fileID: 21300000, guid: 70f3a79d72dbb6349b06af57e9a16b40, type: 3}
+      - {fileID: 21300000, guid: 4ba5ead995e57c74db5838ac0076c78e, type: 3}
+      - {fileID: 21300000, guid: 38e78ec528b11ee45a050770e243a285, type: 3}
+      walkSide:
+      - {fileID: 21300000, guid: 9e965005b161f0046ba8ce0b5443d261, type: 3}
+      - {fileID: 21300000, guid: b3ac96108e21cb744868a59c7145711d, type: 3}
+      - {fileID: 21300000, guid: 5960c91b949a7f44aab133c55e3efca8, type: 3}
+      - {fileID: 21300000, guid: b909d5ae3bcefe24d8abf791673c042a, type: 3}
+      walkUp:
+      - {fileID: 21300000, guid: 0773cbf530633104bbcf6f36877f569c, type: 3}
+      - {fileID: 21300000, guid: f5dacbf7290c7f64d9ce1405f4c7a3fd, type: 3}
+      - {fileID: 21300000, guid: e3f4eb05c54a41c4991b130b7ad0467f, type: 3}
+      - {fileID: 21300000, guid: cc8bc4bd57b310c4ba795b5eef1921d7, type: 3}
+      sleep:
+      - {fileID: 21300000, guid: 9222d5491a9c6584995dd1918bfc0d0c, type: 3}
+      - {fileID: 21300000, guid: ef7dde99dec151e42bbe6e5398405517, type: 3}
+      eat:
+      - {fileID: 21300000, guid: f3bbc8a7b5932904da8fc8c37143a402, type: 3}
+      - {fileID: 21300000, guid: e9cfe88ee82548744bf304f7f5eae13b, type: 3}
+    babySprites:
+      walkDown:
+      - {fileID: 21300000, guid: 453f4e36360131043bf673c6153ae92d, type: 3}
+      - {fileID: 21300000, guid: e32c581ba8b97384880c07a18eb4510c, type: 3}
+      - {fileID: 21300000, guid: c2d26563fca211f45b314f986e3f2143, type: 3}
+      - {fileID: 21300000, guid: da7de049e9f35594a8d4f9b271c9d57c, type: 3}
+      walkSide:
+      - {fileID: 21300000, guid: b0a26a5d1cf3cb84eb8334953dddd272, type: 3}
+      - {fileID: 21300000, guid: d9ebb73b569c13d4d9352185c16465e7, type: 3}
+      - {fileID: 21300000, guid: 84bdbe501418103458514f244f197eb8, type: 3}
+      - {fileID: 21300000, guid: 527a137d13510db4c9a0113acaf15d7b, type: 3}
+      walkUp:
+      - {fileID: 21300000, guid: f81970059ce295e4d92a30b837a3eafa, type: 3}
+      - {fileID: 21300000, guid: 0896e4f8ea8bb9e4b9f9cea24140881f, type: 3}
+      - {fileID: 21300000, guid: 5f70a1904a5166d49a74ec7e962ad223, type: 3}
+      - {fileID: 21300000, guid: 745dc17ca9c4c3f4090e5c844cd3619e, type: 3}
+      sleep:
+      - {fileID: 21300000, guid: 71d704ea4bc20854bb4ae373b6005bec, type: 3}
+      - {fileID: 21300000, guid: 9af3411c7252beb49be51a662c4769c6, type: 3}
+      eat:
+      - {fileID: 21300000, guid: 2270b0b66c800e545ab8248c256d05aa, type: 3}
+      - {fileID: 21300000, guid: 386bd60f9e071654d85b92ef966a78d6, type: 3}
+    shearedSprites:
+      walkDown:
+      - {fileID: 21300000, guid: ea8c4817feb855a40a3c4dc56637dd6f, type: 3}
+      - {fileID: 21300000, guid: 633cbe73adc07e24f913866ef2f3b317, type: 3}
+      - {fileID: 21300000, guid: 194dd51bb9c14514e9a03490afd1838a, type: 3}
+      - {fileID: 21300000, guid: 65d280316e7bbc543b216cd911d6e137, type: 3}
+      walkSide:
+      - {fileID: 21300000, guid: a599306dcb337d449a86626346c25bbf, type: 3}
+      - {fileID: 21300000, guid: aa3090d9e3047044a90884055f551d25, type: 3}
+      - {fileID: 21300000, guid: 3b60c6f3eba8a224980c85bd7a5a7ee0, type: 3}
+      - {fileID: 21300000, guid: a6376e41e80fd8345b285791f16e1842, type: 3}
+      walkUp:
+      - {fileID: 21300000, guid: 32cb7a28201577c4ab84aa5a8f4ce523, type: 3}
+      - {fileID: 21300000, guid: 38d962332047f404687257d69d8cfee7, type: 3}
+      - {fileID: 21300000, guid: 17dfbdb91c64536499644a9991875df8, type: 3}
+      - {fileID: 21300000, guid: 599105e64a2544f448b78d9bffcc1a9e, type: 3}
+      sleep:
+      - {fileID: 21300000, guid: 9edc15645ead88346b6774cf195fe8be, type: 3}
+      - {fileID: 21300000, guid: 51f28807d2149124abb0c164fea53143, type: 3}
+      eat:
+      - {fileID: 21300000, guid: 75b4cbf4c8998104d919491c9ba03e5b, type: 3}
+      - {fileID: 21300000, guid: 817e76fcdfcd8b848944bdd09d81e3f7, type: 3}
+  - species: 8
+    displayName: "L\u1EE3n"
+    description: "\u0110\xE0o N\u1EA5m Truffle c\u1EF1c k\u1EF3 \u0111\u1EAFt gi\xE1
+      ngay ngo\xE0i b\xE3i ch\u0103n th\u1EA3!"
+    isLargeAnimal: 1
+    buyPrice: 4500
+    maturityDays: 4
+    produceIntervalDays: 1
+    harvestMode: 0
+    harvestActionVerb: "Nh\u1EB7t n\u1EA5m"
+    baseProduct: {fileID: 11400000, guid: fd5aa79b393466b49ad2ff52d60c7569, type: 2}
+    deluxeProduct: {fileID: 0}
+    maxDeluxeChance: 0
+    icon: {fileID: 21300000, guid: baa0d2c635feebb4e90bd046d6aeab6d, type: 3}
+    adultSprites:
+      walkDown:
+      - {fileID: 21300000, guid: 6f8e21388d76fe443827c3ee1abf7b05, type: 3}
+      - {fileID: 21300000, guid: cc02e68d82d6dd84a8013ec6a34892bc, type: 3}
+      - {fileID: 21300000, guid: 7dd0b57910295f64381ebf503eca5fec, type: 3}
+      - {fileID: 21300000, guid: 41766c2d6dc67aa4d828ae120d65d972, type: 3}
+      walkSide:
+      - {fileID: 21300000, guid: baa0d2c635feebb4e90bd046d6aeab6d, type: 3}
+      - {fileID: 21300000, guid: fbb7dfea4b538bb42b549cbf896bed59, type: 3}
+      - {fileID: 21300000, guid: b6a52a03108137d4092115a20578b085, type: 3}
+      - {fileID: 21300000, guid: 13e640a96c4a2a04f9421cd942b6566d, type: 3}
+      walkUp:
+      - {fileID: 21300000, guid: 0314e001a8bd6c4439ddc460cbd2384d, type: 3}
+      - {fileID: 21300000, guid: 3c55901ac49ec0d458fd02c346c5a7cd, type: 3}
+      - {fileID: 21300000, guid: 7cddcdba2b62b354fa4e42760dc310f7, type: 3}
+      - {fileID: 21300000, guid: c0947a3a14ef24449b2691d391a5a82b, type: 3}
+      sleep:
+      - {fileID: 21300000, guid: 91a91021757df344fa9c7579c10368e7, type: 3}
+      - {fileID: 21300000, guid: 0f1ebe74b6b7eb44fa671043876f9a19, type: 3}
+      eat:
+      - {fileID: 21300000, guid: e309c65052e73e246a73d61961f39956, type: 3}
+      - {fileID: 21300000, guid: a76e094a26bc098429557eb4c641241d, type: 3}
+    babySprites:
+      walkDown:
+      - {fileID: 21300000, guid: 6a17f271461b89246bd0dce0c14ae7d9, type: 3}
+      - {fileID: 21300000, guid: 889700532ee9a514c8116c2b58224b1a, type: 3}
+      - {fileID: 21300000, guid: de913c80ddfcedf45b4f2a2d8aa31d1e, type: 3}
+      - {fileID: 21300000, guid: ad5357bfd47b57148a10b3c8d9d0c7d0, type: 3}
+      walkSide:
+      - {fileID: 21300000, guid: d18c7313234959f4b81edf5a8a7b441d, type: 3}
+      - {fileID: 21300000, guid: b88a0ec491c3a71499d664bb8961bfe4, type: 3}
+      - {fileID: 21300000, guid: 90f6facc5c598914fa54303ffb19d0a0, type: 3}
+      - {fileID: 21300000, guid: 2fed35756dcda5a4eb172450e2cc4466, type: 3}
+      walkUp:
+      - {fileID: 21300000, guid: 803ed93f548e4c5478d598882ba8bf74, type: 3}
+      - {fileID: 21300000, guid: 5f40c5560db75434b84580202a4fa0a6, type: 3}
+      - {fileID: 21300000, guid: 33c783432c34acc44bc23011840eb972, type: 3}
+      - {fileID: 21300000, guid: 570db7b976e7f6648922eb30b6e5416d, type: 3}
+      sleep:
+      - {fileID: 21300000, guid: ec512d85a27a2c7408ab5bee95e0d9a9, type: 3}
+      - {fileID: 21300000, guid: 77edf3db6aa46c14fa16cc78eb4e0361, type: 3}
+      eat:
+      - {fileID: 21300000, guid: bdf29f36de955064eb89d887ccc3fd03, type: 3}
+      - {fileID: 21300000, guid: 4ef8ea000db28014aa12b9b4feae419a, type: 3}
+    shearedSprites:
+      walkDown:
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      walkSide:
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      walkUp:
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      - {fileID: 0}
+      sleep:
+      - {fileID: 0}
+      - {fileID: 0}
+      eat:
+      - {fileID: 0}
+      - {fileID: 0}
+  hayItem: {fileID: 11400000, guid: 600af4645c8652b4d9c4c23fbda7ede9, type: 2}
+  troughEmptySprite: {fileID: 21300000, guid: f8861089bf85a5d418ff627029d90d07, type: 3}
+  troughFullSprite: {fileID: 21300000, guid: 821cd9a2531a7864cb707d73e730e1a4, type: 3}
+  heartEmoteSprite: {fileID: 21300000, guid: ceed0988bfe155148a10822363191047, type: 3}
+  hungryEmoteSprite: {fileID: 21300000, guid: 317c16c2cf2fc794dba02501b6695f9e, type: 3}
+  shadowSprite: {fileID: 21300000, guid: 85e1b9d56cd6f4f49b21fe275c3ac1e3, type: 3}
+  petSound: {fileID: 8300000, guid: 255d5472999e8c7459e5ee76283bd7ec, type: 3}
+  harvestSound: {fileID: 8300000, guid: a9a57f0675cd97c4093f0de3d5c740c3, type: 3}
+  feedSound: {fileID: 8300000, guid: 00e7c1cf684cece438b40a75c26afd6b, type: 3}
+  defaultPastureCapacity: 12

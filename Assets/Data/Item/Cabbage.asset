@@ -12,11 +12,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 707c5d3807643ef448927b1966877d29, type: 3}
   m_Name: Cabbage
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  equipment: {fileID: 0}
   itemID: cabbage
-  itemName: "B\u1EAFp c\u1EA3i"
-  icon: {fileID: -2785533952315014158, guid: 14dcee14d6ac31d4ab551cfcd4703df5, type: 3}
-  description: "C\xE2y tr\u1ED3ng cu\u1ED9n l\xE1 tr\xF2n x\xF2e to, s\u1EA3n l\u01B0\u1EE3ng
-    thu ho\u1EA1ch cao. Th\u01B0\u1EDDng d\xF9ng \u0111\u1EC3 l\xE0m nguy\xEAn li\u1EC7u
-    cho c\xE1c m\xF3n salad, mu\u1ED1i chua (kimchi/sauerkraut) ho\u1EB7c giao c\xE1c
-    \u0111\u01A1n h\xE0ng n\xF4ng s\u1EA3n l\u1EDBn."
+  itemName: "B\u1EAFp c\u1EA3i t\xEDm"
+  icon: {fileID: 21300000, guid: 85d50eddc450a2e438b40a194ce87af6, type: 3}
+  description: "N\xF4ng s\u1EA3n B\u1EAFp c\u1EA3i t\xEDm (Red Cabbage) t\u01B0\u01A1i
+    ngon. Gi\xE1 b\xE1n: 260 xu."
   maxStack: 99
+  collectablePrefab: {fileID: 48809981479351336, guid: e6c1c65840bdb4d43b72c2a0b0e3b941, type: 3}
+  itemCategory: 0
+  toolType: 0
+  buyPrice: 520
+  sellPrice: 260

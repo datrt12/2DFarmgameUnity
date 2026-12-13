@@ -1,0 +1,80 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e0a9c8f692d6de4ea6e066dedbdcc7f, type: 3}
+  m_Name: FarmingSettings
+  m_EditorClassIdentifier: Assembly-CSharp::FarmingSettings
+  waterCapacity: 20
+  wetGrowthMultiplier: 1.1
+  wateringCan: {fileID: 11400000, guid: 608dff17e018da94a9a8bd60503ce037, type: 2}
+  canLevels:
+  - {fileID: 21300000, guid: 132582b2d829ed4438cb17aa9d22657a, type: 3}
+  - {fileID: 21300000, guid: 9a49a5a361209bd4fb33b437818a4d51, type: 3}
+  - {fileID: 21300000, guid: 9fd0c23181048e5458ed74937cde1acc, type: 3}
+  pouringCanSprite: {fileID: 21300000, guid: 39ac5ecdf1496fe4885f9695318de76d, type: 3}
+  dryTiles:
+  - {fileID: 11400000, guid: 655ee2f3f5561cc4eaf4a07c3be2ff1e, type: 2}
+  - {fileID: 11400000, guid: b1ab913b93cfba0498f8284037bcdc9f, type: 2}
+  - {fileID: 11400000, guid: 0b50d569d5eacfe49b42eb48d877c4ef, type: 2}
+  - {fileID: 11400000, guid: f5297a8aad1b53f4c80d6bb89a060d95, type: 2}
+  - {fileID: 11400000, guid: 979ea5a82318054438ad0bf83070c37b, type: 2}
+  - {fileID: 11400000, guid: e4e324b42ebcef7478ae38e377c87eae, type: 2}
+  - {fileID: 11400000, guid: fadbacdf69402b8448386e13325426bc, type: 2}
+  - {fileID: 11400000, guid: 98eec8a065794804f82d01db8758c455, type: 2}
+  - {fileID: 11400000, guid: ea14f815dada63045b5741863d2351eb, type: 2}
+  - {fileID: 11400000, guid: cc36234ad5c03af4095607db56f90dbe, type: 2}
+  - {fileID: 11400000, guid: a6d6f81e7b332df45a7bf5430f55db39, type: 2}
+  - {fileID: 11400000, guid: 0ab8d03c02fe2d04fad09e33691ae37c, type: 2}
+  - {fileID: 11400000, guid: 903e749f5e699274a96c408e59a27cb1, type: 2}
+  - {fileID: 11400000, guid: 921538170684e124eb02a269e354493a, type: 2}
+  - {fileID: 11400000, guid: 81494ff8de4cba340be9f764eebb2bb0, type: 2}
+  - {fileID: 11400000, guid: 01110052f1228254492aebfd79259bf9, type: 2}
+  wetTiles:
+  - {fileID: 11400000, guid: d57015d32acf2304ca11c398f1697e64, type: 2}
+  - {fileID: 11400000, guid: b61d14af7eeb01445a4737b25ab696a2, type: 2}
+  - {fileID: 11400000, guid: 8f32b29a330c3934a8b908309d784b39, type: 2}
+  - {fileID: 11400000, guid: 1f225125e3e6925419f0c5b9ac80edd7, type: 2}
+  - {fileID: 11400000, guid: c08eec156f996b049a70aaec3b96116f, type: 2}
+  - {fileID: 11400000, guid: ad8a9f6d7159c8e44a52af26e8b42c55, type: 2}
+  - {fileID: 11400000, guid: 9dfb73f5ddd5d7b4d8886efe4edea0fe, type: 2}
+  - {fileID: 11400000, guid: 9fbd46ce6bf5f8740993cb55d59e3fdc, type: 2}
+  - {fileID: 11400000, guid: a540164ff55a24649ab4fd3851adaf77, type: 2}
+  - {fileID: 11400000, guid: fd83f6940d3a5434ea3560002f029ffa, type: 2}
+  - {fileID: 11400000, guid: 4e80bbcf772e0384fbcdd1ed00ebb48d, type: 2}
+  - {fileID: 11400000, guid: 0a6bb27e208faef488b1e8ed2b31dd47, type: 2}
+  - {fileID: 11400000, guid: 47ab91e80c46c9f41bdefff6f75737a8, type: 2}
+  - {fileID: 11400000, guid: 702696b9a69f0bf4fb7b8a295504e861, type: 2}
+  - {fileID: 11400000, guid: facbd6aa5e083774fb8e0e64a1a1daa6, type: 2}
+  - {fileID: 11400000, guid: 2f76e25465ff80a47a264bbafd38825a, type: 2}
+  snowTiles:
+  - {fileID: 11400000, guid: d6cbeec709006554ca8daa779a44602d, type: 2}
+  - {fileID: 11400000, guid: 076770d2092744249b5997ba81908ff1, type: 2}
+  - {fileID: 11400000, guid: 92f34ece460127c42ab1fff55899fb76, type: 2}
+  - {fileID: 11400000, guid: d89c7fb2eca09e543a407e6f814e3336, type: 2}
+  - {fileID: 11400000, guid: 434d63be26bf4aa439f65022cf6c84ef, type: 2}
+  - {fileID: 11400000, guid: de57b08bb8d3a75418ccbf51ba7eca2a, type: 2}
+  - {fileID: 11400000, guid: 0c4f1b9baebea6044ab5b47504ff2b88, type: 2}
+  - {fileID: 11400000, guid: f9ab79deb0ec9324f98fe422bf00bbd5, type: 2}
+  - {fileID: 11400000, guid: 2e50d1ef60e2329479c3cb5eabbdd527, type: 2}
+  - {fileID: 11400000, guid: c6f0313cea1c0394c9a85756ea496115, type: 2}
+  - {fileID: 11400000, guid: 105519c36ba66fb46a1c25f07bb622d7, type: 2}
+  - {fileID: 11400000, guid: 65bd2d0db5b161e40a0560c06f772fbb, type: 2}
+  - {fileID: 11400000, guid: e8f696f5ed747bc4eabbbcf3e478a311, type: 2}
+  - {fileID: 11400000, guid: a3a0e79c728aeb64dbc81df011c04662, type: 2}
+  - {fileID: 11400000, guid: b8de5c424556a9f46bd33ef96e8b1ab3, type: 2}
+  - {fileID: 11400000, guid: 7b16b3f080420d84aac1a27a4ca6de24, type: 2}
+  bubble: {fileID: 21300000, guid: 57f08841e1d6e034ca389009f31ac5b0, type: 3}
+  tail: {fileID: 21300000, guid: 42fb8b3e98befdd4aa8f3f398788eac4, type: 3}
+  noticeIcons: {fileID: 11400000, guid: b1b8c858dd3a1eb458d76f5de760b1c8, type: 2}
+  wateringSound: {fileID: 8300000, guid: b989e00886e1ef5459b2be4a9276f87d, type: 3}
+  refillSound: {fileID: 8300000, guid: 4181eb1c538e36546ad278f4a675efb2, type: 3}
+  dailyRainChance: 0.2
+  weatherSeed: 271828

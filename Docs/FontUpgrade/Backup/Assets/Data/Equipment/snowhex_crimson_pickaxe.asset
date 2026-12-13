@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 707c5d3807643ef448927b1966877d29, type: 3}
+  m_Name: snowhex_crimson_pickaxe
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  equipment: {fileID: 11400000, guid: c2cd9950d5d0ea9409bbec0afa83ca3e, type: 2}
+  itemID: snowhex_crimson_pickaxe
+  itemName: "Cu\u1ED1c chim \xB7 Crimson"
+  icon: {fileID: 21300000, guid: 7c3f74d5e2deef94f997fcf27046f3f3, type: 3}
+  description: "\u0110\u1EADp \u0111\xE1 v\xE0 qu\u1EB7ng; qu\u1EB7ng s\xE2u c\u1EA7n
+    cu\u1ED1c chim c\u1EA5p cao."
+  maxStack: 1
+  collectablePrefab: {fileID: 8025403121160253124, guid: 5fcb96649656d544ebf12d3e8fb75426, type: 3}
+  itemCategory: 1
+  toolType: 4
+  buyPrice: 0
+  sellPrice: 0

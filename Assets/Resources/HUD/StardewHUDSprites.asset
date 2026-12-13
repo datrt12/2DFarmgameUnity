@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1a9ec72590c3ab147b4d962982bc048a, type: 3}
+  m_Name: StardewHUDSprites
+  m_EditorClassIdentifier: Assembly-CSharp::FarmGame.HUD.Stardew.StardewHUDSprites
+  dayTimeMoneyBox: {fileID: 21300000, guid: ab70f565db8f0c948a5e05cd76e80d0f, type: 3}
+  clockHandArrow: {fileID: 21300000, guid: b0562c17f754f904f81117068594e9d5, type: 3}
+  questBadge: {fileID: 21300000, guid: 7b21a621665c24f4483ce1815e94b4e0, type: 3}
+  weatherSunny: {fileID: 21300000, guid: a99606678acda2b4c97d0e0e27ff5437, type: 3}
+  weatherRainy: {fileID: 21300000, guid: a1e87e6425e869b40885e567f1d4abb7, type: 3}
+  weatherStorm: {fileID: 21300000, guid: 536dd6b5702fe5a4789c7e3ab5355405, type: 3}
+  weatherSpringWind: {fileID: 21300000, guid: 6ce5699ec83a54643853b74cafabb755, type: 3}
+  weatherAutumnWind: {fileID: 21300000, guid: e4c61ff6aa28bc94fa8f4684fcd432d3, type: 3}
+  weatherSnow: {fileID: 21300000, guid: af5d470d9cd44c94591708bc6784cc7e, type: 3}
+  seasonSpring: {fileID: 21300000, guid: 3306c45a5000fa647ae1343e58f1a6d9, type: 3}
+  seasonSummer: {fileID: 21300000, guid: e68298177b55f9f499127c063e8e18b7, type: 3}
+  seasonAutumn: {fileID: 21300000, guid: 1bdaf8a46657584488135a31faafbc93, type: 3}
+  seasonWinter: {fileID: 21300000, guid: 87eecd35195496347b8e8d048d36b018, type: 3}
+  energyBarFrame: {fileID: 21300000, guid: 82a6481f401843443b0118f7d5042b67, type: 3}
+  healthBarFrame: {fileID: 21300000, guid: baadbc3eb7eb21b43919b6f5e7e4f046, type: 3}
+  woodFrame9Slice: {fileID: 21300000, guid: 25df13df4ae0bbe4082bbfdd9b93301a, type: 3}
+  parchmentFrame9Slice: {fileID: 21300000, guid: 02e0afc9378bb7441896e97d6fd53124, type: 3}
+  scrollPlaque9Slice: {fileID: 21300000, guid: 7ec4ca653613374469a8eb824f178e97, type: 3}

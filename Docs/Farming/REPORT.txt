@@ -1,0 +1,136 @@
+BÁO CÁO HOÀN THIỆN FARMING — 22/11/2026
+Unity thực tế: 6000.3.24f1 (Unity 6.3).
+
+1. Kết quả gameplay
+
+Đã nối chu trình nhặt cuốc → cuốc đất → chọn bình tưới → lấy nước cạnh sông bằng E → tưới → gieo hạt → xem thời gian cây → duy trì đất ướt → thu hoạch.
+
+Project hiện dùng Inventory 20 ô và Hotbar dọc 7 ô từ lần nâng cấp trước. Farming dùng trực tiếp Inventory/Hotbar này. Các phím 1–6 tiếp tục chọn sáu ô đầu; phím 7 chọn ô thứ bảy.
+
+Cuốc giữ nguyên Item ID "hue" và GUID cũ. Bình tưới có ID "watering_can", maxStack 1, dung lượng mặc định 20. Bình được cấp một lần vào ô trống qua DungeonPlayer/Inventory hiện có; nếu túi đầy, việc cấp chờ đến khi có chỗ. Flag cấp công cụ và lượng nước nằm trong save chung.
+
+Mỗi ô đất có Untilled/TilledDry/TilledWet riêng. Hai trạng thái đã cuốc cùng dùng hình dạng hàng xóm, nên tưới một ô không làm thay đổi đường viền cả luống. Hệ autotile tương đương dùng 256 mask hàng xóm, chuẩn hóa thành 47 hình dạng cho mỗi loại đất. Ground giữ nguyên; DirtSoil là lớp tile riêng.
+
+Tưới ô khô tốn đúng một nước. Ô đã ướt không tốn nước. Nguồn nước dùng Tilemap + TileBase allowlist + collider bờ được khai báo; vật cản khác chặn lấy nước. Scene không có nguồn nước vẫn an toàn.
+
+Gieo chỉ thành công trên đất ướt, ô chưa có cây và hạt còn trong slot đã chọn. Animation impact mới trừ một hạt. Đổi vật phẩm giữa thao tác sẽ hủy thao tác cũ. Thu hoạch giữ giao dịch Inventory hiện có và không trao thưởng hai lần khi Animation Event lặp.
+
+Cây tích lũy theo phút game: đất khô 1.0, đất ướt 1.1. Không cộng dồn khi tưới nhiều lần. Thời gian đến giai đoạn tiếp và thu hoạch được chia cho tốc độ hiện tại. Mặc định CropData đã được chuyển sang 1440 phút game mỗi giai đoạn; có thể chỉnh từng loại cây trong Inspector. Dữ liệu legacyStageSeconds hỗ trợ chuyển tiến trình cũ.
+
+Mưa ngẫu nhiên theo ngày Calendar, dùng weatherSeed để cùng một ngày có cùng dự báo ở cả scene đang tải và scene chưa tải. dailyRainChance mặc định 0.2. Mùa dùng GameDate.Season hiện có: xuân tháng 1–3, hạ 4–6, thu 7–9, đông 10–12. Mùa đông luôn không mưa. Đầu ngày đất khô lại, rồi các ô ngoài trời được làm ướt nếu ngày đó mưa. coveredAreas loại trừ đất có mái che.
+
+Tooltip dùng một Canvas/TMP chung trên Player, nền trắng, viền tối, góc bo, đuôi chỉ cây và thanh tiến trình. Hover cây hoặc hướng vào cây rồi nhấn E để xem. Tooltip bám Camera, giới hạn trong màn hình, đổi phía ở mép trên và không bắt raycast. Khi trưởng thành, nội dung đổi thành "Có thể thu hoạch ngay". Thanh nước nằm sát slot bình tưới được chọn và chỉ hiện khi cầm bình.
+
+Save chung lưu scene path, cell, trạng thái đất, cây/seed ID, stage, tiến trình, thời điểm gieo/cập nhật, bình tưới và thời tiết. Khi trở lại scene, tiến trình được bù theo từng ngày Calendar và trạng thái mưa của ngày đó. Không tạo đồng hồ hoặc SaveManager thứ hai.
+
+2. Script đã sửa/hoàn thiện trong phần nâng cấp
+
+Assets/Script/Farming/CropData.cs
+Assets/Script/Farming/CropPlant.cs
+Assets/Script/Farming/FarmCropManager.cs
+Assets/Script/Farming/FarmSoilManager.cs
+Assets/Script/Farming/FarmInteractionTarget.cs
+Assets/Script/Farming/FarmStartingCrops.cs
+Assets/Script/Farming/FarmActionFeedback.cs
+Assets/Script/Player/PlayerFarmActions.cs
+Assets/Script/Player/PlayerHeldItem.cs
+Assets/Script/Player/PlayerToolController.cs
+Assets/Script/Inventory/UI/HotBarUI.cs
+Assets/Script/World/FarmGameTime.cs
+Assets/Script/Dungeon/DungeonPlayer.cs
+Assets/Script/Dungeon/DungeonSaveData.cs
+Assets/Editor/FarmActionPlayModeChecks.cs
+
+Script bổ sung, đã được gắn/cấu hình qua builder:
+Assets/Script/Farming/FarmingSettings.cs
+Assets/Script/Farming/WateringCanController.cs
+Assets/Script/Farming/WaterSourceDetector.cs
+Assets/Script/Farming/FarmWeather.cs
+Assets/Script/Farming/FarmRainVisual.cs
+Assets/Script/Farming/FarmHUDUI.cs
+Assets/Editor/FarmingUpgradeBuilder.cs
+Assets/Editor/FarmingUpgradeChecks.cs
+Assets/Editor/FarmingEditorCommands.cs
+
+Tái sử dụng FarmCursor, FarmPlantingController, ItemData, ItemCategory, ToolType.WateringCan, Inventory, SceneTransition và hệ animation bốn hướng sẵn có. Không tạo Hotbar/Inventory/đồng hồ thứ hai. Atlas công cụ chứa icon và ba mức nước, không có chuỗi frame cuốc; thao tác tưới/lấy nước dùng pose Plant bốn hướng và hiệu ứng giọt nước của hệ animation hiện có.
+
+3. Prefab, Scene, Tilemap và ScriptableObject
+
+Assets/Prefabs/Player.prefab: WateringCanController, FarmHUDUI, Settings, input E và font.
+Assets/Resources/FarmTimeSystem.prefab: FarmWeather, FarmRainVisual, sprite mưa và splash.
+Assets/Vung1.unity: các tham chiếu Player/FarmingSettings, Ground/DirtSoil, nguồn nước Pond and stream (12 TileBase, 24 collider bờ), hiển thị vật phẩm cuốc đặt sẵn. Cuốc ở tọa độ gần (-3, 1) đã được sửa sprite bị mất; collider và scale gốc giữ nguyên, chỉ visual con được chuẩn hóa khoảng 0.48 unit.
+Assets/Vung2.unity, Assets/Scenes/Vung2.unity, Assets/Scenes/Dungeon.unity: cấu hình các Player hiện có. Các scene này không có SoilManager hoặc nguồn nước tự nhiên đã khai báo; không tự thêm vùng đất/sông mới vào chúng.
+
+Assets/Data/Item/Hoe.asset
+Assets/Data/Item/WateringCan.asset
+Assets/Data/Equipment/snowhex_{wood,copper,silver,gold,diamond,crimson}_hoe.asset: icon cuốc.
+Assets/Resources/DungeonContent.asset: catalog nhận diện bình khi Load.
+Assets/Resources/FarmingSettings.asset: cấu hình nước, bonus, tile, UI và mưa.
+Assets/Data/Crop/{CarrotCrop,beetrootCrop,CabbageCrop,CauliflowerCrop,KaleCrop,ParsnipCrop,PotatoCrop,PumpkinCrop,RadishCrop,SunflowerCrop,WheatCrop}.asset: đơn vị thời gian phát triển theo phút game và giá trị chuyển đổi dữ liệu cũ.
+Assets/Art/FarmingUpgrade/FarmInteract.asset: tham chiếu action Interact/New action đã có, binding <Keyboard>/e.
+Assets/Art/FarmingUpgrade/Tiles/: 47 tile Dry và 47 tile Wet; Settings giữ bảng 256 mask cho từng trạng thái.
+Assets/Art/FarmingUpgrade/{SoilDry.png,SoilWet.png,CropBubble.png,CropTail.png,NoticeIcons.png,NoticeIcons.asset}: atlas tile và UI/TMP inline icon.
+
+4. Tài nguyên nguồn
+
+Assets/Titemap/CocotasFarm_Starter/atlas/tools_hoe_watering_can.png
+Assets/Titemap/CocotasFarm_Starter/atlas/tilled_dry.png
+Assets/Titemap/CocotasFarm_Starter/atlas/tilled_wet.png
+Assets/Art/Rain/rain light.png
+Assets/Art/Rain/rain splash.png (6 frame sẵn có)
+
+Atlas công cụ thực tế 256x64. Bốn vùng alpha có bounds (9+64*i,9) đến (54+64*i,52), nằm trọn trong rect được cắt (8+64*i,8,48,46). Icon cuốc lấy vùng 0, bình lấy vùng 3. Không cắt lẫn icon kế bên.
+Atlas đất 256x256 được phân tích các đoạn cạnh/góc, bỏ nền cỏ khỏi tile dẫn xuất và lấy mẫu về 16x16 để hợp với lưới hiện có. Các góc lõm và cạnh dưới đã được hiệu chỉnh bằng kiểm tra hình ảnh. Các sprite dùng trong gameplay và nguồn liên quan đều Point, Uncompressed, 16 PPU, không mipmap. Audit chi tiết ở asset-audit.json.
+
+5. Kiểm thử thực tế
+
+Compile Unity: không có lỗi C#; EditorUtility.scriptCompilationFailed = false.
+EditMode: 26/26 test Passed. Bao gồm Calendar, Trading (23 assertion) và Dungeon (379 assertion, 3000 floor được sinh).
+PlayMode: 8/8 test Passed (DungeonFarmRegressionTests và InventoryInteractionTests), chạy lại sau khi sửa UI. Hồi quy animation/thu hoạch gồm 64 assertion; đã cập nhật điều kiện đất ướt và hủy thao tác khi đổi slot.
+Farming integration: 61/61 check Passed. Có dùng phím E thật qua InputSystem trong kiểm tra refill, Animation Event, nguồn nước/vật cản, hết nước, hạt không bị trừ khi thất bại, tăng trưởng 100/110%, tăng tốc đồng hồ, mưa/mái che/mùa đông, Save/Load, đi-về Vùng 1/Vùng 2, bù tiến trình scene chưa tải và thu hoạch.
+Khởi động phiên Play Mode mới: Player.Start đọc lại file lưu, cây age=3240, đất ướt, bình 14/20, chỉ một bình. Kết quả ở restart-results.txt.
+Audit 4 scene: 0 Missing Script. Player prefab không có Missing Script; 512 tham chiếu bảng tile khô/ướt đều hợp lệ.
+UI đã xem ảnh 1280x720, 960x540, mép màn hình, đất khô, cây chín và trời mưa. Thanh nước 14/20 có chiều rộng 70%; thanh cây có chiều rộng 45%, không chỉ thay giá trị fillAmount trên Image không sprite.
+Không ghi nhận NullReferenceException/MissingReferenceException trong lần integration hoàn tất.
+
+Minh chứng:
+runtime-results.txt
+tests-summary.txt
+restart-results.txt
+visual-results.txt
+scene-audit.json
+asset-audit.json
+gameplay-1280.png
+gameplay-960.png
+rain-1280.png
+tooltip-dry.png
+tooltip-mature.png
+tooltip-edge.png
+
+6. Phạm vi còn lại
+
+Không còn bước Inspector bắt buộc để chơi chu trình trong Vùng 1.
+Project chưa có clip tưới/lấy nước phù hợp trong các audio asset được kiểm tra. Hai hook wateringSound/refillSound đã sẵn trong FarmingSettings nhưng chưa gán clip.
+Đã kiểm tra logic Dungeon và giao dịch cùng các hồi quy được nêu; không tuyên bố đã chơi thủ công toàn bộ hội thoại NPC hay cả 100 tầng Dungeon trong lần này.
+Muốn thêm ao/sông ở map mới: gắn WaterSourceDetector vào Tilemap nước, khai báo validWaterTiles và bankColliders. Muốn thêm mái che trên đất: đưa collider mái che vào coveredAreas của SoilManager.
+
+7. Cách sử dụng
+
+Vào Vùng 1, nhặt cuốc đặt sẵn gần (-3,1); hạt giống có ở vùng pickup gần đó hoặc NPC bán hạt hiện có.
+Nhấn Tab mở túi, kéo cuốc, bình tưới và hạt vào các slot nhanh. Chọn bằng 1–6 (hoặc slot 7 hiện có).
+Chọn cuốc, đứng trong phạm vi ô đất hợp lệ rồi nhấn chuột trái.
+Chọn bình, đứng cạnh sông/ao, quay mặt vào nước và nhấn E; cũng có thể nhấn chuột trái vào ô nước trong phạm vi. Bình mới được cấp bắt đầu đầy; khi đã dùng bớt nước có thể nạp lại.
+Chọn bình và nhấn chuột trái vào đất khô, hoặc đứng hướng vào ô rồi nhấn E để tưới.
+Chọn hạt và nhấn chuột trái vào đất đã ướt.
+Di chuột lên cây, hoặc quay mặt vào cây và nhấn E khi cầm vật phẩm khác, để xem tooltip. Đất khô vẫn tăng trưởng 100%; tưới lại để trở về 110%.
+Khi cây chín, chuyển khỏi bình tưới (có thể chọn cuốc hoặc slot trống), nhấn chuột trái vào cây để thu hoạch.
+
+8. Cấu hình và chạy lại kiểm tra
+
+FarmingSettings.asset: waterCapacity, wetGrowthMultiplier, dailyRainChance, weatherSeed, âm thanh tùy chọn.
+CropData.stageDuration: phút game mỗi giai đoạn.
+FarmSoilManager: blockedTilemaps, coveredAreas, outdoors.
+Menu FarmGame/Farming/Apply Watering Upgrade: cấu hình lại asset/scene, giữ Inventory và các ID hiện có.
+Menu FarmGame/Farming/Run Integration Checks: tự chạy trong Play Mode, dùng file lưu riêng trong Docs/Farming.
+Menu FarmGame/Farming/Open Isolated Preview: xem thử với file lưu riêng.
+Các bản sao asset trước khi builder thay đổi nằm trong Docs/Farming/Backup.

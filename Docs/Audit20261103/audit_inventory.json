@@ -1,0 +1,385 @@
+{
+  "scripts": [
+    {
+      "path": "Assets/Editor/FarmActionPlayModeChecks.cs",
+      "lines": 146,
+      "sha256": "c58b020129e03f3ddc1da61648e1757eca609b7f7aa9a4056bc94a1b163aca06"
+    },
+    {
+      "path": "Assets/Editor/FarmInventoryUIDesigner.cs",
+      "lines": 277,
+      "sha256": "70e8fc2b8537735d494a8a8d661f811ed9ea2f6d43b8c36c06a8fe4470807b32"
+    },
+    {
+      "path": "Assets/Editor/FarmTestSetup.cs",
+      "lines": 74,
+      "sha256": "c80bef00d25b1a3141ba004612f6296622fe8481d0db4451f08011d174dc68be"
+    },
+    {
+      "path": "Assets/Editor/FarmTimeChecks.cs",
+      "lines": 67,
+      "sha256": "86d0f76c28348cac3c6b5ed6b567064fa70958991bd30e1e38fb72839d349ed2"
+    },
+    {
+      "path": "Assets/Editor/FarmTimeSystemBuilder.cs",
+      "lines": 88,
+      "sha256": "f3359ad418e4e39dc1f4e9f31b164a5135f8d365f0de6d10b3404b44ca8680f4"
+    },
+    {
+      "path": "Assets/Editor/GameCalendarBuilder.cs",
+      "lines": 85,
+      "sha256": "051e350cebf485aaa2dbaaac0b9aa59dbed9ad642fcca556fc1828b0fe983d1b"
+    },
+    {
+      "path": "Assets/Editor/PlayerFarmAnimationPreview.cs",
+      "lines": 83,
+      "sha256": "212dde74d9238d8b9f17bac7a05978afab2f97745c929e6a82ec4e6c9a9d43e6"
+    },
+    {
+      "path": "Assets/Editor/PlayerFarmAnimatorBuilder.cs",
+      "lines": 220,
+      "sha256": "c60065908eccaf83d2026735a7f275c9318d9f3b2549e1d6847fc8a51818dc2e"
+    },
+    {
+      "path": "Assets/Editor/TradingChecks.cs",
+      "lines": 44,
+      "sha256": "165a03aa90d686ac2dbb172f4df7e0f4901651e04eeab7bf6a0679b37ab28a14"
+    },
+    {
+      "path": "Assets/Editor/TradingSceneBuilder.cs",
+      "lines": 93,
+      "sha256": "a3e3ac99d7fc64f017ac2f7115ecba62299b2e9e5e4e8b402b8dfc75bc1e53c9"
+    },
+    {
+      "path": "Assets/Editor/Vung1FarmDesigner.cs",
+      "lines": 495,
+      "sha256": "e3104066878215e66cf9ace669a9220f6bd232cb5cf0ba25f07fbd5ef9239892"
+    },
+    {
+      "path": "Assets/Script/Dialogue/DialogueData.cs",
+      "lines": 37,
+      "sha256": "f463919dd2250a20e95c9743e6093759a500e7b08d8f38f811b7f5e3c2d375e1"
+    },
+    {
+      "path": "Assets/Script/Dialogue/DialogueManager.cs",
+      "lines": 561,
+      "sha256": "e64e1e0906e60bdc0a13385be1150945d431a4eb7e116075988d1453d06728a0"
+    },
+    {
+      "path": "Assets/Script/Dialogue/UI/DialogueUI.cs",
+      "lines": 43,
+      "sha256": "1db44bebed3e706a5b550f8650cf5f7e9c0fdc8db3d2c67af3e51ca4a9f7379e"
+    },
+    {
+      "path": "Assets/Script/Economy/PlayerCurrency.cs",
+      "lines": 57,
+      "sha256": "250bc059002b606a2906ea465f6678d793a793368e6e1c0c7bf707a172a0ead7"
+    },
+    {
+      "path": "Assets/Script/Economy/UI/MoneyUI.cs",
+      "lines": 64,
+      "sha256": "5fff83ba4ba3da93e91e8bc4ec66e74a1497f4b84906264c251ffdf3d223a08e"
+    },
+    {
+      "path": "Assets/Script/Farming/CropData.cs",
+      "lines": 31,
+      "sha256": "5b2d7b218f925391ed888752e98b974af4c7bcc092a5f68a320c35642a782ed9"
+    },
+    {
+      "path": "Assets/Script/Farming/CropPlant.cs",
+      "lines": 72,
+      "sha256": "41fa54df753ae3492401ccc00ae5b7543c147f0ab2039dc9688f3012c778e53e"
+    },
+    {
+      "path": "Assets/Script/Farming/FarmActionFeedback.cs",
+      "lines": 30,
+      "sha256": "921a380bf48ab88442223df2a355a8e2c42c46aa3533a452f57ffc4f714539d0"
+    },
+    {
+      "path": "Assets/Script/Farming/FarmCropManager.cs",
+      "lines": 143,
+      "sha256": "9e064ba9c106a96f70c15e5b960387b24f10d99c7809455795ca70d2f80e4e01"
+    },
+    {
+      "path": "Assets/Script/Farming/FarmCursor.cs",
+      "lines": 50,
+      "sha256": "a734dd67aa4d7a88c666f8a8777f875f2ccb88c4e819ddb7296ac30186fd2eb8"
+    },
+    {
+      "path": "Assets/Script/Farming/FarmInteractionTarget.cs",
+      "lines": 145,
+      "sha256": "fcf2de14c84af90e1a8fa1877efb7128b4ae7b1af3342caedec2fe010a996298"
+    },
+    {
+      "path": "Assets/Script/Farming/FarmPlantingController.cs",
+      "lines": 15,
+      "sha256": "3819681eb0f7675a0837c5da2ca4258bbdceed1a493c491de0d890ca2dd034c9"
+    },
+    {
+      "path": "Assets/Script/Farming/FarmSoilManager.cs",
+      "lines": 174,
+      "sha256": "89d29f9ade71836490d3e32319cf433131829abcf836e8bacd7a2d3c7a9048c5"
+    },
+    {
+      "path": "Assets/Script/Farming/FarmStartingCrops.cs",
+      "lines": 31,
+      "sha256": "a42ddf7eccc08463d816a848772f452952493b5d4963fe0e3a65c55055139992"
+    },
+    {
+      "path": "Assets/Script/Inventory/Inventory.cs",
+      "lines": 387,
+      "sha256": "44badf9058ed761865a06cb21e8e5b38ae8f19bca3d4b49eeed6eb0db0f0f424"
+    },
+    {
+      "path": "Assets/Script/Inventory/UI/FarmInventoryPresentation.cs",
+      "lines": 115,
+      "sha256": "a2cfbd5204ba1f83be7fd0a08bd80effd3f753180def09eb3a2905859251ca21"
+    },
+    {
+      "path": "Assets/Script/Inventory/UI/HotBarUI.cs",
+      "lines": 179,
+      "sha256": "8579751d8db07fc017af50fab4a3ff4f990bd8b4ad6ab7e6f47441ffde2f4366"
+    },
+    {
+      "path": "Assets/Script/Inventory/UI/InventorySlotUI.cs",
+      "lines": 61,
+      "sha256": "1994288954878bea1689eb2195560cc40e395223e07ce865e52e91d637fdf8e2"
+    },
+    {
+      "path": "Assets/Script/Inventory/UI/InventoryUI.cs",
+      "lines": 78,
+      "sha256": "cb3ce20fd7e0213b424c9ffefe6f4119701976a075c94147988f2696d5ae1342"
+    },
+    {
+      "path": "Assets/Script/Items/Collectable.cs",
+      "lines": 31,
+      "sha256": "d762be0e5f76039147027c988d6ecf2798299221cc6ad22e7232e1b7b361dd25"
+    },
+    {
+      "path": "Assets/Script/Items/DropItem.cs",
+      "lines": 54,
+      "sha256": "dd9150fc1b2d6f4a337b3cddca11a96ebfc1f1d7da15f22f90f64217d7981f38"
+    },
+    {
+      "path": "Assets/Script/Items/ItemCategory.cs",
+      "lines": 6,
+      "sha256": "2747b49c52e5a789828ba64ec814a7aa30a7daa92c940908ba8833cb944fe78b"
+    },
+    {
+      "path": "Assets/Script/Items/ItemData.cs",
+      "lines": 28,
+      "sha256": "0a22b9dd144063a1adef92c60b9a5f02442531fe760579de0227a8cf20617ee2"
+    },
+    {
+      "path": "Assets/Script/Items/ItemStack.cs",
+      "lines": 14,
+      "sha256": "5eff7accb55f9431566db93a3f0dfa3ee562d3edfb9e2e94c11a17cdc9cef25a"
+    },
+    {
+      "path": "Assets/Script/Items/ToolType.cs",
+      "lines": 9,
+      "sha256": "370b67f9cc45a24e5d5d79a1562b703eff5161165b40859ca4b9d317eb0a55c4"
+    },
+    {
+      "path": "Assets/Script/NPC/NPCController.cs",
+      "lines": 215,
+      "sha256": "8bdfd1ba3f5ff4985b4107e54e9dff56f6c0bc3ea629280cd0bc9b77ba4910b3"
+    },
+    {
+      "path": "Assets/Script/NPC/NPCInteraction.cs",
+      "lines": 88,
+      "sha256": "bcdf9b714e79e51d5a87282ef1f3b30b4ee2969f83361cb5d58bf66f46a7934c"
+    },
+    {
+      "path": "Assets/Script/Player/Player.cs",
+      "lines": 8,
+      "sha256": "2f1da78ee032ace64cb89ddac4fdf7a93189dccb8361e6936d1e84da5a2ed9bd"
+    },
+    {
+      "path": "Assets/Script/Player/PlayerFarmActions.cs",
+      "lines": 102,
+      "sha256": "458e909dab072e884287cf61c79b34bc158bf4269f44c703adff040895b2918a"
+    },
+    {
+      "path": "Assets/Script/Player/PlayerHeldItem.cs",
+      "lines": 100,
+      "sha256": "67d362456623a6d8b79d5cd2dc58c4626d74ce90855d85c53575120b7f0a9751"
+    },
+    {
+      "path": "Assets/Script/Player/PlayerMovement.cs",
+      "lines": 36,
+      "sha256": "fe9db115237012f03797b099d0511d2ec54e051e3376e8fbe7398d102a60329f"
+    },
+    {
+      "path": "Assets/Script/Player/PlayerPersistence.cs",
+      "lines": 19,
+      "sha256": "1122ef4a6dbc242e2b8ed61bffd3c58f69c695773ff57b3f7b7699b5b0666579"
+    },
+    {
+      "path": "Assets/Script/Player/PlayerToolController.cs",
+      "lines": 16,
+      "sha256": "4d37372e52343392d0bb6715a7ba3f75156c0e4d1c9e3ddcd81cbbb9da7093ef"
+    },
+    {
+      "path": "Assets/Script/Tests/CurrencyTest.cs",
+      "lines": 51,
+      "sha256": "d1bd5401975405901a53501451a852078c0ece02516f980b2e308db9b317e95f"
+    },
+    {
+      "path": "Assets/Script/Tests/ItemPriceTest.cs",
+      "lines": 31,
+      "sha256": "fd2e9a6721cc2a31e851411481b85e8dcb888aa343840910b2b1d26f6fd3e6a8"
+    },
+    {
+      "path": "Assets/Script/Tests/SellItemTest.cs",
+      "lines": 126,
+      "sha256": "e91ce91a27a8937aba1132cc102e986c1a20fa815b74471a410c89ac2c5b9168"
+    },
+    {
+      "path": "Assets/Script/Trading/NPCMerchant.cs",
+      "lines": 13,
+      "sha256": "97780c6e44ac05424e1041537e17b1b69c1db55bf148318b18472fcdda8b8d35"
+    },
+    {
+      "path": "Assets/Script/Trading/TradeOffer.cs",
+      "lines": 23,
+      "sha256": "e572549b26685e5942a3ff91ce06fed8378ad60defb02fe750f892f3900ed67e"
+    },
+    {
+      "path": "Assets/Script/Trading/TradeProgress.cs",
+      "lines": 27,
+      "sha256": "a491fbfe214b37724f10c2f6c94ce1ab394ae5ef9303cccfa9bd182e41c213a0"
+    },
+    {
+      "path": "Assets/Script/Trading/TradingService.cs",
+      "lines": 68,
+      "sha256": "953eb1ee1570d358828d23867667417477ce3c6c9e1a8e717c90d1f99ab59a50"
+    },
+    {
+      "path": "Assets/Script/Trading/TradingSlotUI.cs",
+      "lines": 42,
+      "sha256": "90adb2614ab8e7d5c6b19f42eb1d120e939b35a9ead9438bf2b4a6ba9ca5a3c2"
+    },
+    {
+      "path": "Assets/Script/Trading/TradingUI.cs",
+      "lines": 176,
+      "sha256": "05323d8ba01354bdeed9210bb25e5ec695adc1b7f991184a6e980845d83a3066"
+    },
+    {
+      "path": "Assets/Script/Trading/TradingViewFactory.cs",
+      "lines": 23,
+      "sha256": "13dcb81a91eeeed7669af7704240dd07cef2efb986e08af42a98b3bc30219bf5"
+    },
+    {
+      "path": "Assets/Script/UI/UIManager.cs",
+      "lines": 19,
+      "sha256": "7fe50b1c654ec12a2e2b6285e3a157bd502b1588a7909f5212d2a36e99dcee2f"
+    },
+    {
+      "path": "Assets/Script/World/CalendarUI.cs",
+      "lines": 107,
+      "sha256": "0aa9779a39a71ecf06cdbc7a5c2ef0b4be1c6e90aa8c73897644c2de9cd1b2eb"
+    },
+    {
+      "path": "Assets/Script/World/Camera/CinemachineTargetSetup.cs",
+      "lines": 46,
+      "sha256": "e3d35c9c61ab7fe2eda11c4253031185c5b44c89d399f90ffe17f4f6ffcbbc31"
+    },
+    {
+      "path": "Assets/Script/World/Camera/MapTransition.cs",
+      "lines": 36,
+      "sha256": "ad65136e92cd6fb07bddc407761dab9c964ed38474b7d1606b6c6384994ca52e"
+    },
+    {
+      "path": "Assets/Script/World/FarmGameTime.cs",
+      "lines": 101,
+      "sha256": "52786cf35ecd37481148fb4e92d0833ff29f7a47cac56eda97154cfd4e5c185b"
+    },
+    {
+      "path": "Assets/Script/World/FarmTimePresentation.cs",
+      "lines": 56,
+      "sha256": "79819446a81bf2bb99ced7f56438d797bca5b086cab2ad10b6d6f0a623092487"
+    },
+    {
+      "path": "Assets/Script/World/GameDate.cs",
+      "lines": 35,
+      "sha256": "ae87f9d66ab5760945d424be7310b25af0c3938b142f62ff881f12c1eeba51ba"
+    },
+    {
+      "path": "Assets/Script/World/GameTimeUI.cs",
+      "lines": 26,
+      "sha256": "7c92a8e2b56e7dd01a6369de6c77f9da4fad0aca3a7e2aae16b7ad97f7310fb4"
+    },
+    {
+      "path": "Assets/Script/World/Scenes/SceneSpawnManager.cs",
+      "lines": 34,
+      "sha256": "968a127dc234eff86be916b7e5b8f8d530268393534402cbfcf1ca0e985e309f"
+    },
+    {
+      "path": "Assets/Script/World/Scenes/SceneTransition.cs",
+      "lines": 41,
+      "sha256": "3659134ac4662e442a6bde2d7bcc80f0e7055801563c7ddb3b9f290ada6bb382"
+    },
+    {
+      "path": "Assets/Script/World/SeasonType.cs",
+      "lines": 1,
+      "sha256": "f3371fba26d8fe3b8ecce870008c2c547e771c449b60bf5ae3e32ce32e1b85f7"
+    },
+    {
+      "path": "Assets/Script/World/WorldDepthSorting.cs",
+      "lines": 31,
+      "sha256": "091281e229eaafb09dd260fdcad0404261f118957c3fac32818fe20276d6193a"
+    },
+    {
+      "path": "Assets/Tests/Editor/GameDateTests.cs",
+      "lines": 22,
+      "sha256": "c7ab7f3c82537993b904f68dc07374908671a5d99f0fd6c853ad273eba270859"
+    },
+    {
+      "path": "Assets/Tests/Editor/TradingTransactionTests.cs",
+      "lines": 15,
+      "sha256": "b0f3862c958c637470ca11ced0aba2f94f05ccc49291a81f619c940786c6c46f"
+    }
+  ],
+  "features": [
+    "Di chuyển và trạng thái nhân vật",
+    "Dữ liệu và danh mục vật phẩm",
+    "Túi đồ và ngăn xếp",
+    "Giao diện túi đồ và hotbar",
+    "Nhặt và thả vật phẩm",
+    "Xác định ô và con trỏ canh tác",
+    "Cuốc đất và hoàn nguyên đất",
+    "Gieo hạt và đăng ký cây",
+    "Sinh trưởng và thu hoạch",
+    "Animation làm nông và vật cầm",
+    "Đồng hồ lịch và mùa",
+    "Hiệu ứng ngày đêm và âm thanh",
+    "NPC đi lại và hội thoại",
+    "Tiền và HUD kinh tế",
+    "Giao dịch NPC và kéo thả nguyên liệu",
+    "Bản đồ camera va chạm và chuyển vùng",
+    "Tồn tại qua scene và lưu tải game",
+    "Công cụ Editor và bảo đảm chất lượng"
+  ],
+  "sceneSummary": [
+    [
+      "Assets/Vung1.unity",
+      "Có",
+      602,
+      "InventorySlotUI ×29; WorldDepthSorting ×214; DialogueUI ×1; DialogueManager ×1; FarmInventoryPresentation ×1; TradingSlotUI ×13; TradingUI ×1; CinemachineTargetSetup ×3; SceneTransition ×1; MapTransition ×3; Inventory ×1; PlayerPersistence ×1; PlayerCurrency ×1; UIManager ×1; HotBarUI ×1; NPCController ×1; NPCInteraction ×1; NPCMerchant ×1; ItemPriceTest ×1; FarmCursor ×1; MoneyUI ×1; InventoryUI ×1; FarmSoilManager ×1; FarmCropManager ×1; FarmStartingCrops ×1; FarmInteractionTarget ×1"
+    ],
+    [
+      "Assets/Vung2.unity",
+      "Có",
+      4,
+      "CinemachineTargetSetup ×1; SceneSpawnManager ×1"
+    ],
+    [
+      "Assets/Scenes/Vung2.unity",
+      "Không",
+      0,
+      ""
+    ]
+  ],
+  "testJob": "211555fc3fa64ac0ad84146660d1ed18"
+}

@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e748c3c27310bf64dbd1d71403852475, type: 3}
+  m_Name: PotatoCrop
+  m_EditorClassIdentifier: Assembly-CSharp::CropData
+  cropName: "Khoai t\xE2y"
+  seedItem: {fileID: 11400000, guid: b14864376b13431cb408f3ae117be495, type: 2}
+  growthSprites:
+  - {fileID: -4541760308731362826, guid: 46e86f9302a63c648a72da9da5b0033b, type: 3}
+  - {fileID: 2382208071769853359, guid: 1deff070fae62164e9488c22d02ab255, type: 3}
+  - {fileID: -6210164549916450422, guid: 0d81f4115d4d037448f1b284e80c4855, type: 3}
+  - {fileID: 1293537405293182323, guid: dcb03b41bc35db24a81cc9a074edde7c, type: 3}
+  - {fileID: -1840190759907527076, guid: aae517317a83a3144b9e225f93960f36, type: 3}
+  - {fileID: -8837905132163604103, guid: 30c8ed1964d72fe4f9d98ae7036d2ec3, type: 3}
+  stageDuration: 3
+  harvestItem: {fileID: 11400000, guid: 7d0654d096264844abeb9c89d384d5d0, type: 2}
+  harvestAmount: 1
+  matureDropDelay: 0

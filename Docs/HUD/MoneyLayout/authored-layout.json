@@ -1,0 +1,47 @@
+[
+  {
+    "name": "MoneyUI",
+    "type": "Image",
+    "position": "(-329.00, -39.00)",
+    "size": "(190.00, 44.00)",
+    "anchorMin": "(1.00, 1.00)",
+    "anchorMax": "(1.00, 1.00)",
+    "pivot": "(0.50, 0.50)",
+    "scale": "(1.00, 1.00, 1.00)",
+    "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+    "sprite": "Assets/Titemap/CocotasFarm_Starter/png/coins_sign.png",
+    "font": null,
+    "fontSize": 0.0,
+    "enabled": true
+  },
+  {
+    "name": "MoneyIcon",
+    "type": "Image",
+    "position": "(-72.00, 1.00)",
+    "size": "(25.00, 25.00)",
+    "anchorMin": "(0.50, 0.50)",
+    "anchorMax": "(0.50, 0.50)",
+    "pivot": "(0.50, 0.50)",
+    "scale": "(1.00, 1.00, 1.00)",
+    "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+    "sprite": "Assets/Titemap/CocotasFarm_Starter/png/coins_icon.png",
+    "font": null,
+    "fontSize": 0.0,
+    "enabled": true
+  },
+  {
+    "name": "MoneyText",
+    "type": "TextMeshProUGUI",
+    "position": "(14.00, 1.00)",
+    "size": "(139.00, 31.00)",
+    "anchorMin": "(0.50, 0.50)",
+    "anchorMax": "(0.50, 0.50)",
+    "pivot": "(0.50, 0.50)",
+    "scale": "(1.00, 1.00, 1.00)",
+    "color": "RGBA(0.250, 0.160, 0.100, 1.000)",
+    "sprite": null,
+    "font": "Assets/UI/FarmTheme/FarmText.asset",
+    "fontSize": 20.0,
+    "enabled": true
+  }
+]

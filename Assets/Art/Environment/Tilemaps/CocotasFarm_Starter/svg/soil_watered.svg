@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="64" height="64" viewBox="0 0 64 64">
+<title>soil_watered</title>
+<desc>Cocotas Farm by Cocotas Lab. Layered vector source.</desc>
+<g id="drop"><clipPath id="soil_watered-clip1"><path d="M32,6 C34.55,13.65 49,25.55 49,39.15 A17,17 0 0 1 15,39.15 C15,25.55 29.45,13.65 32,6 Z"/></clipPath><path d="M32,6 C34.55,13.65 49,25.55 49,39.15 A17,17 0 0 1 15,39.15 C15,25.55 29.45,13.65 32,6 Z" fill="#3F88BE"/><g clip-path="url(#soil_watered-clip1)"><path d="M32,6 C34.55,13.65 49,25.55 49,39.15 A17,17 0 0 1 15,39.15 C15,25.55 29.45,13.65 32,6 Z" fill="#5DBDDD" transform="translate(-4,-4)"/><path d="M28.29,37.2 C26.97,40.83 24.42,43.24 22.61,42.58 C20.79,41.92 20.39,38.44 21.71,34.8 C23.03,31.17 25.58,28.76 27.39,29.42 C29.21,30.08 29.61,33.56 28.29,37.2 Z" fill="#B8EAF2"/></g><path d="M32,6 C34.55,13.65 49,25.55 49,39.15 A17,17 0 0 1 15,39.15 C15,25.55 29.45,13.65 32,6 Z" fill="none" stroke="#2D3B5E" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g><g id="shine"><path d="M36.6,45 A2.4,2.4 0 1 0 41.4,45 A2.4,2.4 0 1 0 36.6,45 Z" fill="#B8EAF2"/></g>
+</svg>

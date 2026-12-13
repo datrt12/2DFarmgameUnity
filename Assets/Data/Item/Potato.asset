@@ -12,12 +12,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 707c5d3807643ef448927b1966877d29, type: 3}
   m_Name: Potato
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  equipment: {fileID: 0}
   itemID: potato
   itemName: "Khoai t\xE2y"
-  icon: {fileID: -8837905132163604103, guid: 2e4f26dc70c49fe47ba02f89f6d3a45a, type: 3}
-  description: "C\u1EE7 m\u1ECDc d\u01B0\u1EDBi l\xF2ng \u0111\u1EA5t, khi thu ho\u1EA1ch
-    c\xF3 t\u1EC9 l\u1EC7 nh\u1EADn th\xEAm nhi\u1EC1u c\u1EE7 tr\xEAn c\xF9ng m\u1ED9t
-    m\u1EA7m c\xE2y. L\xE0 nguy\xEAn li\u1EC7u ph\u1ED5 bi\u1EBFn \u0111\u1EC3 chi\xEAn,
-    n\u01B0\u1EDBng, l\xE0m b\xE1nh ho\u1EB7c d\xF9ng l\xE0m th\u1EF1c ph\u1EA9m
-    tr\u1EEF \u0111\xF4ng/t\xEDch tr\u1EEF."
+  icon: {fileID: 21300000, guid: bfc20221b1dea1a42b9e43ed40748371, type: 3}
+  description: "N\xF4ng s\u1EA3n Khoai t\xE2y (Potato) t\u01B0\u01A1i ngon. Gi\xE1
+    b\xE1n: 90 xu."
   maxStack: 99
+  collectablePrefab: {fileID: 91950348165450636, guid: 3582ce40d6e25ad4990deba5b1944849, type: 3}
+  itemCategory: 0
+  toolType: 0
+  buyPrice: 180
+  sellPrice: 90

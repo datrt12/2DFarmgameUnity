@@ -1,0 +1,59 @@
+@startuml
+!include _style.iuml
+left to right direction
+skinparam nodesep 14
+skinparam ranksep 46
+
+title BIỂU ĐỒ USE CASE PHÂN RÃ: HẦM NGỤC, LÒ RÈN, NHÀ Ở VÀ QUẢN LÝ HỆ THỐNG
+
+actor "Người chơi\n(Player)" as Player
+actor "Hệ thống Thời gian\n(FarmGameTime)" as TimeSys
+
+rectangle "Phân hệ Hầm ngục, Nâng cấp công cụ, Nhà ở & Lưu trữ" {
+  package "Hầm ngục 100 tầng & Chiến đấu (Dungeon)" {
+    usecase "Vào Hầm ngục &\nDùng Thang máy (mỗi 5 tầng)" as UC_Enter
+    usecase "Chiến đấu cận chiến\n(Kiếm / Dao găm 3 nhịp)" as UC_Combat
+    usecase "Đập đá khai thác quặng\nbằng Cúp đúng bậc" as UC_Mine
+    usecase "Mở Rương kho báu mốc\n(Tầng 25 / 50 / 75 / 100)" as UC_Chest
+    usecase "Hồi 50% HP/Energy về nhà\nkhi bị hạ gục (HP = 0)" as UC_Defeat
+  }
+
+  package "Lò Rèn & Nhà nông trại (Blacksmith / Farmhouse)" {
+    usecase "Gửi rèn nâng cấp công cụ\n(5 bậc, 5 thỏi, 2 ngày)" as UC_Upgrade
+    usecase "Nhận công cụ hoàn thiện\nsau 2 ngày lịch" as UC_Retrieve
+    usecase "Cất / Lấy đồ trong\nRương 20 ô tại Nhà ở" as UC_HouseChest
+    usecase "Ngủ trên giường\n(Chuyển 06:00, hồi 100%)" as UC_Sleep
+  }
+
+  package "Kỹ năng, Menu & Lưu trữ (Skills / Save)" {
+    usecase "Chọn chuyên ngành kỹ năng\ntại mốc Cấp 5 & Cấp 10" as UC_Spec
+    usecase "Tạo nhân vật 4 hướng &\nQuản lý tệp lưu Multi-slot" as UC_SaveSlot
+    usecase "Cài đặt Âm thanh, Phím tắt\n& Ngôn ngữ (VI / EN)" as UC_Settings
+  }
+
+  usecase "Xử lý sự kiện chuyển ngày\n& Đếm tiến độ rèn (2 ngày)" as UC_DayTick
+  usecase "Ghi/Đọc JSON nguyên tử\nkèm mã băm SHA-256" as UC_SHA
+}
+
+Player --> UC_Enter
+Player --> UC_Combat
+Player --> UC_Mine
+Player --> UC_Chest
+Player --> UC_Upgrade
+Player --> UC_Retrieve
+Player --> UC_HouseChest
+Player --> UC_Sleep
+Player --> UC_Spec
+Player --> UC_SaveSlot
+Player --> UC_Settings
+
+UC_Combat ..> UC_Defeat : <<extend>>\n[HP về 0]
+UC_Defeat ..> UC_DayTick : <<include>>
+UC_Retrieve ..> UC_DayTick : <<include>>
+UC_Sleep ..> UC_DayTick : <<include>>
+UC_Sleep ..> UC_SHA : <<include>>
+UC_SaveSlot ..> UC_SHA : <<include>>
+
+UC_DayTick <-- TimeSys
+
+@enduml

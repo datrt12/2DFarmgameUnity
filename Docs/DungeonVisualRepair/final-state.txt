@@ -1,0 +1,8 @@
+Edit Mode: True
+Scene: Assets/Vung1.unity
+Scene dirty: False
+Missing scripts in 3 dungeon prefabs: 0
+Enemy frames: 8,16,16,16,16
+Door frames: 7
+Attack clips: 4
+Isolated save flag: false

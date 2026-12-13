@@ -1,0 +1,271 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1797db2b6d43664448536d03d258e75a, type: 3}
+  m_Name: DungeonContent
+  m_EditorClassIdentifier: Assembly-CSharp::FarmDungeon.DungeonContent
+  difficulty: {fileID: 11400000, guid: a5dfc05ae4d877d48978a1c332c24cac, type: 2}
+  themes:
+  - floors:
+    - {fileID: 11400000, guid: 7762baff5227cd44da69b210efb37280, type: 2}
+    - {fileID: 11400000, guid: 0dbecf08d57060944a95ab971bcdaf3f, type: 2}
+    - {fileID: 11400000, guid: 6415f6c7ccd60bf4c85418c01f1f4261, type: 2}
+    wall: {fileID: 11400000, guid: d19da25994bf90f4a875f2cfce32ad37, type: 2}
+    wallTop: {fileID: 11400000, guid: 54e07ec34cf23b64e9c16aeeff67b822, type: 2}
+    wallLeft: {fileID: 11400000, guid: b88fc5f3bdafcb34183bfb392a783d64, type: 2}
+    wallRight: {fileID: 11400000, guid: 2789b1ff2c3b2c04fa123016a2a9b974, type: 2}
+  - floors:
+    - {fileID: 11400000, guid: c049da89cb61c8147bd5f8572c09707f, type: 2}
+    - {fileID: 11400000, guid: 700973a283f9a004e9e315b386724d5c, type: 2}
+    - {fileID: 11400000, guid: 44110c2419ce7bb4e877e42a5ca80149, type: 2}
+    wall: {fileID: 11400000, guid: 406417299dbb7c34f84169939196df43, type: 2}
+    wallTop: {fileID: 11400000, guid: 9b5ec625529733944b9b7aa146c4e0ec, type: 2}
+    wallLeft: {fileID: 11400000, guid: b72befa4566b2bf4e8e9994df71d4937, type: 2}
+    wallRight: {fileID: 11400000, guid: 3224030a2a5109648851e4d0f5eb928f, type: 2}
+  - floors:
+    - {fileID: 11400000, guid: 26d43add669e8f04bb7dc644e3766ace, type: 2}
+    - {fileID: 11400000, guid: 4b978142ca9cc6e4195979e76be05aa7, type: 2}
+    - {fileID: 11400000, guid: a00382e40251a0841a0ea46a3826efcd, type: 2}
+    wall: {fileID: 11400000, guid: f071a6927a6ba474b900403fbf379230, type: 2}
+    wallTop: {fileID: 11400000, guid: 4cf8f75cd349e874fbed9f89795ee108, type: 2}
+    wallLeft: {fileID: 11400000, guid: 95c40d8cde2f53d4cb026d1b2582448c, type: 2}
+    wallRight: {fileID: 11400000, guid: bf2daac01e1009a489d051ffdb6b8ec4, type: 2}
+  - floors:
+    - {fileID: 11400000, guid: 3707ecfed80e42d4c910b00f40844387, type: 2}
+    - {fileID: 11400000, guid: b97edfe2e73ac6e459ea874597962004, type: 2}
+    - {fileID: 11400000, guid: 547bd00f10243e34b81089f32d3ab291, type: 2}
+    wall: {fileID: 11400000, guid: 39566adf486b62b43b85fb0fbef1044b, type: 2}
+    wallTop: {fileID: 11400000, guid: 3c5c7db867c4e8644846202289d3f236, type: 2}
+    wallLeft: {fileID: 11400000, guid: 8cb72bb3876b5ae4490711d57d9a95c6, type: 2}
+    wallRight: {fileID: 11400000, guid: 30b2fb14450328643acd4ca0ce7f3965, type: 2}
+  redFloor: {fileID: 11400000, guid: 2d9179f062e2e394499c4555fc202224, type: 2}
+  redWall: {fileID: 11400000, guid: e1856ba676c1d9249bf889babdd6d403, type: 2}
+  stairs: {fileID: 21300000, guid: ece843eabb5518c48b466afe364712b9, type: 3}
+  elevator: {fileID: 21300000, guid: 01697509131102f4396c5f43654eea9a, type: 3}
+  rock: {fileID: 21300000, guid: 73e50d7ac24e2354dbb09348169220c5, type: 3}
+  ore: {fileID: 21300000, guid: 3f9ac765441f68245adab5df6e6705d4, type: 3}
+  entrance: {fileID: 21300000, guid: b3741392faf2cef45a75a137522b09fa, type: 3}
+  projectile: {fileID: 21300000, guid: 9a253fb27623df043896ba790df23f3d, type: 3}
+  chestFrames:
+  - {fileID: 21300000, guid: fa540885b50440e46bcacfb5ea447cf6, type: 3}
+  - {fileID: 21300000, guid: 16dfbc9662a30fb41bcc6ff82f5e7f82, type: 3}
+  - {fileID: 21300000, guid: a93c5ce4e0188114fa418cc83b2ff402, type: 3}
+  - {fileID: 21300000, guid: 285baff6b6548df4fb52fea9169f5ba2, type: 3}
+  - {fileID: 21300000, guid: fc2bb11bc76dd8544980b421b94fb3c5, type: 3}
+  - {fileID: 21300000, guid: e1a700bf3b60f914887dfa3d906ca76d, type: 3}
+  - {fileID: 21300000, guid: be35e3be727ac4d45a98b530797dda11, type: 3}
+  weapons:
+  - {fileID: 11400000, guid: 2ddd52326717d4a459b31127dc27adaf, type: 2}
+  - {fileID: 11400000, guid: d2895892001ad274f9c60f91f2ade719, type: 2}
+  - {fileID: 11400000, guid: ee43272de12c9c043b162329cc26feab, type: 2}
+  - {fileID: 11400000, guid: 92d1cdb2f08d45748bb5e8ba52dd5d76, type: 2}
+  - {fileID: 11400000, guid: 73ab5d0792a578341abfe92ff79cd6d9, type: 2}
+  - {fileID: 11400000, guid: 751140ca6bc1b6a4c899d4bd1db6a1bb, type: 2}
+  - {fileID: 11400000, guid: 314886c957f3a1e45ad0f9680d143635, type: 2}
+  - {fileID: 11400000, guid: 0b4f3c21bdd88fd408042094cf504d36, type: 2}
+  - {fileID: 11400000, guid: 8e73dfa6bef772d48a3f2ad318b29d86, type: 2}
+  - {fileID: 11400000, guid: e4f7c3072edeae248a8456d516f69c7c, type: 2}
+  - {fileID: 11400000, guid: 2c3f339eed85d0143ae82f9c0d68d931, type: 2}
+  - {fileID: 11400000, guid: 788f5d689fc87e942bad45a89e36023c, type: 2}
+  - {fileID: 11400000, guid: 2687267c2b95deb4ab7953c76754d40b, type: 2}
+  - {fileID: 11400000, guid: 90873e98b224dc345a198d898c6d6fe1, type: 2}
+  - {fileID: 11400000, guid: 5e6aa19c32aec7147b598490f1a9fff2, type: 2}
+  - {fileID: 11400000, guid: 75d5db880cf2c10409700f6296764ced, type: 2}
+  - {fileID: 11400000, guid: bcd2be0f7260ee8479ffea619e579e20, type: 2}
+  - {fileID: 11400000, guid: 3055a97e0b222f8498c777660bc5cf9d, type: 2}
+  - {fileID: 11400000, guid: c6813070c9b15e746aed101812e51ea8, type: 2}
+  - {fileID: 11400000, guid: 1d35a360a5c4d254ba8ca348d541d805, type: 2}
+  itemCatalog:
+  - {fileID: 11400000, guid: e02b72f5c72a3154984599c7e304ea9d, type: 2}
+  - {fileID: 11400000, guid: 2ddd52326717d4a459b31127dc27adaf, type: 2}
+  - {fileID: 11400000, guid: d2895892001ad274f9c60f91f2ade719, type: 2}
+  - {fileID: 11400000, guid: ee43272de12c9c043b162329cc26feab, type: 2}
+  - {fileID: 11400000, guid: 92d1cdb2f08d45748bb5e8ba52dd5d76, type: 2}
+  - {fileID: 11400000, guid: 73ab5d0792a578341abfe92ff79cd6d9, type: 2}
+  - {fileID: 11400000, guid: 751140ca6bc1b6a4c899d4bd1db6a1bb, type: 2}
+  - {fileID: 11400000, guid: 314886c957f3a1e45ad0f9680d143635, type: 2}
+  - {fileID: 11400000, guid: 0b4f3c21bdd88fd408042094cf504d36, type: 2}
+  - {fileID: 11400000, guid: 8e73dfa6bef772d48a3f2ad318b29d86, type: 2}
+  - {fileID: 11400000, guid: e4f7c3072edeae248a8456d516f69c7c, type: 2}
+  - {fileID: 11400000, guid: 2c3f339eed85d0143ae82f9c0d68d931, type: 2}
+  - {fileID: 11400000, guid: 788f5d689fc87e942bad45a89e36023c, type: 2}
+  - {fileID: 11400000, guid: 2687267c2b95deb4ab7953c76754d40b, type: 2}
+  - {fileID: 11400000, guid: 90873e98b224dc345a198d898c6d6fe1, type: 2}
+  - {fileID: 11400000, guid: 5e6aa19c32aec7147b598490f1a9fff2, type: 2}
+  - {fileID: 11400000, guid: 75d5db880cf2c10409700f6296764ced, type: 2}
+  - {fileID: 11400000, guid: bcd2be0f7260ee8479ffea619e579e20, type: 2}
+  - {fileID: 11400000, guid: 3055a97e0b222f8498c777660bc5cf9d, type: 2}
+  - {fileID: 11400000, guid: c6813070c9b15e746aed101812e51ea8, type: 2}
+  - {fileID: 11400000, guid: 1d35a360a5c4d254ba8ca348d541d805, type: 2}
+  - {fileID: 11400000, guid: 62c397dd5cd032e4c8fc33b1672189f2, type: 2}
+  - {fileID: 11400000, guid: b27c93be74044814e8fe83ad48519972, type: 2}
+  - {fileID: 11400000, guid: d116053953fe9ff498c2a32e0b6b437b, type: 2}
+  - {fileID: 11400000, guid: c5d47cf59ff9403b8d03122ce56f73f0, type: 2}
+  - {fileID: 11400000, guid: 0d2ad6d9eaad1bd4db4a42b48c164607, type: 2}
+  - {fileID: 11400000, guid: fd5078667629d454c963cf43072d9363, type: 2}
+  - {fileID: 11400000, guid: b4a0368d9da7e124aa93c5a4c12ffe5a, type: 2}
+  - {fileID: 11400000, guid: ba27c3afad6442239ce481e3bc4bb90b, type: 2}
+  - {fileID: 11400000, guid: 9eea837a504afc24388b80719ead414c, type: 2}
+  - {fileID: 11400000, guid: 1b07fa01ed371ff4ab71004502147398, type: 2}
+  - {fileID: 11400000, guid: 512f8ae2201e46888989adf04bdd1e07, type: 2}
+  - {fileID: 11400000, guid: 0291f463787f4b34c91411879da8bc64, type: 2}
+  - {fileID: 11400000, guid: 5cf3b573bc184f35a5ca3148edf40413, type: 2}
+  - {fileID: 11400000, guid: 7d0654d096264844abeb9c89d384d5d0, type: 2}
+  - {fileID: 11400000, guid: b14864376b13431cb408f3ae117be495, type: 2}
+  - {fileID: 11400000, guid: 364e8fc926d1a5d469f9aeef329f134c, type: 2}
+  - {fileID: 11400000, guid: d081aa41732642bf89f012061c1de9e8, type: 2}
+  - {fileID: 11400000, guid: 3835cb3564953914990a78821c726e9f, type: 2}
+  - {fileID: 11400000, guid: 575e143aaee041898c6a2203f0bcd395, type: 2}
+  - {fileID: 11400000, guid: 0c6c7dcd50d0a20449fe42d5f271843a, type: 2}
+  - {fileID: 11400000, guid: 806fd23fa87e448289b80a7faa038217, type: 2}
+  - {fileID: 11400000, guid: a369302dc2b893642b75a31a7a90049d, type: 2}
+  - {fileID: 11400000, guid: 97fb57ea9c354f0d9e5f6bdee77f93b7, type: 2}
+  cropCatalog:
+  - {fileID: 11400000, guid: 79c1d20d43782c749aa1b22986767157, type: 2}
+  - {fileID: 11400000, guid: dccc3533085a48ae952cc18862499b43, type: 2}
+  - {fileID: 11400000, guid: 1a1f74c4217d4994ea8bbbbcbb294bab, type: 2}
+  - {fileID: 11400000, guid: 22efaac7ac9a43d88aaa351f3b77947c, type: 2}
+  - {fileID: 11400000, guid: 34d8762a248d40aa993b0732988ae6d6, type: 2}
+  - {fileID: 11400000, guid: c65c7539411946d6aec52f0a396d5e1a, type: 2}
+  - {fileID: 11400000, guid: 2844b1677e3a413d840861b5cc2f2cd1, type: 2}
+  - {fileID: 11400000, guid: ebb77cdb023748939b5ade0776b57471, type: 2}
+  - {fileID: 11400000, guid: 653bba34f00c4b30b4ad0435ca2fada2, type: 2}
+  - {fileID: 11400000, guid: a57741ecff254dfa83a9a8aa822dc5f4, type: 2}
+  - {fileID: 11400000, guid: b63f29a9e76e46979c069caa757fe4f8, type: 2}
+  ration: {fileID: 11400000, guid: 0d2ad6d9eaad1bd4db4a42b48c164607, type: 2}
+  stone: {fileID: 11400000, guid: e02b72f5c72a3154984599c7e304ea9d, type: 2}
+  enemies:
+  - name: Cave Slime
+    kind: 0
+    frames:
+    - {fileID: 21300000, guid: bb9111c6a71b6f14f95060438f74e76d, type: 3}
+    - {fileID: 21300000, guid: 7b13937196b94694aa0b08de396b9836, type: 3}
+    - {fileID: 21300000, guid: 8358b6bf46014af42871bb803b1609fe, type: 3}
+    - {fileID: 21300000, guid: 8db1f13328ba2ac4992ad5ae5cdcf388, type: 3}
+    - {fileID: 21300000, guid: 89e99aec15383744a82240144afaa687, type: 3}
+    - {fileID: 21300000, guid: 59122557b2149d54b9b3e080491760c4, type: 3}
+    - {fileID: 21300000, guid: f936c1eb6a25e4d4090ce8132b57a9d3, type: 3}
+    - {fileID: 21300000, guid: e9e539d9c23e8274ba35aa19db33558a, type: 3}
+    - {fileID: 21300000, guid: ae2de124e5bde384a881e92c46c96d67, type: 3}
+    - {fileID: 21300000, guid: df9d10e19b24b824fb3bfbba9f22a804, type: 3}
+    - {fileID: 21300000, guid: 3586074b247c71441827c47fa2796e8c, type: 3}
+    - {fileID: 21300000, guid: 9e8cbd2304a9a784fafac819af14d515, type: 3}
+    - {fileID: 21300000, guid: c850cc445b39cfd478c7691788225f6d, type: 3}
+    - {fileID: 21300000, guid: 5f33218525898a04e8efd208b8c9af42, type: 3}
+    - {fileID: 21300000, guid: fecec0d5521facf4c9160faefbcedc06, type: 3}
+    - {fileID: 21300000, guid: 74af5514f93b1b748a087b5fe95f0db9, type: 3}
+    deathFrames: []
+    firstFloor: 1
+    healthScale: 1
+    damageScale: 1
+    speedScale: 0.75
+  - name: Cave Bat
+    kind: 1
+    frames:
+    - {fileID: 21300000, guid: 4d84acf3cfd471145b1b72f568c31ecd, type: 3}
+    - {fileID: 21300000, guid: b12fbaaecfb2f1d49a86dbb3d370ca95, type: 3}
+    - {fileID: 21300000, guid: 16ae96cc619cb4249b34abaa62f92e35, type: 3}
+    - {fileID: 21300000, guid: 5330409c7e3a0c64a99db4942661c020, type: 3}
+    - {fileID: 21300000, guid: b75c1fc02259d964c90ba64d81b252bd, type: 3}
+    - {fileID: 21300000, guid: de9fae93da6c16343a8d2e86f94aa348, type: 3}
+    - {fileID: 21300000, guid: 40e673576691c6d4fbd2f68adf4b266f, type: 3}
+    - {fileID: 21300000, guid: d8f656e81ba97ef4ba54f7f3270baeda, type: 3}
+    - {fileID: 21300000, guid: e7fa79b7a331bd74188d5bdcea7d57f2, type: 3}
+    - {fileID: 21300000, guid: 24e4005be311e8c469523adc93509967, type: 3}
+    - {fileID: 21300000, guid: d81a7993bb01e32429d6596e1bd72c20, type: 3}
+    - {fileID: 21300000, guid: bd14c1c3d90722246ada839f5b7d892d, type: 3}
+    - {fileID: 21300000, guid: 6901126aee312cc4682631e6014a12ab, type: 3}
+    - {fileID: 21300000, guid: e6b060a5381374d46830b90f9adcdc82, type: 3}
+    - {fileID: 21300000, guid: c13d1afa622a55140b9566b2a125fc39, type: 3}
+    - {fileID: 21300000, guid: 71027f0f9db978a4ca1c5b707d00cfb4, type: 3}
+    deathFrames: []
+    firstFloor: 4
+    healthScale: 0.65
+    damageScale: 0.8
+    speedScale: 1.45
+  - name: Cave Insect
+    kind: 2
+    frames:
+    - {fileID: 21300000, guid: 8d507ba4f5f65124abb0b807c29462c1, type: 3}
+    - {fileID: 21300000, guid: fa239f969026f7541a0de72bf409c91b, type: 3}
+    - {fileID: 21300000, guid: 82129cde8564ab7438f272708497b463, type: 3}
+    - {fileID: 21300000, guid: cffdbcac19ab57b42a5c335a5d339115, type: 3}
+    - {fileID: 21300000, guid: b0a8a98633c56824aa7a8159665696d3, type: 3}
+    - {fileID: 21300000, guid: 352b75a11c993f3448a01392b5dbe42b, type: 3}
+    - {fileID: 21300000, guid: e5dd2276fabede742981e8db2a6473d2, type: 3}
+    - {fileID: 21300000, guid: d2eb6075ae95abf428ffcbcf387cc8cb, type: 3}
+    - {fileID: 21300000, guid: d29b65ef6d67ae9468e04f7d3a1685df, type: 3}
+    - {fileID: 21300000, guid: acf0b8571cfdc114190420e96b5ad83f, type: 3}
+    - {fileID: 21300000, guid: d0c40f2b53baab04699b5e056540d10e, type: 3}
+    - {fileID: 21300000, guid: f7a8accc214a9ef4a854437512e6bf08, type: 3}
+    - {fileID: 21300000, guid: 10d436c0842f9c74a9807accc46ff645, type: 3}
+    - {fileID: 21300000, guid: 9eb70d842c4f33e49aad7fc6edc7ff91, type: 3}
+    - {fileID: 21300000, guid: f61c2321ee109744fa1873bc11499add, type: 3}
+    - {fileID: 21300000, guid: 4aeea14c462e11b4bb6b902b06a795c0, type: 3}
+    deathFrames: []
+    firstFloor: 12
+    healthScale: 0.85
+    damageScale: 1
+    speedScale: 1.1
+  - name: Skeleton
+    kind: 3
+    frames:
+    - {fileID: 21300000, guid: 31ba3a850a5acd34c8b2069039d792c9, type: 3}
+    - {fileID: 21300000, guid: 3b7c8b50647545c4bb8c7fa72d8e28c7, type: 3}
+    - {fileID: 21300000, guid: e6348516e178169489f014f58bee5751, type: 3}
+    - {fileID: 21300000, guid: f3233d73a47811a478f1a24ea51c3d3d, type: 3}
+    - {fileID: 21300000, guid: 45c4d02041eea0549a6871b03520c022, type: 3}
+    - {fileID: 21300000, guid: 11ee90bbe1ba97b43b4b057f13d273c0, type: 3}
+    - {fileID: 21300000, guid: 880ce82ca6997cd4691740e4c780b4a1, type: 3}
+    - {fileID: 21300000, guid: abd2ba13c7d73ca4aab7a0a5eadadad2, type: 3}
+    - {fileID: 21300000, guid: 77f48a7c4d5ebb249aaf61e45b0631bb, type: 3}
+    - {fileID: 21300000, guid: e5d706f95d7388342baf0e78a1da6dd3, type: 3}
+    - {fileID: 21300000, guid: e0c352a659f52a64a9196c94043a3a69, type: 3}
+    - {fileID: 21300000, guid: 67c502b2bc9e7014b8333a93c4b2321b, type: 3}
+    - {fileID: 21300000, guid: aeed20d5314044e4da1d75e877cd9f93, type: 3}
+    - {fileID: 21300000, guid: 5a4e432212c94154c89c86d35d8b300c, type: 3}
+    - {fileID: 21300000, guid: 4dbce1cdb875bbc4687d4dda41944b7c, type: 3}
+    - {fileID: 21300000, guid: ec507b723ce97c3419a3feb7cd4cb2cf, type: 3}
+    deathFrames: []
+    firstFloor: 21
+    healthScale: 1
+    damageScale: 1
+    speedScale: 0.85
+  - name: Shadow Brute
+    kind: 4
+    frames:
+    - {fileID: 21300000, guid: f683814abacae8841aafa11fc5ad0955, type: 3}
+    - {fileID: 21300000, guid: a5acbb51cf164124b9580f549c26a2a4, type: 3}
+    - {fileID: 21300000, guid: 024f9dea3253f564f8df8ec2937bd698, type: 3}
+    - {fileID: 21300000, guid: 0444b5dd4dd945e4ba98afd6eb4b3326, type: 3}
+    - {fileID: 21300000, guid: d59cfc7f6b63c0a4c94afe191ae36ee9, type: 3}
+    - {fileID: 21300000, guid: 6d68edf2cb63afc45a1b45a75d4a61ea, type: 3}
+    - {fileID: 21300000, guid: 954e6cf1a08608645babb3535a1a6de4, type: 3}
+    - {fileID: 21300000, guid: a9c0df2c750af204ebb0c9aa532db745, type: 3}
+    - {fileID: 21300000, guid: 2fe63fa22264b934d86b27d222af3ece, type: 3}
+    - {fileID: 21300000, guid: 8e795a7228bd4444fb999fe903423980, type: 3}
+    - {fileID: 21300000, guid: e593e16ab888ccc4c9d9ee3474860c5d, type: 3}
+    - {fileID: 21300000, guid: 637b8b3d86695004682d66a675fdbabf, type: 3}
+    - {fileID: 21300000, guid: 45b5bb04f17357643b5834de317fc072, type: 3}
+    - {fileID: 21300000, guid: 990b05793c41f6942a00bf5700e9a264, type: 3}
+    - {fileID: 21300000, guid: 993bd57c04582b7468b4be3d53f62be7, type: 3}
+    - {fileID: 21300000, guid: 0dfde90a1a9832d4c889d614a1a4f2a1, type: 3}
+    deathFrames: []
+    firstFloor: 51
+    healthScale: 1.2
+    damageScale: 1.1
+    speedScale: 1.18
+  enemyPrefab: {fileID: 3040539650892601645, guid: 12f8fe474651fc7419dce3e921ac5de0, type: 3}
+  chestPrefab: {fileID: 2424100702295719105, guid: 9fcb9393c22c0754d8e58188d9ceaa28, type: 3}
+  swing: {fileID: 8300000, guid: 8808489dafd4be6449ff66b93c4de3c1, type: 3}
+  hit: {fileID: 8300000, guid: 1f8af4b9d21285146a0ae8d053229dd0, type: 3}
+  critical: {fileID: 8300000, guid: 086cf67976e953346b9101fb92e6ca08, type: 3}
+  chestSound: {fileID: 8300000, guid: c48e3ccaa71c43d4f8b472409f1689d7, type: 3}

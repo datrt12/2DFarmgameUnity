@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 95e3627bb61910146b1363fe850b9c1a, type: 3}
+  m_Name: snowhex_silver_sword
+  m_EditorClassIdentifier: Assembly-CSharp::FarmDungeon.WeaponData
+  equipment: {fileID: 11400000, guid: 76ee6e8b264cb5a49b4f624730705281, type: 2}
+  itemID: snowhex_silver_sword
+  itemName: "Ki\u1EBFm \xB7 Silver"
+  icon: {fileID: 21300000, guid: 6f1362e0463d3ae47a8c59e10fb7a2bc, type: 3}
+  description: "Ch\xE9m theo b\u1ED1n h\u01B0\u1EDBng. Chu\u1ED9t tr\xE1i / Space."
+  maxStack: 1
+  collectablePrefab: {fileID: 8683156036513423298, guid: 4cb196d4a92e89e4ba2a19b78936d798, type: 3}
+  itemCategory: 1
+  toolType: 6
+  buyPrice: 0
+  sellPrice: 450
+  damage: 15
+  criticalChance: 0.096
+  criticalMultiplier: 2
+  attackDuration: 0.48399997
+  range: 1.23
+  knockback: 3

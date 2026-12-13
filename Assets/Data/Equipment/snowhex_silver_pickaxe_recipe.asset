@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f88bae5dbbee7db46a3c01dc988b41b5, type: 3}
+  m_Name: snowhex_silver_pickaxe_recipe
+  m_EditorClassIdentifier: Assembly-CSharp::TradeOffer
+  minimumDungeonFloor: 21
+  id: snowhex_silver_pickaxe_recipe
+  displayName: Nang cap Cuoc chim - Bac
+  description: 'Dong -> Bac
+
+    Hieu qua: 4 -> 6
+
+    The luc: 3 -> 4
+
+    Thoi
+    gian: 0.69s -> 0.65s
+
+    Tam: 1.7 -> 1.8'
+  active: 1
+  inputs:
+  - item: {fileID: 11400000, guid: a87e600dd8f1f9248b42b1882846c88f, type: 2}
+    quantity: 1
+  - item: {fileID: 11400000, guid: 5b6fa66021e4844409da3672415a1323, type: 2}
+    quantity: 8
+  - item: {fileID: 11400000, guid: eb648f7c1bc77184e978c230f622d285, type: 2}
+    quantity: 2
+  outputs:
+  - item: {fileID: 11400000, guid: 7c90c538460246e47b7121c5f7abf0e5, type: 2}
+    quantity: 1
+  moneyCost: 900
+  moneyReward: 0
+  useLimit: 0

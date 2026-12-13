@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f88bae5dbbee7db46a3c01dc988b41b5, type: 3}
+  m_Name: snowhex_crimson_sword_recipe
+  m_EditorClassIdentifier: Assembly-CSharp::TradeOffer
+  minimumDungeonFloor: 81
+  id: snowhex_crimson_sword_recipe
+  displayName: Nang cap Kiem - Hong ngoc
+  description: 'Kim cuong -> Hong ngoc
+
+    Hieu qua: 32 -> 44
+
+    The luc: 5 ->
+    5
+
+    Thoi gian: 0.45s -> 0.43s
+
+    Tam: 1.3 -> 1.4'
+  active: 1
+  inputs:
+  - item: {fileID: 11400000, guid: d61889ca193a3d14cb2a6f69c6573f6a, type: 2}
+    quantity: 1
+  - item: {fileID: 11400000, guid: f9dae792434b82946839c0bf15bfbf0f, type: 2}
+    quantity: 12
+  - item: {fileID: 11400000, guid: eb648f7c1bc77184e978c230f622d285, type: 2}
+    quantity: 2
+  outputs:
+  - item: {fileID: 11400000, guid: 2f4b28bf3f87c6f48b5f37c4e719bd93, type: 2}
+    quantity: 1
+  moneyCost: 12000
+  moneyReward: 0
+  useLimit: 0

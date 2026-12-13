@@ -1,0 +1,62 @@
+PASS
+Dry/wet 256 neighbor mask references configured
+47 explicit corner/edge neighbor shapes
+Existing New Input System E action configured
+Exactly one starter can granted through existing inventory/save
+Authored hoe pickup is visible with Cocotas icon at pixel scale
+Player can obtain the original scene hoe through existing pickup flow
+Untilled planting rejected with message
+Hoe action starts
+Actual Animator impact creates dry soil
+Dry soil rejects planting without consuming seed
+Empty can cannot water
+Natural pond/stream TileBase allowlist authored
+Accessible shore detected outside river collider
+Refill requires selected watering can
+Ordinary ground cannot refill
+Distant refill rejected
+Solid obstacle blocks refill even beside water
+Keyboard available for real E input test
+New Input System E starts refill from shore
+Refill animation fills 0/20 to 20/20
+Water action starts
+Water impact changes tile and consumes exactly one unit
+Repeated watering wet soil consumes no water
+Adjacent cell tilled
+Mixed moisture retains independent states and connected topology
+Natural water tile cannot be hoed
+Wet-soil seed action starts
+Exactly one crop and one seed consumed at animation impact
+Duplicate crop rejected
+Shared tooltip shows actual crop name and wet multiplier
+Farming overlay never captures world raycasts
+100 game minutes accumulate 110 wet growth minutes
+Clock acceleration preserves 110 percent growth
+New day dries yesterday's wet soil
+Dry crop continues at 100 percent
+Rain wets outdoor tilled cells without can usage
+Covered soil remains dry while outdoor soil receives rain
+Calendar random rain distribution season 0: 13/60
+Calendar random rain distribution season 1: 14/60
+Calendar random rain distribution season 2: 25/60
+Calendar random rain distribution season 3: 0/60
+Winter rejects rain, including explicit override
+Checksummed atomic save succeeds
+Existing Load entry point accepts extended save
+Load restores water, wet tile, exact crop progress without reset
+Held watering can uses atlas icon at character scale
+Map identity, independent soil and crop records persisted
+Town travel retains can and inactive farm data
+Unloaded farm catches up using calendar minutes
+Return trip does not duplicate can
+Correct crop stage 0
+Correct crop stage 1
+Correct crop stage 2
+Correct crop stage 3
+Correct crop stage 4
+Correct crop stage 5
+Mature crop reports ready with zero countdown
+Harvest Animator action starts
+Harvest retains existing inventory transaction
+Duplicate impact cannot duplicate harvest
+No runtime exceptions during cycle, save/load and scene travel

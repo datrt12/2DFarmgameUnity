@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 707c5d3807643ef448927b1966877d29, type: 3}
+  m_Name: WheatSeed
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  equipment: {fileID: 0}
+  itemID: wheatseed
+  itemName: "H\u1EA1t L\xFAa m\xEC"
+  icon: {fileID: 21300000, guid: ebe4c4c452e781449ad28b595eaf483c, type: 3}
+  description: "Tr\u1ED3ng v\xE0o m\xF9a: H\xE8, Thu (ho\u1EB7c quanh n\u0103m trong
+    Nh\xE0 k\xEDnh). Ch\xEDn sau 4 ng\xE0y t\u01B0\u1EDBi n\u01B0\u1EDBc."
+  maxStack: 99
+  collectablePrefab: {fileID: 4649558939160839572, guid: dfd5f99e7d8187a4381e9c1bdaefab67, type: 3}
+  itemCategory: 2
+  toolType: 0
+  buyPrice: 15
+  sellPrice: 7

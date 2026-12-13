@@ -1,0 +1,1007 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6a2c20c0ca4ed747b1b307d91d0dfb9, type: 3}
+  m_Name: CharacterAppearanceDatabase
+  m_EditorClassIdentifier: Assembly-CSharp::FarmGame.MenuSystem.CharacterAppearanceDatabase
+  maleBaseSheet: {fileID: 2800000, guid: 4d0008891b809c348a887c9751941f6c, type: 3}
+  femaleBaseSheet: {fileID: 2800000, guid: 46d6e724b3671b6498dbc5be8dfb501b, type: 3}
+  hairstylesSheet: {fileID: 2800000, guid: 85208b0a7156989479f5f577e4799687, type: 3}
+  shirtsSheet: {fileID: 2800000, guid: 9aaaf21392deaae4582b566ca8a44900, type: 3}
+  hatsSheet: {fileID: 2800000, guid: d6e5d8e70fe055c4eaa71dffc0c80f57, type: 3}
+  accessoriesSheet: {fileID: 2800000, guid: 146dc2928e45d6d4cb5742e3e63a220e, type: 3}
+  skinColorsTexture: {fileID: 2800000, guid: 80eb9cd4d84fe0c4fa42645dc1f78fa4, type: 3}
+  shoeColorsTexture: {fileID: 2800000, guid: 3d993a53490a1f0499682cb473a26d32, type: 3}
+  bodies:
+  - id: male
+    labelVi: "D\xE1ng Nam"
+    labelEn: Masculine
+    sheetIndex: 0
+    tintWithHair: 0
+  - id: female
+    labelVi: "D\xE1ng N\u1EEF"
+    labelEn: Feminine
+    sheetIndex: 1
+    tintWithHair: 0
+  skinTones:
+  - id: skin_00
+    hex: '#F9AE89'
+    paletteRow: 0
+  - id: skin_01
+    hex: '#E18C66'
+    paletteRow: 1
+  - id: skin_02
+    hex: '#F0A082'
+    paletteRow: 2
+  - id: skin_03
+    hex: '#F7B99A'
+    paletteRow: 3
+  - id: skin_04
+    hex: '#C46447'
+    paletteRow: 4
+  - id: skin_05
+    hex: '#AE5F39'
+    paletteRow: 5
+  - id: skin_06
+    hex: '#A24612'
+    paletteRow: 6
+  - id: skin_07
+    hex: '#D28A3B'
+    paletteRow: 7
+  - id: skin_08
+    hex: '#BD7944'
+    paletteRow: 8
+  - id: skin_09
+    hex: '#FFABB2'
+    paletteRow: 9
+  - id: skin_10
+    hex: '#D6B2A9'
+    paletteRow: 10
+  - id: skin_11
+    hex: '#E88A5E'
+    paletteRow: 11
+  - id: skin_12
+    hex: '#E2E2B1'
+    paletteRow: 12
+  - id: skin_13
+    hex: '#EF8CA0'
+    paletteRow: 13
+  - id: skin_14
+    hex: '#8C5429'
+    paletteRow: 14
+  - id: skin_15
+    hex: '#DA8354'
+    paletteRow: 15
+  - id: skin_16
+    hex: '#68BFE8'
+    paletteRow: 16
+  - id: skin_17
+    hex: '#BDE888'
+    paletteRow: 17
+  - id: skin_18
+    hex: '#FF8E8E'
+    paletteRow: 18
+  - id: skin_19
+    hex: '#B291FF'
+    paletteRow: 19
+  - id: skin_20
+    hex: '#FFDD8C'
+    paletteRow: 20
+  - id: skin_21
+    hex: '#DDD2D3'
+    paletteRow: 21
+  - id: skin_22
+    hex: '#FFCD9E'
+    paletteRow: 22
+  - id: skin_23
+    hex: '#FFD3B5'
+    paletteRow: 23
+  hairstyles:
+  - id: hair_00
+    labelVi: "Ki\u1EC3u T\xF3c #1"
+    labelEn: Hair #1
+    sheetIndex: 0
+    tintWithHair: 0
+  - id: hair_01
+    labelVi: "Ki\u1EC3u T\xF3c #2"
+    labelEn: Hair #2
+    sheetIndex: 1
+    tintWithHair: 0
+  - id: hair_02
+    labelVi: "Ki\u1EC3u T\xF3c #3"
+    labelEn: Hair #3
+    sheetIndex: 2
+    tintWithHair: 0
+  - id: hair_03
+    labelVi: "Ki\u1EC3u T\xF3c #4"
+    labelEn: Hair #4
+    sheetIndex: 3
+    tintWithHair: 0
+  - id: hair_04
+    labelVi: "Ki\u1EC3u T\xF3c #5"
+    labelEn: Hair #5
+    sheetIndex: 4
+    tintWithHair: 0
+  - id: hair_05
+    labelVi: "Ki\u1EC3u T\xF3c #6"
+    labelEn: Hair #6
+    sheetIndex: 5
+    tintWithHair: 0
+  - id: hair_06
+    labelVi: "Ki\u1EC3u T\xF3c #7"
+    labelEn: Hair #7
+    sheetIndex: 6
+    tintWithHair: 0
+  - id: hair_07
+    labelVi: "Ki\u1EC3u T\xF3c #8"
+    labelEn: Hair #8
+    sheetIndex: 7
+    tintWithHair: 0
+  - id: hair_08
+    labelVi: "Ki\u1EC3u T\xF3c #9"
+    labelEn: Hair #9
+    sheetIndex: 8
+    tintWithHair: 0
+  - id: hair_09
+    labelVi: "Ki\u1EC3u T\xF3c #10"
+    labelEn: Hair #10
+    sheetIndex: 9
+    tintWithHair: 0
+  - id: hair_10
+    labelVi: "Ki\u1EC3u T\xF3c #11"
+    labelEn: Hair #11
+    sheetIndex: 10
+    tintWithHair: 0
+  - id: hair_11
+    labelVi: "Ki\u1EC3u T\xF3c #12"
+    labelEn: Hair #12
+    sheetIndex: 11
+    tintWithHair: 0
+  - id: hair_12
+    labelVi: "Ki\u1EC3u T\xF3c #13"
+    labelEn: Hair #13
+    sheetIndex: 12
+    tintWithHair: 0
+  - id: hair_13
+    labelVi: "Ki\u1EC3u T\xF3c #14"
+    labelEn: Hair #14
+    sheetIndex: 13
+    tintWithHair: 0
+  - id: hair_14
+    labelVi: "Ki\u1EC3u T\xF3c #15"
+    labelEn: Hair #15
+    sheetIndex: 14
+    tintWithHair: 0
+  - id: hair_15
+    labelVi: "Ki\u1EC3u T\xF3c #16"
+    labelEn: Hair #16
+    sheetIndex: 15
+    tintWithHair: 0
+  - id: hair_16
+    labelVi: "Ki\u1EC3u T\xF3c #17"
+    labelEn: Hair #17
+    sheetIndex: 16
+    tintWithHair: 0
+  - id: hair_17
+    labelVi: "Ki\u1EC3u T\xF3c #18"
+    labelEn: Hair #18
+    sheetIndex: 17
+    tintWithHair: 0
+  - id: hair_18
+    labelVi: "Ki\u1EC3u T\xF3c #19"
+    labelEn: Hair #19
+    sheetIndex: 18
+    tintWithHair: 0
+  - id: hair_19
+    labelVi: "Ki\u1EC3u T\xF3c #20"
+    labelEn: Hair #20
+    sheetIndex: 19
+    tintWithHair: 0
+  - id: hair_20
+    labelVi: "Ki\u1EC3u T\xF3c #21"
+    labelEn: Hair #21
+    sheetIndex: 20
+    tintWithHair: 0
+  - id: hair_21
+    labelVi: "Ki\u1EC3u T\xF3c #22"
+    labelEn: Hair #22
+    sheetIndex: 21
+    tintWithHair: 0
+  - id: hair_22
+    labelVi: "Ki\u1EC3u T\xF3c #23"
+    labelEn: Hair #23
+    sheetIndex: 22
+    tintWithHair: 0
+  - id: hair_23
+    labelVi: "Ki\u1EC3u T\xF3c #24"
+    labelEn: Hair #24
+    sheetIndex: 23
+    tintWithHair: 0
+  - id: hair_24
+    labelVi: "Ki\u1EC3u T\xF3c #25"
+    labelEn: Hair #25
+    sheetIndex: 24
+    tintWithHair: 0
+  - id: hair_25
+    labelVi: "Ki\u1EC3u T\xF3c #26"
+    labelEn: Hair #26
+    sheetIndex: 25
+    tintWithHair: 0
+  - id: hair_26
+    labelVi: "Ki\u1EC3u T\xF3c #27"
+    labelEn: Hair #27
+    sheetIndex: 26
+    tintWithHair: 0
+  - id: hair_27
+    labelVi: "Ki\u1EC3u T\xF3c #28"
+    labelEn: Hair #28
+    sheetIndex: 27
+    tintWithHair: 0
+  - id: hair_28
+    labelVi: "Ki\u1EC3u T\xF3c #29"
+    labelEn: Hair #29
+    sheetIndex: 28
+    tintWithHair: 0
+  - id: hair_29
+    labelVi: "Ki\u1EC3u T\xF3c #30"
+    labelEn: Hair #30
+    sheetIndex: 29
+    tintWithHair: 0
+  - id: hair_30
+    labelVi: "Ki\u1EC3u T\xF3c #31"
+    labelEn: Hair #31
+    sheetIndex: 30
+    tintWithHair: 0
+  - id: hair_31
+    labelVi: "Ki\u1EC3u T\xF3c #32"
+    labelEn: Hair #32
+    sheetIndex: 31
+    tintWithHair: 0
+  hairColors:
+  - id: hcol_00
+    hex: '#2B1B14'
+    paletteRow: 0
+  - id: hcol_01
+    hex: '#4A2C1D'
+    paletteRow: 0
+  - id: hcol_02
+    hex: '#6B3E26'
+    paletteRow: 0
+  - id: hcol_03
+    hex: '#8F5632'
+    paletteRow: 0
+  - id: hcol_04
+    hex: '#C48A47'
+    paletteRow: 0
+  - id: hcol_05
+    hex: '#E6C26B'
+    paletteRow: 0
+  - id: hcol_06
+    hex: '#A83324'
+    paletteRow: 0
+  - id: hcol_07
+    hex: '#D4583B'
+    paletteRow: 0
+  - id: hcol_08
+    hex: '#D97C9B'
+    paletteRow: 0
+  - id: hcol_09
+    hex: '#8F4A9E'
+    paletteRow: 0
+  - id: hcol_10
+    hex: '#4A66B0'
+    paletteRow: 0
+  - id: hcol_11
+    hex: '#3A8F7D'
+    paletteRow: 0
+  - id: hcol_12
+    hex: '#4B8B3B'
+    paletteRow: 0
+  - id: hcol_13
+    hex: '#C8C8D0'
+    paletteRow: 0
+  - id: hcol_14
+    hex: '#F0ECE4'
+    paletteRow: 0
+  - id: hcol_15
+    hex: '#181822'
+    paletteRow: 0
+  eyeColors:
+  - id: ecol_00
+    hex: '#2C221E'
+    paletteRow: 0
+  - id: ecol_01
+    hex: '#5A3825'
+    paletteRow: 0
+  - id: ecol_02
+    hex: '#3A5F9E'
+    paletteRow: 0
+  - id: ecol_03
+    hex: '#2F8A6B'
+    paletteRow: 0
+  - id: ecol_04
+    hex: '#4B8B3B'
+    paletteRow: 0
+  - id: ecol_05
+    hex: '#8B4AA8'
+    paletteRow: 0
+  - id: ecol_06
+    hex: '#A83B3B'
+    paletteRow: 0
+  - id: ecol_07
+    hex: '#C48A2F'
+    paletteRow: 0
+  - id: ecol_08
+    hex: '#5BA8C4'
+    paletteRow: 0
+  - id: ecol_09
+    hex: '#D46A92'
+    paletteRow: 0
+  - id: ecol_10
+    hex: '#525866'
+    paletteRow: 0
+  - id: ecol_11
+    hex: '#1D1E26'
+    paletteRow: 0
+  shirts:
+  - id: shirt_00
+    labelVi: "\xC1o #1"
+    labelEn: Shirt #1
+    sheetIndex: 0
+    tintWithHair: 0
+  - id: shirt_01
+    labelVi: "\xC1o #2"
+    labelEn: Shirt #2
+    sheetIndex: 1
+    tintWithHair: 0
+  - id: shirt_02
+    labelVi: "\xC1o #3"
+    labelEn: Shirt #3
+    sheetIndex: 2
+    tintWithHair: 0
+  - id: shirt_03
+    labelVi: "\xC1o #4"
+    labelEn: Shirt #4
+    sheetIndex: 3
+    tintWithHair: 0
+  - id: shirt_04
+    labelVi: "\xC1o #5"
+    labelEn: Shirt #5
+    sheetIndex: 4
+    tintWithHair: 0
+  - id: shirt_05
+    labelVi: "\xC1o #6"
+    labelEn: Shirt #6
+    sheetIndex: 5
+    tintWithHair: 0
+  - id: shirt_06
+    labelVi: "\xC1o #7"
+    labelEn: Shirt #7
+    sheetIndex: 6
+    tintWithHair: 0
+  - id: shirt_07
+    labelVi: "\xC1o #8"
+    labelEn: Shirt #8
+    sheetIndex: 7
+    tintWithHair: 0
+  - id: shirt_08
+    labelVi: "\xC1o #9"
+    labelEn: Shirt #9
+    sheetIndex: 8
+    tintWithHair: 0
+  - id: shirt_09
+    labelVi: "\xC1o #10"
+    labelEn: Shirt #10
+    sheetIndex: 9
+    tintWithHair: 0
+  - id: shirt_10
+    labelVi: "\xC1o #11"
+    labelEn: Shirt #11
+    sheetIndex: 10
+    tintWithHair: 0
+  - id: shirt_11
+    labelVi: "\xC1o #12"
+    labelEn: Shirt #12
+    sheetIndex: 11
+    tintWithHair: 0
+  - id: shirt_12
+    labelVi: "\xC1o #13"
+    labelEn: Shirt #13
+    sheetIndex: 12
+    tintWithHair: 0
+  - id: shirt_13
+    labelVi: "\xC1o #14"
+    labelEn: Shirt #14
+    sheetIndex: 13
+    tintWithHair: 0
+  - id: shirt_14
+    labelVi: "\xC1o #15"
+    labelEn: Shirt #15
+    sheetIndex: 14
+    tintWithHair: 0
+  - id: shirt_15
+    labelVi: "\xC1o #16"
+    labelEn: Shirt #16
+    sheetIndex: 15
+    tintWithHair: 0
+  - id: shirt_16
+    labelVi: "\xC1o #17"
+    labelEn: Shirt #17
+    sheetIndex: 16
+    tintWithHair: 0
+  - id: shirt_17
+    labelVi: "\xC1o #18"
+    labelEn: Shirt #18
+    sheetIndex: 17
+    tintWithHair: 0
+  - id: shirt_18
+    labelVi: "\xC1o #19"
+    labelEn: Shirt #19
+    sheetIndex: 18
+    tintWithHair: 0
+  - id: shirt_19
+    labelVi: "\xC1o #20"
+    labelEn: Shirt #20
+    sheetIndex: 19
+    tintWithHair: 0
+  - id: shirt_20
+    labelVi: "\xC1o #21"
+    labelEn: Shirt #21
+    sheetIndex: 20
+    tintWithHair: 0
+  - id: shirt_21
+    labelVi: "\xC1o #22"
+    labelEn: Shirt #22
+    sheetIndex: 21
+    tintWithHair: 0
+  - id: shirt_22
+    labelVi: "\xC1o #23"
+    labelEn: Shirt #23
+    sheetIndex: 22
+    tintWithHair: 0
+  - id: shirt_23
+    labelVi: "\xC1o #24"
+    labelEn: Shirt #24
+    sheetIndex: 23
+    tintWithHair: 0
+  - id: shirt_24
+    labelVi: "\xC1o #25"
+    labelEn: Shirt #25
+    sheetIndex: 24
+    tintWithHair: 0
+  - id: shirt_25
+    labelVi: "\xC1o #26"
+    labelEn: Shirt #26
+    sheetIndex: 25
+    tintWithHair: 0
+  - id: shirt_26
+    labelVi: "\xC1o #27"
+    labelEn: Shirt #27
+    sheetIndex: 26
+    tintWithHair: 0
+  - id: shirt_27
+    labelVi: "\xC1o #28"
+    labelEn: Shirt #28
+    sheetIndex: 27
+    tintWithHair: 0
+  - id: shirt_28
+    labelVi: "\xC1o #29"
+    labelEn: Shirt #29
+    sheetIndex: 28
+    tintWithHair: 0
+  - id: shirt_29
+    labelVi: "\xC1o #30"
+    labelEn: Shirt #30
+    sheetIndex: 29
+    tintWithHair: 0
+  - id: shirt_30
+    labelVi: "\xC1o #31"
+    labelEn: Shirt #31
+    sheetIndex: 30
+    tintWithHair: 0
+  - id: shirt_31
+    labelVi: "\xC1o #32"
+    labelEn: Shirt #32
+    sheetIndex: 31
+    tintWithHair: 0
+  - id: shirt_32
+    labelVi: "\xC1o #33"
+    labelEn: Shirt #33
+    sheetIndex: 32
+    tintWithHair: 0
+  - id: shirt_33
+    labelVi: "\xC1o #34"
+    labelEn: Shirt #34
+    sheetIndex: 33
+    tintWithHair: 0
+  - id: shirt_34
+    labelVi: "\xC1o #35"
+    labelEn: Shirt #35
+    sheetIndex: 34
+    tintWithHair: 0
+  - id: shirt_35
+    labelVi: "\xC1o #36"
+    labelEn: Shirt #36
+    sheetIndex: 35
+    tintWithHair: 0
+  - id: shirt_36
+    labelVi: "\xC1o #37"
+    labelEn: Shirt #37
+    sheetIndex: 36
+    tintWithHair: 0
+  - id: shirt_37
+    labelVi: "\xC1o #38"
+    labelEn: Shirt #38
+    sheetIndex: 37
+    tintWithHair: 0
+  - id: shirt_38
+    labelVi: "\xC1o #39"
+    labelEn: Shirt #39
+    sheetIndex: 38
+    tintWithHair: 0
+  - id: shirt_39
+    labelVi: "\xC1o #40"
+    labelEn: Shirt #40
+    sheetIndex: 39
+    tintWithHair: 0
+  - id: shirt_40
+    labelVi: "\xC1o #41"
+    labelEn: Shirt #41
+    sheetIndex: 40
+    tintWithHair: 0
+  - id: shirt_41
+    labelVi: "\xC1o #42"
+    labelEn: Shirt #42
+    sheetIndex: 41
+    tintWithHair: 0
+  - id: shirt_42
+    labelVi: "\xC1o #43"
+    labelEn: Shirt #43
+    sheetIndex: 42
+    tintWithHair: 0
+  - id: shirt_43
+    labelVi: "\xC1o #44"
+    labelEn: Shirt #44
+    sheetIndex: 43
+    tintWithHair: 0
+  - id: shirt_44
+    labelVi: "\xC1o #45"
+    labelEn: Shirt #45
+    sheetIndex: 44
+    tintWithHair: 0
+  - id: shirt_45
+    labelVi: "\xC1o #46"
+    labelEn: Shirt #46
+    sheetIndex: 45
+    tintWithHair: 0
+  - id: shirt_46
+    labelVi: "\xC1o #47"
+    labelEn: Shirt #47
+    sheetIndex: 46
+    tintWithHair: 0
+  - id: shirt_47
+    labelVi: "\xC1o #48"
+    labelEn: Shirt #48
+    sheetIndex: 47
+    tintWithHair: 0
+  shirtTints:
+  - id: stint_00
+    hex: '#FFFFFF'
+    paletteRow: 0
+  - id: stint_01
+    hex: '#FFE8C8'
+    paletteRow: 0
+  - id: stint_02
+    hex: '#F4C2C2'
+    paletteRow: 0
+  - id: stint_03
+    hex: '#C6E2B5'
+    paletteRow: 0
+  - id: stint_04
+    hex: '#BFE0F5'
+    paletteRow: 0
+  - id: stint_05
+    hex: '#E0C8F5'
+    paletteRow: 0
+  - id: stint_06
+    hex: '#F7E396'
+    paletteRow: 0
+  - id: stint_07
+    hex: '#E8B094'
+    paletteRow: 0
+  - id: stint_08
+    hex: '#A8C8B8'
+    paletteRow: 0
+  - id: stint_09
+    hex: '#D0D4DE'
+    paletteRow: 0
+  - id: stint_10
+    hex: '#F2A6B8'
+    paletteRow: 0
+  - id: stint_11
+    hex: '#B8D0E8'
+    paletteRow: 0
+  pantsColors:
+  - id: pcol_00
+    hex: '#2E4F8F'
+    paletteRow: 0
+  - id: pcol_01
+    hex: '#253459'
+    paletteRow: 0
+  - id: pcol_02
+    hex: '#3B698C'
+    paletteRow: 0
+  - id: pcol_03
+    hex: '#4A3A2C'
+    paletteRow: 0
+  - id: pcol_04
+    hex: '#6E5239'
+    paletteRow: 0
+  - id: pcol_05
+    hex: '#384A32'
+    paletteRow: 0
+  - id: pcol_06
+    hex: '#596B47'
+    paletteRow: 0
+  - id: pcol_07
+    hex: '#3A3A44'
+    paletteRow: 0
+  - id: pcol_08
+    hex: '#22222A'
+    paletteRow: 0
+  - id: pcol_09
+    hex: '#8A3B3B'
+    paletteRow: 0
+  - id: pcol_10
+    hex: '#7A4B6E'
+    paletteRow: 0
+  - id: pcol_11
+    hex: '#A6895B'
+    paletteRow: 0
+  - id: pcol_12
+    hex: '#7E8B99'
+    paletteRow: 0
+  - id: pcol_13
+    hex: '#C2B296'
+    paletteRow: 0
+  - id: pcol_14
+    hex: '#4F2E2E'
+    paletteRow: 0
+  - id: pcol_15
+    hex: '#1F4F4A'
+    paletteRow: 0
+  shoeColors:
+  - id: shoe_00
+    hex: '#AA0000'
+    paletteRow: 0
+  - id: shoe_01
+    hex: '#5F7C32'
+    paletteRow: 1
+  - id: shoe_02
+    hex: '#8E4200'
+    paletteRow: 2
+  - id: shoe_03
+    hex: '#7B551A'
+    paletteRow: 3
+  - id: shoe_04
+    hex: '#6D7483'
+    paletteRow: 4
+  - id: shoe_05
+    hex: '#986960'
+    paletteRow: 5
+  - id: shoe_06
+    hex: '#2BC5E2'
+    paletteRow: 6
+  - id: shoe_07
+    hex: '#363636'
+    paletteRow: 7
+  - id: shoe_08
+    hex: '#4D0000'
+    paletteRow: 8
+  - id: shoe_09
+    hex: '#8C00AF'
+    paletteRow: 9
+  - id: shoe_10
+    hex: '#4B0197'
+    paletteRow: 10
+  - id: shoe_11
+    hex: '#8E4200'
+    paletteRow: 11
+  - id: shoe_12
+    hex: '#5B2010'
+    paletteRow: 12
+  accessories:
+  - id: none
+    labelVi: "Kh\xF4ng C\xF3"
+    labelEn: None
+    sheetIndex: -1
+    tintWithHair: 0
+  - id: acc_00
+    labelVi: "R\xE2u #1"
+    labelEn: Beard #1
+    sheetIndex: 0
+    tintWithHair: 1
+  - id: acc_01
+    labelVi: "R\xE2u #2"
+    labelEn: Beard #2
+    sheetIndex: 1
+    tintWithHair: 1
+  - id: acc_02
+    labelVi: "R\xE2u #3"
+    labelEn: Beard #3
+    sheetIndex: 2
+    tintWithHair: 1
+  - id: acc_03
+    labelVi: "R\xE2u #4"
+    labelEn: Beard #4
+    sheetIndex: 3
+    tintWithHair: 1
+  - id: acc_04
+    labelVi: "R\xE2u #5"
+    labelEn: Beard #5
+    sheetIndex: 4
+    tintWithHair: 1
+  - id: acc_05
+    labelVi: "R\xE2u #6"
+    labelEn: Beard #6
+    sheetIndex: 5
+    tintWithHair: 1
+  - id: acc_06
+    labelVi: "Ph\u1EE5 Ki\u1EC7n #1"
+    labelEn: Accessory #1
+    sheetIndex: 6
+    tintWithHair: 0
+  - id: acc_07
+    labelVi: "Ph\u1EE5 Ki\u1EC7n #2"
+    labelEn: Accessory #2
+    sheetIndex: 7
+    tintWithHair: 0
+  - id: acc_08
+    labelVi: "Ph\u1EE5 Ki\u1EC7n #3"
+    labelEn: Accessory #3
+    sheetIndex: 8
+    tintWithHair: 0
+  - id: acc_09
+    labelVi: "Ph\u1EE5 Ki\u1EC7n #4"
+    labelEn: Accessory #4
+    sheetIndex: 9
+    tintWithHair: 0
+  - id: acc_10
+    labelVi: "Ph\u1EE5 Ki\u1EC7n #5"
+    labelEn: Accessory #5
+    sheetIndex: 10
+    tintWithHair: 0
+  - id: acc_11
+    labelVi: "Ph\u1EE5 Ki\u1EC7n #6"
+    labelEn: Accessory #6
+    sheetIndex: 11
+    tintWithHair: 0
+  - id: acc_12
+    labelVi: "Ph\u1EE5 Ki\u1EC7n #7"
+    labelEn: Accessory #7
+    sheetIndex: 12
+    tintWithHair: 0
+  - id: acc_13
+    labelVi: "Ph\u1EE5 Ki\u1EC7n #8"
+    labelEn: Accessory #8
+    sheetIndex: 13
+    tintWithHair: 0
+  - id: acc_14
+    labelVi: "Ph\u1EE5 Ki\u1EC7n #9"
+    labelEn: Accessory #9
+    sheetIndex: 14
+    tintWithHair: 0
+  - id: acc_15
+    labelVi: "Ph\u1EE5 Ki\u1EC7n #10"
+    labelEn: Accessory #10
+    sheetIndex: 15
+    tintWithHair: 0
+  - id: acc_16
+    labelVi: "Ph\u1EE5 Ki\u1EC7n #11"
+    labelEn: Accessory #11
+    sheetIndex: 16
+    tintWithHair: 0
+  - id: acc_17
+    labelVi: "Ph\u1EE5 Ki\u1EC7n #12"
+    labelEn: Accessory #12
+    sheetIndex: 17
+    tintWithHair: 0
+  - id: acc_18
+    labelVi: "Ph\u1EE5 Ki\u1EC7n #13"
+    labelEn: Accessory #13
+    sheetIndex: 18
+    tintWithHair: 0
+  hats:
+  - id: none
+    labelVi: "Kh\xF4ng C\xF3"
+    labelEn: None
+    sheetIndex: -1
+    tintWithHair: 0
+  - id: hat_00
+    labelVi: "M\u0169 Cao B\u1ED3i"
+    labelEn: Cowboy Hat
+    sheetIndex: 0
+    tintWithHair: 0
+  - id: hat_01
+    labelVi: "M\u0169 Qu\u1EA3 D\u01B0a"
+    labelEn: Bowler Hat
+    sheetIndex: 1
+    tintWithHair: 0
+  - id: hat_02
+    labelVi: "M\u0169 Ch\xF3p Cao"
+    labelEn: Top Hat
+    sheetIndex: 2
+    tintWithHair: 0
+  - id: hat_03
+    labelVi: "M\u0169 Sombrero"
+    labelEn: Sombrero
+    sheetIndex: 3
+    tintWithHair: 0
+  - id: hat_04
+    labelVi: "M\u0169 R\u01A1m"
+    labelEn: Straw Hat
+    sheetIndex: 4
+    tintWithHair: 0
+  - id: hat_05
+    labelVi: "M\u0169 C\u1EA3nh S\xE1t"
+    labelEn: Officer Cap
+    sheetIndex: 5
+    tintWithHair: 0
+  - id: hat_06
+    labelVi: "M\u0169 V\u1EA3i Xanh"
+    labelEn: Blue Bonnet
+    sheetIndex: 6
+    tintWithHair: 0
+  - id: hat_07
+    labelVi: "M\u0169 M\u1EADn"
+    labelEn: Plum Chapeau
+    sheetIndex: 7
+    tintWithHair: 0
+  - id: hat_08
+    labelVi: "M\u1EB7t N\u1EA1 X\u01B0\u01A1ng"
+    labelEn: Skeleton Mask
+    sheetIndex: 8
+    tintWithHair: 0
+  - id: hat_09
+    labelVi: "M\u1EB7t N\u1EA1 Goblin"
+    labelEn: Goblin Mask
+    sheetIndex: 9
+    tintWithHair: 0
+  - id: hat_10
+    labelVi: "M\u0169 G\xE0 Con"
+    labelEn: Chicken Mask
+    sheetIndex: 10
+    tintWithHair: 0
+  - id: hat_11
+    labelVi: Tai Nghe
+    labelEn: Earmuffs
+    sheetIndex: 11
+    tintWithHair: 0
+  - id: hat_12
+    labelVi: "N\u01A1 H\u1ED3ng Nh\u1ECF"
+    labelEn: Delicate Bow
+    sheetIndex: 12
+    tintWithHair: 0
+  - id: hat_13
+    labelVi: "K\u1EB9p T\xF3c"
+    labelEn: Tropiclip
+    sheetIndex: 13
+    tintWithHair: 0
+  - id: hat_14
+    labelVi: "N\u01A1 \u0110\u1ECF"
+    labelEn: Butterfly Bow
+    sheetIndex: 14
+    tintWithHair: 0
+  - id: hat_15
+    labelVi: "M\u0169 L\u01B0\u1EE1i Trai \u0110\u1ECF"
+    labelEn: Hunter Cap
+    sheetIndex: 15
+    tintWithHair: 0
+  - id: hat_16
+    labelVi: "M\u0169 L\u01B0\u1EE1i Trai Xanh"
+    labelEn: Trucker Hat
+    sheetIndex: 16
+    tintWithHair: 0
+  - id: hat_17
+    labelVi: "M\u0169 Th\u1EE7y Th\u1EE7"
+    labelEn: Sailor Cap
+    sheetIndex: 17
+    tintWithHair: 0
+  - id: hat_18
+    labelVi: "M\u0169 Cam"
+    labelEn: Good Ol' Cap
+    sheetIndex: 18
+    tintWithHair: 0
+  - id: hat_19
+    labelVi: "M\u0169 N\u1EC9 N\xE2u"
+    labelEn: Fedora
+    sheetIndex: 19
+    tintWithHair: 0
+  - id: hat_20
+    labelVi: "M\u0169 Xanh D\u01B0\u01A1ng"
+    labelEn: Cool Cap
+    sheetIndex: 20
+    tintWithHair: 0
+  - id: hat_21
+    labelVi: "N\u01A1 Xanh L\xE1"
+    labelEn: Lucky Bow
+    sheetIndex: 21
+    tintWithHair: 0
+  - id: hat_22
+    labelVi: "N\u01A1 Ch\u1EA5m Bi"
+    labelEn: Polka Bow
+    sheetIndex: 22
+    tintWithHair: 0
+  - id: hat_23
+    labelVi: "M\u0169 Th\u1EE3 S\u0103n"
+    labelEn: Gnome Cap
+    sheetIndex: 23
+    tintWithHair: 0
+  - id: hat_24
+    labelVi: "B\u1ECBt M\u1EAFt"
+    labelEn: Eye Patch
+    sheetIndex: 24
+    tintWithHair: 0
+  - id: hat_25
+    labelVi: "M\u0169 Noel"
+    labelEn: Santa Hat
+    sheetIndex: 25
+    tintWithHair: 0
+  - id: hat_26
+    labelVi: "V\u01B0\u01A1ng Mi\u1EC7n"
+    labelEn: Tiara
+    sheetIndex: 26
+    tintWithHair: 0
+  - id: hat_27
+    labelVi: "M\u0169 B\u1EA3o H\u1ED9"
+    labelEn: Hard Hat
+    sheetIndex: 27
+    tintWithHair: 0
+  - id: hat_28
+    labelVi: "M\u0169 M\u01B0a V\xE0ng"
+    labelEn: Sou'wester
+    sheetIndex: 28
+    tintWithHair: 0
+  - id: hat_29
+    labelVi: "Hoa C\xFAc"
+    labelEn: Daisy
+    sheetIndex: 29
+    tintWithHair: 0
+  - id: hat_30
+    labelVi: "Ruy B\u0103ng"
+    labelEn: Watermelon Band
+    sheetIndex: 30
+    tintWithHair: 0
+  - id: hat_31
+    labelVi: "Tai Chu\u1ED9t"
+    labelEn: Mouse Ears
+    sheetIndex: 31
+    tintWithHair: 0
+  - id: hat_32
+    labelVi: "Tai M\xE8o"
+    labelEn: Cat Ears
+    sheetIndex: 32
+    tintWithHair: 0
+  - id: hat_33
+    labelVi: "M\u0169 Cao B\u1ED3i H\u1ED3ng"
+    labelEn: Cowgal Hat
+    sheetIndex: 33
+    tintWithHair: 0
+  - id: hat_34
+    labelVi: "M\u0169 Cao B\u1ED3i X\xE1m"
+    labelEn: Cowpoke Hat
+    sheetIndex: 34
+    tintWithHair: 0
+  - id: hat_35
+    labelVi: "M\u0169 C\u1ECF"
+    labelEn: Archer Cap
+    sheetIndex: 35
+    tintWithHair: 0

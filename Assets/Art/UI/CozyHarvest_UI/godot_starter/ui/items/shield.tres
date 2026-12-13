@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="BevelItem" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://addons/bevelsmith_ui/bevel_item.gd" id="1_item"]
+[ext_resource type="Texture2D" path="res://ui/icons/shield.png" id="2_icon"]
+
+[resource]
+script = ExtResource("1_item")
+id = &"shield"
+name = "Shield"
+description = "Blocks a hit."
+icon = ExtResource("2_icon")
+max_stack = 1

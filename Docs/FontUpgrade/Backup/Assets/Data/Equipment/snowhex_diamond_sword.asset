@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 95e3627bb61910146b1363fe850b9c1a, type: 3}
+  m_Name: snowhex_diamond_sword
+  m_EditorClassIdentifier: Assembly-CSharp::FarmDungeon.WeaponData
+  equipment: {fileID: 11400000, guid: 36eac2a844a4a6244bb5b4c5b2448e8b, type: 2}
+  itemID: snowhex_diamond_sword
+  itemName: "Ki\u1EBFm \xB7 Diamond"
+  icon: {fileID: 21300000, guid: f377a21982e0f4d4ea49c3000271d043, type: 3}
+  description: "Ch\xE9m theo b\u1ED1n h\u01B0\u1EDBng. Chu\u1ED9t tr\xE1i / Space."
+  maxStack: 1
+  collectablePrefab: {fileID: 2074072870454578023, guid: 9cdcca027c7aa74449837be6955a7344, type: 3}
+  itemCategory: 1
+  toolType: 6
+  buyPrice: 0
+  sellPrice: 1250
+  damage: 32
+  criticalChance: 0.132
+  criticalMultiplier: 2
+  attackDuration: 0.44799998
+  range: 1.31
+  knockback: 3

@@ -1,0 +1,104 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4de361c822d047e5a9f9a2831e6e8055, type: 3}
+  m_Name: AmbientWildlife
+  m_EditorClassIdentifier: Assembly-CSharp::AmbientWildlifeSettings
+  outdoorScenes:
+  - Vung1
+  - Vung2
+  maxAnimals: 8
+  encounterInterval: {x: 6, y: 13}
+  lifetime: {x: 22, y: 38}
+  species:
+  - animalName: Squirrel
+    motion: 0
+    weight: 3
+    maxAlive: 3
+    speed: {x: 0.9, y: 1.6}
+    framesPerSecond: 10
+    scale: 3.125
+    movingFrames:
+    - {fileID: 9127026938349257731, guid: 1f2333b0e8082284ab41625226d4eed0, type: 3}
+    - {fileID: 8003186924275132269, guid: 1f2333b0e8082284ab41625226d4eed0, type: 3}
+    - {fileID: 118295707177353346, guid: 1f2333b0e8082284ab41625226d4eed0, type: 3}
+    - {fileID: 3494594492293389258, guid: 1f2333b0e8082284ab41625226d4eed0, type: 3}
+    idleFrames:
+    - {fileID: -4697849944511379372, guid: 1f2333b0e8082284ab41625226d4eed0, type: 3}
+    - {fileID: -1195150840302527016, guid: 1f2333b0e8082284ab41625226d4eed0, type: 3}
+  - animalName: Rabbit
+    motion: 0
+    weight: 2
+    maxAlive: 2
+    speed: {x: 1.1, y: 1.9}
+    framesPerSecond: 9
+    scale: 3.125
+    movingFrames:
+    - {fileID: -6615847174639384718, guid: 1f2333b0e8082284ab41625226d4eed0, type: 3}
+    - {fileID: 4479661138991018964, guid: 1f2333b0e8082284ab41625226d4eed0, type: 3}
+    - {fileID: 7559406058050643679, guid: 1f2333b0e8082284ab41625226d4eed0, type: 3}
+    - {fileID: -7502174376392430712, guid: 1f2333b0e8082284ab41625226d4eed0, type: 3}
+    idleFrames:
+    - {fileID: 1485854627887884168, guid: 1f2333b0e8082284ab41625226d4eed0, type: 3}
+    - {fileID: -233768915837650286, guid: 1f2333b0e8082284ab41625226d4eed0, type: 3}
+  - animalName: Bluebird
+    motion: 1
+    weight: 3
+    maxAlive: 3
+    speed: {x: 2.2, y: 3.4}
+    framesPerSecond: 10
+    scale: 3.125
+    movingFrames:
+    - {fileID: 1997892209283243167, guid: 1f2333b0e8082284ab41625226d4eed0, type: 3}
+    - {fileID: 5454650481474445032, guid: 1f2333b0e8082284ab41625226d4eed0, type: 3}
+    - {fileID: -2097620129836762417, guid: 1f2333b0e8082284ab41625226d4eed0, type: 3}
+    - {fileID: 5454650481474445032, guid: 1f2333b0e8082284ab41625226d4eed0, type: 3}
+    idleFrames:
+    - {fileID: 4121412112431363951, guid: 1f2333b0e8082284ab41625226d4eed0, type: 3}
+    - {fileID: 3981627496318915758, guid: 1f2333b0e8082284ab41625226d4eed0, type: 3}
+    - {fileID: -1836948789788288720, guid: 1f2333b0e8082284ab41625226d4eed0, type: 3}
+    framesFaceLeft: 1
+    canLand: 1
+    landingChance: 0.85
+    landingFrames:
+    - {fileID: 1997892209283243167, guid: 1f2333b0e8082284ab41625226d4eed0, type: 3}
+    - {fileID: 5454650481474445032, guid: 1f2333b0e8082284ab41625226d4eed0, type: 3}
+    - {fileID: -2097620129836762417, guid: 1f2333b0e8082284ab41625226d4eed0, type: 3}
+    - {fileID: 2811166951166162501, guid: 1f2333b0e8082284ab41625226d4eed0, type: 3}
+    - {fileID: 4121412112431363951, guid: 1f2333b0e8082284ab41625226d4eed0, type: 3}
+    foragingFrames:
+    - {fileID: 4121412112431363951, guid: 1f2333b0e8082284ab41625226d4eed0, type: 3}
+    - {fileID: 4121412112431363951, guid: 1f2333b0e8082284ab41625226d4eed0, type: 3}
+    - {fileID: 3981627496318915758, guid: 1f2333b0e8082284ab41625226d4eed0, type: 3}
+    - {fileID: -1836948789788288720, guid: 1f2333b0e8082284ab41625226d4eed0, type: 3}
+    - {fileID: -14852178934426635, guid: 1f2333b0e8082284ab41625226d4eed0, type: 3}
+    - {fileID: -8950786178766922386, guid: 1f2333b0e8082284ab41625226d4eed0, type: 3}
+    - {fileID: -14852178934426635, guid: 1f2333b0e8082284ab41625226d4eed0, type: 3}
+    - {fileID: -8950786178766922386, guid: 1f2333b0e8082284ab41625226d4eed0, type: 3}
+    - {fileID: -1836948789788288720, guid: 1f2333b0e8082284ab41625226d4eed0, type: 3}
+    - {fileID: 3981627496318915758, guid: 1f2333b0e8082284ab41625226d4eed0, type: 3}
+    forageDuration: {x: 4, y: 7}
+    landingDuration: 1.25
+    takeoffDuration: 1.1
+    flightHeight: 1.5
+  - animalName: Butterfly
+    motion: 2
+    weight: 2
+    maxAlive: 3
+    speed: {x: 0.6, y: 1.1}
+    framesPerSecond: 8
+    scale: 3.125
+    movingFrames:
+    - {fileID: 7850159255533131306, guid: 1f2333b0e8082284ab41625226d4eed0, type: 3}
+    - {fileID: 5008116188937840585, guid: 1f2333b0e8082284ab41625226d4eed0, type: 3}
+    - {fileID: -7141065143255629703, guid: 1f2333b0e8082284ab41625226d4eed0, type: 3}
+    - {fileID: 7153443282495022623, guid: 1f2333b0e8082284ab41625226d4eed0, type: 3}
+    idleFrames: []

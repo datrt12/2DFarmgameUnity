@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e748c3c27310bf64dbd1d71403852475, type: 3}
+  m_Name: ParsnipCrop
+  m_EditorClassIdentifier: Assembly-CSharp::CropData
+  cropName: "C\u1EE7 c\u1EA3i v\xE0ng"
+  seedItem: {fileID: 11400000, guid: 5cf3b573bc184f35a5ca3148edf40413, type: 2}
+  growthSprites:
+  - {fileID: -2529147925417484485, guid: d5fabd5c35e4d644ea07bb2332045d19, type: 3}
+  - {fileID: -1257292296832119937, guid: cd9574aa412c474419059d3d2baf6094, type: 3}
+  - {fileID: 1232169890986151422, guid: 5db48c5311677954a9bd6c24e59cbb90, type: 3}
+  - {fileID: -4735647015033955170, guid: 57b8444062e67934c94c8f65f197668c, type: 3}
+  - {fileID: -3915887848083586579, guid: b339ffb18626c8f4aab206a0269c8d1d, type: 3}
+  - {fileID: 3542111612965803809, guid: c6de24d1ea25eb24db5d1b81426ce49f, type: 3}
+  stageDuration: 1440
+  legacyStageSeconds: 3
+  harvestItem: {fileID: 11400000, guid: 0291f463787f4b34c91411879da8bc64, type: 2}
+  harvestAmount: 1
+  matureDropDelay: 0

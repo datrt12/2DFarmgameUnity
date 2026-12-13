@@ -1,0 +1,8 @@
+PASS Vung1 -> Vung2: same clock instance, full exported state unchanged, exactly one clock.
+PASS Vung2 -> Vung1: same instance and full state; no clock duplicate.
+PASS timeScale=0 across actual gameplay frames: minute fraction and crop growth unchanged.
+PASS New Input System L opens calendar; Next, Today, Close button callbacks work.
+PASS automatic clock Update over 2673 real gameplay frames; duplicate removed after deferred Destroy.
+PASS timeScale=0 across 2216 verified gameplay frames: full clock state unchanged.
+PASS CalendarUI disable/enable restores event subscriptions exactly once.
+PASS final prefab startup: 01/03/2026 Sunday, hour 06, default speed 1; HUD matches clock.

@@ -1,0 +1,222 @@
+﻿[
+    {
+        "File":  "Assets/Vung1.unity",
+        "SHA256":  "D9EBC4FE209DF16ACA7629DA4A2C1FD82B29A14E7BB6DE3DBFD155D76AE1415C",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets/Vung2.unity",
+        "SHA256":  "D768EA74C3A7499B8912B782787987A3EF3A150B7CBB7D70D6F580D4917868C5",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets/Data/TownDefinition.asset",
+        "SHA256":  "4DC76BD02CB00BED35038B39D7E181F580B9B9B7207BBB2DEFA9492483934294",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets/Editor/TownBuilderEditor.cs",
+        "SHA256":  "08C7AC38477995FA8A6CF352C81A323F70B06965CB7E3AEC456607D4F2A18E22",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets/Editor/TownIntegrationChecks.cs",
+        "SHA256":  "7B77F784A81104745195BAFE282D20C5827FA410D469AC760A5A4EB80B1EBD7D",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets/Script/Farming/FarmInteractionTarget.cs",
+        "SHA256":  "85D46194B13A24CC1B8286DDDD6E8FDC2953C74BFB2EA70972FE5960658DA2E0",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets/Script/World/Scenes/SceneTransition.cs",
+        "SHA256":  "568BB0BC7E38B0FA421B281D58DE6B2B54AE7B28D06BD13058591510DE6ED5A2",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets/Script/World/Scenes/SceneSpawnManager.cs",
+        "SHA256":  "ED36B80A0F6C9830029D88829463F97337844C181D34EC489AC31C12114477E4",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\Exterior.png",
+        "SHA256":  "1BF901A308C871C00EC9D41D115CD294BF7DA4B7CF51171B18570E6827A2656D",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\Exterior.png.meta",
+        "SHA256":  "78C197CD6A8B1EF88BA48DC712BE0E59CE548B566FB8FDE8972C8AAA5A58E40C",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\flower0.asset",
+        "SHA256":  "F441F8DA2163B454D73D339287CF983210FDF25DDDD62D4066510A71ACB1C137",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\flower0.asset.meta",
+        "SHA256":  "3104F66E42AA57029D9FA35FEE26EAB2B609536D3D9445455D6EEC702855BE39",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\flower1.asset",
+        "SHA256":  "7F6B2322B1406B4F346E0BD02BD7B5CD945C2DFE4352B75DFAD166A304E2620B",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\flower1.asset.meta",
+        "SHA256":  "EFF1906902865D1D9FDFCA0A3B066AD428A2A42FED3C193A0AC849EDD44FCA82",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\flower2.asset",
+        "SHA256":  "B3EDB176D105E787D07367665D15D5A0C03B05A5DBC66575BC5A2E44ECFC58EA",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\flower2.asset.meta",
+        "SHA256":  "11F2F37480B687C9AE709087F03820D79D577CD46B99B08BC8F85F7FE8DBF95D",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\flower3.asset",
+        "SHA256":  "4080339C1730113C9F0063C14716A6EA95F9C28B715E26DF9748CB55B31F6521",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\flower3.asset.meta",
+        "SHA256":  "4AF5CDDD1FA99C5E65A1C5C12A295AC897C76E32DDEA88CB2C8F716D53661205",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\flower4.asset",
+        "SHA256":  "B8E16E5B531E46E4DE22B81DB1AEF89991770B9C1407F9A0BDBD3FAC3A4A818C",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\flower4.asset.meta",
+        "SHA256":  "388D7D194E84D041F4B9241A083AA2CA275E357DFAAED43D100B293E28020EE0",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\flower5.asset",
+        "SHA256":  "B1910005D7A6B318824CD2395C797BC6ABB04A4FD45C628E87D3CAF083770CC0",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\flower5.asset.meta",
+        "SHA256":  "C10F8208A4BDB1251AE773ACDDAF0C58DBF5D8491AF154BA2EC802B34FBF9997",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\Gate.png",
+        "SHA256":  "6787C6E22A4D44CEEE4F158309B2519707BDB70C59ACA00B3D49006CADCCA06E",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\Gate.png.meta",
+        "SHA256":  "CDC6E55489BEA875DB6DC045EB16FB4D97A967A10E4421B10394BC29CFF59394",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\grass.asset",
+        "SHA256":  "7FAC81BDF16CCBDDA00775E6CCBA8F641ED961311A228E5F105A4ED897C17352",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\grass.asset.meta",
+        "SHA256":  "40C0A6A68192F10F84F10C7C9BECB45BD5D8186747C9843B6045E4313D7FF4E4",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\GrassTile.png",
+        "SHA256":  "69F658676FAD349C588F73DE74D00AE99615634963BCB445FD62652849F19E9D",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\GrassTile.png.meta",
+        "SHA256":  "DC9F07109E404489822A241BAC8B2DF96B07C3E8E90B0839A762CC02EF2E8F7F",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\Ground.png",
+        "SHA256":  "E111065065EDF806E7E893330086E68EFC8755175D92F14D087B42D40A331E16",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\Ground.png.meta",
+        "SHA256":  "D8205A06536362DD7EA9EDEAE5B87CB89A3F5C8F19493E365304901D08C4026B",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\Interior.png",
+        "SHA256":  "95778EDE42C69814996FC1819C5419EE203107339795BA42DFAED11CFCC965B7",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\Interior.png.meta",
+        "SHA256":  "453054C90696B53B09FCB209078DA2CD33CA93CB37EE42C35BB0E87C5B21DA3B",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\road.asset",
+        "SHA256":  "7934ED0CA8FEE8B5BE600A79D3F4EBED2C46A0437CC1294E4BD0C1B582194F6A",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\road.asset.meta",
+        "SHA256":  "6BF7FF2CA38E7D53E2C5D19E9E90AF974F964EA7CC8852282911E481FDAB512A",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\RoadTile.png",
+        "SHA256":  "0784F9379946D4EC35EDBC23E9E36D414ACF82B72ACEC4F891A487A555C0A3FF",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\RoadTile.png.meta",
+        "SHA256":  "BF257F27C743F81B3071187C16CA11A2C4758DAA309A7521F26A109AC16F31B7",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Script\\World\\Town\\TownDefinition.cs",
+        "SHA256":  "51ADCA988A8672AE99BC73886535C9DD2710CADBAC124574AA440AA58AC7ACC4",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Script\\World\\Town\\TownDefinition.cs.meta",
+        "SHA256":  "B9DEEB3E0B20477C27735D43EFB6378A9BF6742CBC5C322CD7EC95D97CCA9C7F",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Script\\World\\Town\\TownDirectStart.cs",
+        "SHA256":  "1B00BB3E850B3248D433E5C1CC4EBDA6A14A95997CF5943B0C8CD4C50123FF94",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Script\\World\\Town\\TownDirectStart.cs.meta",
+        "SHA256":  "3EE0A14D63387EB20991436C971CECAB048FBC9DEC209B18CBFCE032E5C0C897",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Script\\World\\Town\\TownDoor.cs",
+        "SHA256":  "25F263273558747DFA2ED9F5C6EA5698C9400F6E8B4669DDC405F2205503158C",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Script\\World\\Town\\TownDoor.cs.meta",
+        "SHA256":  "AA05896940DEEAF9E8B6E8AE36ACCA3375893FA375EC168678C8FBE850C2B438",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Script\\World\\Town\\TownRuntime.cs",
+        "SHA256":  "9B94F846B17AA52BD69C14FB28B47B0AF61D2E9A44F9D2DD201B25025918A265",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Script\\World\\Town\\TownRuntime.cs.meta",
+        "SHA256":  "507A7D2C4EBCB28A1871D68421C3EA88DEF31071C68436429A5AD004379E8B6C",
+        "MatchesTestedProject":  true
+    }
+]

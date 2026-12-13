@@ -1,0 +1,20 @@
+﻿=== FarmGame Complete Menu System Verification (2026-12-08 14:25:27) ===
+[FAIL] Vietnamese TMP Font (GameFontVI) — Missing 19 chars
+[PASS] GameFlowConfig loaded
+[PASS] Cozy Harvest UI core 9-slice sprites wired
+[PASS] All 8 Cozy UI SFX clips wired
+[PASS] Cozy Harvest cursors wired
+[PASS] GameAudioMixer exists
+[PASS] AudioMixer has Master/Music/SFX/Ambient/UI groups
+[PASS] AudioMixer exposes all 5 volume parameters
+[PASS] CharacterAppearanceDatabase ready — skins=24, hairs=32, shirts=48, hats=37, acc=20
+[PASS] FarmerSpriteComposer male 12-frame 32-PPU atlas
+[PASS] FarmerSpriteComposer female randomized 12-frame atlas
+[PASS] Localization VI/EN switching — VI='Bắt Đầu', EN='Start'
+[PASS] 3 independent Save Slots write atomically
+[PASS] Corrupt primary save auto-recovers from .bak checksummed backup — Recovered money=1000
+[PASS] Single-slot delete preserves sibling slots & appearance/position
+[PASS] Build Settings has MainMenu.unity at Index 0 — [0]MainMenu.unity, [1]Vung1.unity, [2]Vung2.unity, [3]Dungeon.unity
+[PASS] Player.prefab has CharacterAppearanceApplier & BoxCollider2D intact
+[PASS] Pre-existing user save farm-dungeon-v1.json preserved untouched — 5291 bytes
+=== SUMMARY: 17 PASSED, 1 FAILED ===

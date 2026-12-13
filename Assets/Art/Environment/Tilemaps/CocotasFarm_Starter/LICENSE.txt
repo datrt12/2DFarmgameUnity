@@ -1,0 +1,25 @@
+Cocotas Farm — Starter — License
+© 2026 Cocotas Lab
+
+This license covers the files of the Cocotas Farm — Starter pack ("the assets"), except the Fredoka font.
+
+YOU MAY
+- Use the assets in games and apps, commercial or non-commercial.
+- Use them in as many projects as you like.
+- Modify them.
+
+CREDIT
+- Credit is optional, but appreciated. For example: "Art: Cocotas Farm by Cocotas Lab".
+
+YOU MAY NOT
+- Resell or redistribute the assets as assets, modified or not, on their own or inside another
+  asset pack or template.
+- Use the assets to train AI models.
+- Use the assets in NFTs.
+
+NO WARRANTY
+- The assets are provided "as is", without warranty of any kind.
+
+THIRD-PARTY FONT
+- The Fredoka font (fonts/Fredoka-VF.ttf, godot/addons/cocotas/farm/starter/fonts/Fredoka-VF.ttf) is licensed under the SIL Open Font License 1.1. See the OFL.txt next to it.
+

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="64" height="64" viewBox="0 0 64 64">
+<title>grass_4</title>
+<desc>Cocotas Farm by Cocotas Lab. Layered vector source.</desc>
+<g id="ground-grass"><path d="M0,0 H64 V64 H0 Z" fill="#93BE66"/></g><g id="details-grass"><g id="tuft"><path d="M44.78,36.88 Q44,33.75 42.83,30.62 Q46.74,31.4 48.15,34.14 Q48.31,30.22 49.87,27.88 Q51.75,30.62 51.6,34.14 Q53.4,31.4 56.53,30.22 Q55.74,33.75 54.96,36.88 Z" fill="#72A35A" stroke="#72A35A" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round"/><path d="M49.09,34.53 Q48.93,31.01 49.87,29.05 Q50.34,31.4 50.34,34.53 Z" fill="#B8D97A" stroke="#B8D97A" stroke-width="0.94" stroke-linejoin="round" stroke-linecap="round"/></g></g>
+</svg>

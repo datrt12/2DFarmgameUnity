@@ -1,0 +1,8 @@
+[gd_resource type="AtlasTexture" format=3]
+
+[ext_resource type="Texture2D" path="../atlas/produce_carrot_tomato.png" id="sheet"]
+
+[resource]
+resource_name = "carrot"
+atlas = ExtResource("sheet")
+region = Rect2(0, 0, 64, 64)

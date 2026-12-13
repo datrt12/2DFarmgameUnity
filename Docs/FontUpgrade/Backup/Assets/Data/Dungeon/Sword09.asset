@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 95e3627bb61910146b1363fe850b9c1a, type: 3}
+  m_Name: Sword09
+  m_EditorClassIdentifier: Assembly-CSharp::FarmDungeon.WeaponData
+  itemID: dungeon_sword_09
+  itemName: Deep Mine Sword 9
+  icon: {fileID: 21300000, guid: 000fb1730b9aa3a43a0d71c0851826ce, type: 3}
+  description: 'Physical | Short range
+
+    Damage: 22 | Critical: 14 % | x2
+
+    Attack:
+    0.45s | Knockback: 4.1
+
+    Left click / Space. Normal attacks cost no energy.'
+  maxStack: 1
+  collectablePrefab: {fileID: 0}
+  itemCategory: 1
+  toolType: 6
+  buyPrice: 0
+  sellPrice: 0
+  damage: 22
+  criticalChance: 0.136
+  criticalMultiplier: 2
+  attackDuration: 0.4463158
+  range: 1.4763157
+  knockback: 4.131579

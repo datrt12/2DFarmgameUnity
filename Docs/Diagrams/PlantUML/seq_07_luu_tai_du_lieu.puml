@@ -1,0 +1,42 @@
+@startuml
+!include _style.iuml
+autonumber "<b>[00]</b> "
+
+title BIỂU ĐỒ TUẦN TỰ — LƯU VÀ TẢI DỮ LIỆU ĐA TỆP LƯU (JSON + SHA-256)
+
+actor "Người chơi" as P
+participant "Giao diện Menu\n(MainMenu / LoadUI)" as UI
+participant "Quản lý tệp lưu\n(SaveGameManager)" as SGM
+participant "Kho lưu trữ\n(DungeonSaveStore)" as Store
+participant "Hệ thống tệp tin\n(save.json / .bak)" as FS
+
+== Luồng 1: Lưu tiến trình trò chơi ==
+P -> SGM : Lưu thủ công hoặc tự động lưu sau khi ngủ
+activate SGM
+SGM -> Store : Thu thập đủ 10 nhóm dữ liệu trạng thái & yêu cầu ghi
+activate Store
+Store -> Store : Tuần tự hóa JSON & tính mã kiểm tra toàn vẹn SHA-256
+Store -> FS : Ghi tệp tạm (.tmp) rồi hoán đổi nguyên tử sang save.json\n(đồng thời sao lưu bản dự phòng save.json.bak)
+FS --> Store : Xác nhận ghi đĩa hoàn tất
+Store --> SGM : Lưu thành công
+deactivate Store
+SGM -> FS : Cập nhật tệp tóm tắt metadata.json
+SGM --> P : Hiển thị thông báo đã lưu trò chơi
+deactivate SGM
+
+== Luồng 2: Tải tiến trình từ Màn hình chính ==
+P -> UI : Mở mục "Tải Trò Chơi" & chọn một khe lưu
+activate UI
+UI -> SGM : Yêu cầu tải khe lưu đã chọn
+activate SGM
+SGM -> Store : Đọc tệp save.json
+activate Store
+Store -> FS : Nạp nội dung & đối chiếu mã băm SHA-256\n(tự động đọc bản dự phòng save.json.bak nếu tệp chính lỗi)
+FS --> Store : Trả về dữ liệu JSON hợp lệ
+Store --> SGM : Giải mã thành đối tượng DungeonSaveData
+deactivate Store
+SGM --> UI : Nạp cảnh chơi & khôi phục toàn bộ trạng thái trò chơi
+deactivate SGM
+deactivate UI
+
+@enduml

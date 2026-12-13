@@ -1,0 +1,1158 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.3/staging' branch; Version is '6000.3.24f1 (4e7b9b5b6244) revision 5143451'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26300) Professional' Language: 'en' Physical Memory: 16021 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-ADMIN" at "2026-11-04T04:02:54.5105036Z"
+Process architecture: x64
+Date: 2026-11-04T04:02:54Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 11484, path: "D:/Unity/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.3+d7ffd15
+  Session Id:              842bf7b15e184a6e9914f7349ef94857
+  Correlation Id:          dda815fe5e646d23313d81b43dcab12f
+  External correlation Id: 6243068954775280210
+  Machine Id:              w/aLMFtfGnCvQn3IodHTNR36rkk=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-ADMIN" (connect: 0.00s, validation: 0.00s, handshake: 0.04s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-ADMIN-notifications" at "2026-11-04T04:02:54.5484824Z"
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 18968348017174-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 0.04s
+
+COMMAND LINE ARGUMENTS:
+D:\Unity\6000.3.24f1\Editor\Unity.exe
+-batchmode
+-nographics
+-projectPath
+D:/Game Nong Trai/FarmGame/Temp/TownValidationProject
+-executeMethod
+MapPixelRepair.RebuildAndApply
+-quit
+-logFile
+D:/Game Nong Trai/FarmGame/Docs/Town/pixel-build.log
+Successfully changed project path to: D:/Game Nong Trai/FarmGame/Temp/TownValidationProject
+D:/Game Nong Trai/FarmGame/Temp/TownValidationProject
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+Player connection [16372]  Target information:
+
+Player connection [16372]  * "[IP] 172.18.128.1 [Port] 55505 [Flags] 2 [Guid] 3186534653 [EditorId] 3186534653 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-1KR16CI) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [16372]  * "[IP] 192.168.1.6 [Port] 55505 [Flags] 2 [Guid] 3186534653 [EditorId] 3186534653 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-1KR16CI) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [16372] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [16372] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-22720" after 0.2 seconds.
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 0.33 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.3.24f1 (4e7b9b5b6244)
+[Subsystems] Discovering subsystems at path D:/Unity/6000.3.24f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path D:/Game Nong Trai/FarmGame/Temp/TownValidationProject/Assets
+Forcing GfxDevice: Null
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+NullGfxDevice:
+    Version:  NULL 1.0 [1.0]
+    Renderer: Null Device
+    Vendor:   Unity Technologies
+Initialize mono
+Mono path[0] = 'D:/Unity/6000.3.24f1/Editor/Data/Managed'
+Mono path[1] = 'D:/Unity/6000.3.24f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'D:/Unity/6000.3.24f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56720
+Using cacheserver namespaces - metadata:defaultmetadata, artifacts:defaultartifacts
+Using cacheserver namespaces - metadata:defaultmetadata, artifacts:defaultartifacts
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: D:/Unity/6000.3.24f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: D:/Unity/6000.3.24f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+[Licensing::Client] Successfully resolved entitlement details
+Register platform support module: D:/Unity/6000.3.24f1/Editor/Data/PlaybackEngines/MetroSupport/UnityEditor.UWP.Extensions.dll
+Registered in 0.003590 seconds.
+- Loaded All Assemblies, in  0.375 seconds
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.357 seconds
+Domain Reload Profiling: 732ms
+	BeginReloadAssembly (125ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (35ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (41ms)
+	LoadAllAssembliesAndSetupDomain (162ms)
+		LoadAssemblies (125ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (158ms)
+			TypeCache.Refresh (156ms)
+				TypeCache.ScanAssembly (143ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (0ms)
+	FinalizeReload (357ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (323ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (74ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (74ms)
+			ProcessInitializeOnLoadAttributes (122ms)
+			ProcessInitializeOnLoadMethodAttributes (50ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 71 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.cinemachine@3.1.7 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.cinemachine@f3f96bcb59af)
+    com.unity.collab-proxy@2.13.6 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4)
+    com.unity.ide.rider@3.0.40 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.ide.rider@e4950c6d131b)
+    com.unity.ide.visualstudio@2.0.26 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.ide.visualstudio@a99d56dec63f)
+    com.unity.inputsystem@1.20.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194)
+    com.unity.pipeline@0.7.0-exp.1 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.pipeline@ab05e9cd7f74)
+    com.unity.services.economy@3.5.4 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.services.economy@43c493a856ff)
+    com.unity.timeline@1.8.13 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.timeline@3a22918286f5)
+    com.unity.visualscripting@1.9.12 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.visualscripting@4edfcc09512f)
+    com.unity.services.core@1.18.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.services.core@3464cb68d709)
+    com.unity.services.authentication@3.7.4 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.services.authentication@39eab783227c)
+    com.unity.nuget.mono-cecil@1.11.6 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff)
+    com.unity.nuget.newtonsoft-json@3.2.2 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.nuget.newtonsoft-json@4dfd81071c64)
+    com.unity.2d.animation@13.0.6 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.2d.animation@cd6c3841e39a)
+    com.unity.2d.pixel-perfect@5.1.1 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.2d.pixel-perfect@09d99455b901)
+    com.unity.2d.psdimporter@12.0.2 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.2d.psdimporter@f207d91d598d)
+    com.unity.2d.spriteshape@13.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.2d.spriteshape@0738bab11647)
+    com.unity.2d.tilemap.extras@6.0.3 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.2d.tilemap.extras@58739e072909)
+    com.unity.2d.aseprite@3.0.2 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.2d.aseprite@20edb5643ab5)
+    com.unity.2d.tooling@1.0.4 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.2d.tooling@04422e023209)
+    com.unity.splines@2.9.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.splines@e6e1d5900acc)
+    com.unity.2d.common@12.0.4 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.2d.common@3e42aeccb30d)
+    com.unity.mathematics@1.3.3 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.mathematics@19a9377c4ffa)
+    com.unity.collections@2.6.8 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.collections@84e8eb3fc12e)
+    com.unity.settings-manager@2.1.1 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.settings-manager@0b8638c5ce86)
+    com.unity.burst@1.8.30 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.burst@2f3d916873ea)
+    com.unity.test-framework.performance@3.5.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.test-framework.performance@8b56083ec0f0)
+  Built-in packages:
+    com.unity.feature.2d@2.0.2 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.feature.2d@0309d34ea7f2)
+    com.unity.multiplayer.center@1.0.1 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.multiplayer.center@f01f4ba8d00a)
+    com.unity.test-framework@1.6.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.test-framework@bd7f943e9647)
+    com.unity.ugui@2.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.ugui@b996e7548785)
+    com.unity.modules.accessibility@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.particlesystem@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.screencapture@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.terrain@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tilemap@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.ui@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.vr@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.vr)
+    com.unity.modules.wind@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.ext.nunit@2.0.5 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.ext.nunit@d8c07649098d)
+    com.unity.2d.sprite@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.2d.sprite@5b922524bd83)
+    com.unity.2d.tilemap@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.2d.tilemap@f666889fd587)
+  Git packages:
+    com.coplaydev.unity-mcp@https://github.com/CoplayDev/unity-mcp.git?path=/MCPForUnity#v10.3.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.coplaydev.unity-mcp@da7b9ae4aeeb)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.02 seconds
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+[ScriptCompilation] Requested script compilation because: Assetdatabase observed changes in script compilation related files
+Starting: D:\Unity\6000.3.24f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: D:/Game Nong Trai/FarmGame/Temp/TownValidationProject
+DisplayProgressbar: Compiling Scripts
+ExitCode: 0 Duration: 1s438ms
+[ 971/1261  0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[1257/1261  0s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+Assets\Editor\FarmInventoryUIDesigner.cs(105,160): warning CS0618: 'TMP_Text.enableWordWrapping' is obsolete: 'The enabledWordWrapping property is now obsolete. Please use the textWrappingMode property instead.'
+
+Assets\Editor\FarmInventoryUIDesigner.cs(107,112): warning CS0618: 'TMP_Text.enableWordWrapping' is obsolete: 'The enabledWordWrapping property is now obsolete. Please use the textWrappingMode property instead.'
+
+Assets\Editor\FarmInventoryUIDesigner.cs(222,99): warning CS0618: 'TMP_Text.enableWordWrapping' is obsolete: 'The enabledWordWrapping property is now obsolete. Please use the textWrappingMode property instead.'
+[1258/1261  0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll, with 137 defines and 360 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, Unity.Pipeline.CodeGen.CodeReloadInPlaceILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running Unity.Pipeline.CodeGen.CodeReloadInPlaceILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[1259/1261  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[1260/1261  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+*** Tundra build success (1.40 seconds), 5 items updated, 1261 evaluated
+Assets\Editor\FarmInventoryUIDesigner.cs(105,160): warning CS0618: 'TMP_Text.enableWordWrapping' is obsolete: 'The enabledWordWrapping property is now obsolete. Please use the textWrappingMode property instead.'
+Assets\Editor\FarmInventoryUIDesigner.cs(107,112): warning CS0618: 'TMP_Text.enableWordWrapping' is obsolete: 'The enabledWordWrapping property is now obsolete. Please use the textWrappingMode property instead.'
+Assets\Editor\FarmInventoryUIDesigner.cs(222,99): warning CS0618: 'TMP_Text.enableWordWrapping' is obsolete: 'The enabledWordWrapping property is now obsolete. Please use the textWrappingMode property instead.'
+AssetDatabase: script compilation time: 1.867523s
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  1.317 seconds
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 3.06 ms, found 5 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Refreshing native plugins compatible for Editor in 3.05 ms, found 5 plugins.
+Start HTTP server: port:7801
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  3.374 seconds
+Domain Reload Profiling: 4691ms
+	BeginReloadAssembly (320ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (48ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (134ms)
+	RebuildCommonClasses (33ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (47ms)
+	LoadAllAssembliesAndSetupDomain (905ms)
+		LoadAssemblies (669ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (338ms)
+			TypeCache.Refresh (249ms)
+				TypeCache.ScanAssembly (232ms)
+			BuildScriptInfoCaches (76ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (3375ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (3232ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (34ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (155ms)
+			ProcessInitializeOnLoadAttributes (2966ms)
+			ProcessInitializeOnLoadMethodAttributes (70ms)
+			AfterProcessingInitializeOnLoad (2ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (25ms)
+Refreshing native plugins compatible for Editor in 2.99 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=afb9b2dbf0860de4c8e0d48eb7b5fa0e): Total: 7.624 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=3987 ms
+		Asset DB Callback time: managed=154 ms, native=241 ms
+		Scripting: domain reloads=1, domain reload time=1318 ms, compile time=1870 ms, other=52 ms
+		Project Asset Count: scripts=1663, non-scripts=4708
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokeCustomDependenciesCallbacks: 0.001ms
+	InvokePackagesCallback: 24.105ms
+	ApplyChangesToAssetFolders: 0.897ms
+	Scan: 262.642ms
+	OnSourceAssetsModified: 0.947ms
+	CategorizeAssetsWithTransientArtifact: 59.372ms
+	ProcessAssetsWithTransientArtifactChanges: 80.535ms
+	CategorizeAssets: 46.541ms
+	ImportOutOfDateAssets: 3387.314ms (1515.721ms without children)
+		CompileScripts: 1869.858ms
+		ReloadNativeAssets: 0.009ms
+		UnloadImportedAssets: 0.131ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.777ms
+		InitializingProgressBar: 0.001ms
+		PostProcessAllAssetNotificationsAddChangedAssets: 0.000ms
+		OnDemandSchedulerStart: 0.818ms
+	PostProcessAllAssets: 368.752ms
+	Hotreload: 4.536ms
+	GatherAllCurrentPrimaryArtifactRevisions: 0.002ms
+	UnloadStreamsBegin: 1.403ms
+	PersistCurrentRevisions: 0.230ms
+	UnloadStreamsEnd: 0.001ms
+	GenerateScriptTypeHashes: 4.397ms
+	Untracked: 3387.185ms
+
+Application.AssetDatabase Initial Refresh End
+Scanning for USB devices : 1.868ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-FarmGame
+Curl error 6: Could not resolve host: config.uca.cloud.unity3d.com
+Unloading 27 Unused Serialized files (Serialized files now loaded: 0)
+Curl error 6: Could not resolve host: cdp.cloud.unity3d.com
+Unloading 7637 unused Assets / (4.7 MB). Loaded Objects now: 8231.
+Memory consumption went from 191.7 MB to 187.0 MB.
+Total: 11.515000 ms (FindLiveObjects: 0.651000 ms CreateObjectMapping: 0.674000 ms MarkObjects: 7.212100 ms  DeleteObjects: 2.976100 ms)
+
+Asset Pipeline Refresh (id=2801f0667b4dd54438a80c0adf59a31d): Total: 0.017 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/GrassTile.png using Guid(6e38b8d0b472e0f48850bd40c96dc418) (TextureImporter) -> (artifact id: '70d84c76400ca9c64cb9d5f89e899b90') in 0.0249624 seconds
+Refreshing native plugins compatible for Editor in 2.70 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=1fd7818b2fca2404aaf4ec6a87c93d95): Total: 0.060 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/GrassTile.png using Guid(6e38b8d0b472e0f48850bd40c96dc418) (TextureImporter) -> (artifact id: '70d84c76400ca9c64cb9d5f89e899b90') in 0.002701 seconds
+Refreshing native plugins compatible for Editor in 2.98 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=2459629319834f54bafcdb250f541301): Total: 0.022 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/RoadTile.png using Guid(5ce63189750af164fa39e8fcb16bc851) (TextureImporter) -> (artifact id: 'ce14cc63a5d575c91be5b7955310c0a4') in 0.0027033 seconds
+Refreshing native plugins compatible for Editor in 2.83 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=13e693b38152660478aaf03e55ccbcae): Total: 0.021 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/RoadTile.png using Guid(5ce63189750af164fa39e8fcb16bc851) (TextureImporter) -> (artifact id: 'ce14cc63a5d575c91be5b7955310c0a4') in 0.0026011 seconds
+Refreshing native plugins compatible for Editor in 2.88 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=09ca359e904d6fd47886a14c561f6722): Total: 0.020 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/Exterior.png using Guid(2b2a5232bdf7aad489cf43adace268c3) (TextureImporter) -> (artifact id: '2b289c7ad085c06887aea733ab9a26d2') in 0.022541 seconds
+Refreshing native plugins compatible for Editor in 3.13 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=89a2e4b7cb8d1c548b0bd52b74ee0e68): Total: 0.042 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/Exterior.png using Guid(2b2a5232bdf7aad489cf43adace268c3) (TextureImporter) -> (artifact id: '2b289c7ad085c06887aea733ab9a26d2') in 0.0386803 seconds
+Refreshing native plugins compatible for Editor in 3.17 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=54cf16ef687a4aa4599db391cdcbfa86): Total: 0.093 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/Interior16_bed.png using Guid(2746116118e78914ea3e1e0250ff09ca) (TextureImporter) -> (artifact id: '32d1f37c309b3dc43ca7ee35e8534638') in 0.0050584 seconds
+Refreshing native plugins compatible for Editor in 2.84 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=5b261ded0ce8d8841ae9ec2e93916bd6): Total: 0.025 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/Interior16_bed.png using Guid(2746116118e78914ea3e1e0250ff09ca) (TextureImporter) -> (artifact id: '32d1f37c309b3dc43ca7ee35e8534638') in 0.0234502 seconds
+Refreshing native plugins compatible for Editor in 3.30 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=df9101fa08934ad46ad5eb3f12e24ef3): Total: 0.043 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/Interior16_wardrobe.png using Guid(c9067e8f7dbf59a46a7db64d93bc7fb3) (TextureImporter) -> (artifact id: '7c38a11402974b528b5a30c81ec429ca') in 0.0026848 seconds
+Refreshing native plugins compatible for Editor in 3.23 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=b3f5620e2e0a9a040bf247288a55a0a0): Total: 0.023 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/Interior16_wardrobe.png using Guid(c9067e8f7dbf59a46a7db64d93bc7fb3) (TextureImporter) -> (artifact id: '7c38a11402974b528b5a30c81ec429ca') in 0.0039767 seconds
+Refreshing native plugins compatible for Editor in 3.00 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=215cc4677ad2a1047ad4b5bae2732d2c): Total: 0.025 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/Interior16_table.png using Guid(9ff3b244cf0c1b049bc33edeb66fecc9) (TextureImporter) -> (artifact id: '8f7f9df6350de1525683a21b018f9ff8') in 0.0043734 seconds
+Refreshing native plugins compatible for Editor in 4.22 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=40a6a47ecc9929f4aa76c189c9a5b63b): Total: 0.028 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/Interior16_table.png using Guid(9ff3b244cf0c1b049bc33edeb66fecc9) (TextureImporter) -> (artifact id: '8f7f9df6350de1525683a21b018f9ff8') in 0.0039127 seconds
+Refreshing native plugins compatible for Editor in 3.09 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=5b0056bf40fa91448805b776dbb18ce5): Total: 0.028 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/Interior16_chair.png using Guid(c3799af014cd7bb4e9329cd0bb61c186) (TextureImporter) -> (artifact id: 'eb7f1c6eb9403961f9ef81d209a121e7') in 0.0026144 seconds
+Refreshing native plugins compatible for Editor in 3.10 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=623e6ea0484500a4da1a70fa133ea9a2): Total: 0.021 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/Interior16_chair.png using Guid(c3799af014cd7bb4e9329cd0bb61c186) (TextureImporter) -> (artifact id: 'eb7f1c6eb9403961f9ef81d209a121e7') in 0.0024963 seconds
+Refreshing native plugins compatible for Editor in 2.83 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=dd43e8b856d596248807662b18b9e824): Total: 0.020 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/Interior16_sofa.png using Guid(3b53bf884888b564a8440452f9496f84) (TextureImporter) -> (artifact id: 'c555e474ceea3b6ef2fb527442c6276f') in 0.002887 seconds
+Refreshing native plugins compatible for Editor in 2.93 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=48c5e17d39177ea43bb963401b2b20e8): Total: 0.022 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/Interior16_sofa.png using Guid(3b53bf884888b564a8440452f9496f84) (TextureImporter) -> (artifact id: 'c555e474ceea3b6ef2fb527442c6276f') in 0.0031521 seconds
+Refreshing native plugins compatible for Editor in 4.29 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=9e837ff869e1964439cbba8990eef217): Total: 0.025 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/Interior16_shelf.png using Guid(5310644a4536e8c4d8a7e4309ae6dce4) (TextureImporter) -> (artifact id: '042ebfc16f6a01939147cb3b6ecec50c') in 0.0039043 seconds
+Refreshing native plugins compatible for Editor in 3.63 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=5ee45cef58090864a8b963d5ce39476e): Total: 0.026 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/Interior16_shelf.png using Guid(5310644a4536e8c4d8a7e4309ae6dce4) (TextureImporter) -> (artifact id: '042ebfc16f6a01939147cb3b6ecec50c') in 0.0026615 seconds
+Refreshing native plugins compatible for Editor in 3.37 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=8394bbd5cbb982545a00c69c7dfd6792): Total: 0.022 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/Interior16_kitchen.png using Guid(a2557089eceb43a49b7ad3f1c2cdf17d) (TextureImporter) -> (artifact id: '969c7a1a7403e57c4f1308dd66da93e0') in 0.0036239 seconds
+Refreshing native plugins compatible for Editor in 3.84 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=b11a9f13fcda6864b8afb5700ec75358): Total: 0.027 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/Interior16_kitchen.png using Guid(a2557089eceb43a49b7ad3f1c2cdf17d) (TextureImporter) -> (artifact id: '969c7a1a7403e57c4f1308dd66da93e0') in 0.0052953 seconds
+Refreshing native plugins compatible for Editor in 3.10 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=7ad066d4bcd799b40811ab658c0b7fc5): Total: 0.029 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/Interior16_plant.png using Guid(8c3c6f3368663ba44aec31f6e0d1778e) (TextureImporter) -> (artifact id: '6dd12df6cd5ade522912fc798f56ecee') in 0.0105507 seconds
+Refreshing native plugins compatible for Editor in 3.02 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=9c3d76b19bf408e4cbc20a24a2b8130a): Total: 0.040 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/Interior16_plant.png using Guid(8c3c6f3368663ba44aec31f6e0d1778e) (TextureImporter) -> (artifact id: '6dd12df6cd5ade522912fc798f56ecee') in 0.0155569 seconds
+Refreshing native plugins compatible for Editor in 3.26 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=43c8c253a3ce77a4a8c21f70433a26bc): Total: 0.045 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/Interior16_floor.png using Guid(534fe31a009458342bd349a390e7d850) (TextureImporter) -> (artifact id: '79c04286bcbb08e050857ae90c2b84b3') in 0.0163016 seconds
+Refreshing native plugins compatible for Editor in 3.09 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=c55bc68f64c6b174890472f33bde3d93): Total: 0.063 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/Interior16_floor.png using Guid(534fe31a009458342bd349a390e7d850) (TextureImporter) -> (artifact id: '79c04286bcbb08e050857ae90c2b84b3') in 0.015782 seconds
+Refreshing native plugins compatible for Editor in 3.04 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=f09591ac202307145b243b243b128324): Total: 0.041 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/Interior16_wall.png using Guid(99518633a6e20ca4ea4deec28aa74a77) (TextureImporter) -> (artifact id: '45401074cea1e32d9a64a1921875d101') in 0.0087892 seconds
+Refreshing native plugins compatible for Editor in 2.97 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=420e607efb2532640b6d947e7dc5c4e9): Total: 0.034 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/Interior16_wall.png using Guid(99518633a6e20ca4ea4deec28aa74a77) (TextureImporter) -> (artifact id: '45401074cea1e32d9a64a1921875d101') in 0.0090012 seconds
+Refreshing native plugins compatible for Editor in 3.05 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=6ec15403d6e53a743b6d8c6c0fc6d81d): Total: 0.036 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/Gate.png using Guid(5ccfe733173318043aae60f4309d294a) (TextureImporter) -> (artifact id: '9ddec79b17b878594b635002cca0b882') in 0.0137341 seconds
+Refreshing native plugins compatible for Editor in 3.17 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=d879226bdbcc661459ee7b14ec415903): Total: 0.035 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/Gate.png using Guid(5ccfe733173318043aae60f4309d294a) (TextureImporter) -> (artifact id: '9ddec79b17b878594b635002cca0b882') in 0.0136227 seconds
+Refreshing native plugins compatible for Editor in 3.15 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=00a35d3f2c683ae469b0713836746b7d): Total: 0.047 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/Season0.png using Guid(cb9d7ef0ade90184b849fe7d62777171) (TextureImporter) -> (artifact id: '33554e1e86849989295012b1bf57749b') in 0.0413073 seconds
+Refreshing native plugins compatible for Editor in 3.08 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=c487fecc5d6d2664f80f1d437f265553): Total: 0.068 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/Season0.png using Guid(cb9d7ef0ade90184b849fe7d62777171) (TextureImporter) -> (artifact id: '33554e1e86849989295012b1bf57749b') in 0.0362378 seconds
+Refreshing native plugins compatible for Editor in 4.20 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=d22f095f03781e647aca8c797ca407c6): Total: 0.104 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house0_season0.png using Guid(6262bf2dae0c18c4b8ff790902d24879) (TextureImporter) -> (artifact id: '436389158e773e694cbe9a30f77e7657') in 0.0047633 seconds
+Refreshing native plugins compatible for Editor in 4.06 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=c0a236a1e705f0c4e9d56546e6be3003): Total: 0.037 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house0_season0.png using Guid(6262bf2dae0c18c4b8ff790902d24879) (TextureImporter) -> (artifact id: '436389158e773e694cbe9a30f77e7657') in 0.0047817 seconds
+Refreshing native plugins compatible for Editor in 3.35 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=b6393727ae2357c4ba51479505d77374): Total: 0.026 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house1_season0.png using Guid(d0eb59b5ede481a469abf8f106b986ce) (TextureImporter) -> (artifact id: '543400bef0de1dbd4d344e9d0e9fe2d5') in 0.0040976 seconds
+Refreshing native plugins compatible for Editor in 3.51 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=df18a4c14a51a654a8e295b068b22045): Total: 0.028 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house1_season0.png using Guid(d0eb59b5ede481a469abf8f106b986ce) (TextureImporter) -> (artifact id: '543400bef0de1dbd4d344e9d0e9fe2d5') in 0.0047863 seconds
+Refreshing native plugins compatible for Editor in 4.44 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=4e862b23c7395734f80cb98a33e3361a): Total: 0.029 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house2_season0.png using Guid(543ebe75478e5bb4696660b1b7936735) (TextureImporter) -> (artifact id: '274f6b17e8a9eb8ed7178a64630b9f32') in 0.0043578 seconds
+Refreshing native plugins compatible for Editor in 3.02 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=b996f70f339681b4db89e1fe434e747d): Total: 0.035 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house2_season0.png using Guid(543ebe75478e5bb4696660b1b7936735) (TextureImporter) -> (artifact id: '274f6b17e8a9eb8ed7178a64630b9f32') in 0.0043223 seconds
+Refreshing native plugins compatible for Editor in 3.40 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=64dc5c9146ed5fc44bffd9536b5b0309): Total: 0.027 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house3_season0.png using Guid(078897f6b62a83f4496b48c8a10072a3) (TextureImporter) -> (artifact id: 'e25d7652230c6c78e4e96daee38f5abe') in 0.0037913 seconds
+Refreshing native plugins compatible for Editor in 2.98 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=cb94a414af744ac4bb518c1bb14f6047): Total: 0.031 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house3_season0.png using Guid(078897f6b62a83f4496b48c8a10072a3) (TextureImporter) -> (artifact id: 'e25d7652230c6c78e4e96daee38f5abe') in 0.0037575 seconds
+Refreshing native plugins compatible for Editor in 2.86 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=c529fb3f2cb14864fa2651689e044479): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house4_season0.png using Guid(c7993a30f779a5d4db9f12b980945eba) (TextureImporter) -> (artifact id: '9479eca8cc869a4b19c34d441d08b09c') in 0.003985 seconds
+Refreshing native plugins compatible for Editor in 3.08 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=c33ab0ef9d94f97448d868ac7bd0f885): Total: 0.027 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house4_season0.png using Guid(c7993a30f779a5d4db9f12b980945eba) (TextureImporter) -> (artifact id: '9479eca8cc869a4b19c34d441d08b09c') in 0.0037982 seconds
+Refreshing native plugins compatible for Editor in 2.95 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=baf08dbae85067344916171fa36a0511): Total: 0.022 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house5_season0.png using Guid(7e90c9c78f9755448a3eb72cd5f28f57) (TextureImporter) -> (artifact id: '18aa92cdb728ceef070c910faa763812') in 0.0033735 seconds
+Refreshing native plugins compatible for Editor in 2.88 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=91fc3ffed8d08474dab25d5ce50c3d23): Total: 0.026 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house5_season0.png using Guid(7e90c9c78f9755448a3eb72cd5f28f57) (TextureImporter) -> (artifact id: '18aa92cdb728ceef070c910faa763812') in 0.0031935 seconds
+Refreshing native plugins compatible for Editor in 2.73 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=6ddf865c5dda2944fa439b8bfe97246f): Total: 0.021 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house6_season0.png using Guid(07decf17323b9074aa849e0d9760449a) (TextureImporter) -> (artifact id: '915da755527f8fe05d086dc2a9acabb2') in 0.0042743 seconds
+Refreshing native plugins compatible for Editor in 2.93 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=142ae242137a6d145aaf6697f8ccd836): Total: 0.026 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house6_season0.png using Guid(07decf17323b9074aa849e0d9760449a) (TextureImporter) -> (artifact id: '915da755527f8fe05d086dc2a9acabb2') in 0.0046 seconds
+Refreshing native plugins compatible for Editor in 2.87 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=2b9f3dd26c09e974897b44318a73f4d2): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house7_season0.png using Guid(93c303329b42bbb4085196afab370fe7) (TextureImporter) -> (artifact id: 'f55b43868a491550a9c80c0a20e3df04') in 0.0033751 seconds
+Refreshing native plugins compatible for Editor in 2.85 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=0d21eee12373f524f813477c0000c33a): Total: 0.022 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house7_season0.png using Guid(93c303329b42bbb4085196afab370fe7) (TextureImporter) -> (artifact id: 'f55b43868a491550a9c80c0a20e3df04') in 0.0031495 seconds
+Refreshing native plugins compatible for Editor in 2.92 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=358eb53b74a1c1f418bceea932467f91): Total: 0.022 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house8_season0.png using Guid(02c09fe28fa2dae49bbbafdfc25ab0fb) (TextureImporter) -> (artifact id: '8ab99b2635b5f57783aeddbf9c27ca73') in 0.003564 seconds
+Refreshing native plugins compatible for Editor in 3.10 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=be79d32e224bfa440b97527614398cc3): Total: 0.028 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house8_season0.png using Guid(02c09fe28fa2dae49bbbafdfc25ab0fb) (TextureImporter) -> (artifact id: '8ab99b2635b5f57783aeddbf9c27ca73') in 0.0034783 seconds
+Refreshing native plugins compatible for Editor in 2.87 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=ad2bcfc0ebd12e04ba045c1c2a9986ce): Total: 0.022 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house9_season0.png using Guid(78de10ed4719c9c459c63ad58978400d) (TextureImporter) -> (artifact id: 'eaa552ab498b995d77b1209fc01df44a') in 0.0044221 seconds
+Refreshing native plugins compatible for Editor in 3.07 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=91717c00bbd790a41bd4e822524f588e): Total: 0.028 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house9_season0.png using Guid(78de10ed4719c9c459c63ad58978400d) (TextureImporter) -> (artifact id: 'eaa552ab498b995d77b1209fc01df44a') in 0.0038874 seconds
+Refreshing native plugins compatible for Editor in 2.92 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=83dbe09bbfd8142459d32d9168ae08b4): Total: 0.022 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/Season1.png using Guid(a42a019ee6419fa4fbf367d071b58801) (TextureImporter) -> (artifact id: '48b071655fb898f90346c16bbb145393') in 0.0216789 seconds
+Refreshing native plugins compatible for Editor in 2.77 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=25e6f3de66587934bab17f65f3950b88): Total: 0.041 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/Season1.png using Guid(a42a019ee6419fa4fbf367d071b58801) (TextureImporter) -> (artifact id: '48b071655fb898f90346c16bbb145393') in 0.0317371 seconds
+Refreshing native plugins compatible for Editor in 3.19 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=7232a2c350d908843802646d5587438f): Total: 0.066 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house0_season1.png using Guid(56277251360a15147ad3a269a74fb1b3) (TextureImporter) -> (artifact id: '11398c7581a56ffac1f3291ca76888c4') in 0.0034924 seconds
+Refreshing native plugins compatible for Editor in 3.02 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=fbb29339274990b4f84f0ff3af32a511): Total: 0.027 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house0_season1.png using Guid(56277251360a15147ad3a269a74fb1b3) (TextureImporter) -> (artifact id: '11398c7581a56ffac1f3291ca76888c4') in 0.003403 seconds
+Refreshing native plugins compatible for Editor in 2.79 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=bda9f6e92a6e0044f92ed83bd2154e82): Total: 0.022 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house1_season1.png using Guid(3463335f29e21d7419f741653a155b33) (TextureImporter) -> (artifact id: '695ae7b48fd5e747f7fb4d36742d0cab') in 0.003582 seconds
+Refreshing native plugins compatible for Editor in 3.12 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=4c2c9c57924b1074c9c2297d59852f89): Total: 0.028 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house1_season1.png using Guid(3463335f29e21d7419f741653a155b33) (TextureImporter) -> (artifact id: '695ae7b48fd5e747f7fb4d36742d0cab') in 0.0035334 seconds
+Refreshing native plugins compatible for Editor in 2.80 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=7e8ace174f0a9ba45ac865300bd6c539): Total: 0.022 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house2_season1.png using Guid(c17143f6b86c4df4d9f6407b8caf881e) (TextureImporter) -> (artifact id: 'f68139032ae2057b162fe1d6cd50a3a4') in 0.0042256 seconds
+Refreshing native plugins compatible for Editor in 2.84 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=45144defd40965c4a9ae56b56b4ef612): Total: 0.027 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house2_season1.png using Guid(c17143f6b86c4df4d9f6407b8caf881e) (TextureImporter) -> (artifact id: 'f68139032ae2057b162fe1d6cd50a3a4') in 0.0036589 seconds
+Refreshing native plugins compatible for Editor in 3.10 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=751cd7a23da4f6f4c93252eb4e857090): Total: 0.023 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house3_season1.png using Guid(a612df91cee92104ca59fc404c441dbb) (TextureImporter) -> (artifact id: 'c3a863e3c21c35271595da2b6115391b') in 0.0039039 seconds
+Refreshing native plugins compatible for Editor in 2.89 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=fa908bb675f1df04398209221c5d202b): Total: 0.028 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house3_season1.png using Guid(a612df91cee92104ca59fc404c441dbb) (TextureImporter) -> (artifact id: 'c3a863e3c21c35271595da2b6115391b') in 0.0038268 seconds
+Refreshing native plugins compatible for Editor in 2.96 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=5c95bdc952997364b942fa2606a1be12): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house4_season1.png using Guid(911c4024ca52a6540a30f13d24bae561) (TextureImporter) -> (artifact id: '8c10c7a826d8423e3c84ccbde9cb6827') in 0.0038167 seconds
+Refreshing native plugins compatible for Editor in 2.93 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=c773cede18975064fa714798c2576b91): Total: 0.027 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house4_season1.png using Guid(911c4024ca52a6540a30f13d24bae561) (TextureImporter) -> (artifact id: '8c10c7a826d8423e3c84ccbde9cb6827') in 0.0046296 seconds
+Refreshing native plugins compatible for Editor in 3.04 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=45c710b2c90b36d47842acefd2314c68): Total: 0.025 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house5_season1.png using Guid(fa2c991e48dca1a4491f5ee56b1b5a92) (TextureImporter) -> (artifact id: '172b33e0c284f97c06e17a68c94d6489') in 0.0034862 seconds
+Refreshing native plugins compatible for Editor in 3.22 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=3d6f6194bc6cf5844b3b288d6793e16a): Total: 0.029 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house5_season1.png using Guid(fa2c991e48dca1a4491f5ee56b1b5a92) (TextureImporter) -> (artifact id: '172b33e0c284f97c06e17a68c94d6489') in 0.0034838 seconds
+Refreshing native plugins compatible for Editor in 3.82 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=e6da6cc0afdf76846b2e5cb6817211b5): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house6_season1.png using Guid(d11e132e20d5c48478bacddfc79fdb97) (TextureImporter) -> (artifact id: 'fef570481d7b0ba37b6ed0f9bf415255') in 0.0055622 seconds
+Refreshing native plugins compatible for Editor in 3.03 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=e3c01915a80da2d4a93ce9f437822b01): Total: 0.033 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house6_season1.png using Guid(d11e132e20d5c48478bacddfc79fdb97) (TextureImporter) -> (artifact id: 'fef570481d7b0ba37b6ed0f9bf415255') in 0.0053483 seconds
+Refreshing native plugins compatible for Editor in 2.92 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=1d612234bca620d40893f1e69b37694c): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house7_season1.png using Guid(38b88aca60806db46851c0231bf1a0f5) (TextureImporter) -> (artifact id: '5b18ce8a1766dadb21c40b0cd9a67350') in 0.0041044 seconds
+Refreshing native plugins compatible for Editor in 3.54 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=9d3ce59aa1e086d41ab3a51376238851): Total: 0.028 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house7_season1.png using Guid(38b88aca60806db46851c0231bf1a0f5) (TextureImporter) -> (artifact id: '5b18ce8a1766dadb21c40b0cd9a67350') in 0.0032254 seconds
+Refreshing native plugins compatible for Editor in 2.87 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=45fd9f180b4627b4bb670489c248ed0f): Total: 0.023 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house8_season1.png using Guid(d321a6186c4124148946257d4bb4c13b) (TextureImporter) -> (artifact id: '9206fa2fd259064daddfdcb70f657b8a') in 0.0053736 seconds
+Refreshing native plugins compatible for Editor in 3.62 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=5e28a4f01d8db8649befc06deb8eb219): Total: 0.031 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house8_season1.png using Guid(d321a6186c4124148946257d4bb4c13b) (TextureImporter) -> (artifact id: '9206fa2fd259064daddfdcb70f657b8a') in 0.0053237 seconds
+Refreshing native plugins compatible for Editor in 4.38 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=5fb423fdd822dff4981caa19c36ef1d9): Total: 0.033 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house9_season1.png using Guid(92c1a5c9501a1944eac94bae03bd5b62) (TextureImporter) -> (artifact id: 'f97b5c3ce601b54d0f00dad5203737f4') in 0.0042509 seconds
+Refreshing native plugins compatible for Editor in 2.90 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=352f6c5ee11a790499275e61a976ad2e): Total: 0.028 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house9_season1.png using Guid(92c1a5c9501a1944eac94bae03bd5b62) (TextureImporter) -> (artifact id: 'f97b5c3ce601b54d0f00dad5203737f4') in 0.0040573 seconds
+Refreshing native plugins compatible for Editor in 2.93 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=0350c3a32e07e134c8a64663f29458df): Total: 0.023 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/Season2.png using Guid(d65d2db851e8e304ebdf6eb036e60b58) (TextureImporter) -> (artifact id: '980683680fe279bdb59fdd951eeef392') in 0.0229866 seconds
+Refreshing native plugins compatible for Editor in 3.19 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=85b816dff8db32f418de50a5f28fb267): Total: 0.042 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/Season2.png using Guid(d65d2db851e8e304ebdf6eb036e60b58) (TextureImporter) -> (artifact id: '980683680fe279bdb59fdd951eeef392') in 0.0320991 seconds
+Refreshing native plugins compatible for Editor in 2.91 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=45308126fcca7ae4893ba648d8d71480): Total: 0.072 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house0_season2.png using Guid(5baf6e9d3dbc0a648806b23ffc3b06ea) (TextureImporter) -> (artifact id: '404eb95e6993bc97afdace66aa7ab4a4') in 0.0037142 seconds
+Refreshing native plugins compatible for Editor in 2.90 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=8970acce52a779c42927f4d4dfec056c): Total: 0.027 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house0_season2.png using Guid(5baf6e9d3dbc0a648806b23ffc3b06ea) (TextureImporter) -> (artifact id: '404eb95e6993bc97afdace66aa7ab4a4') in 0.0035428 seconds
+Refreshing native plugins compatible for Editor in 2.92 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=39985376e2fc04c408ca7024d73222b3): Total: 0.023 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house1_season2.png using Guid(1118f26b6de7c8e40b259d2fd410ee52) (TextureImporter) -> (artifact id: '9590aa7d9ed9b189dec973db955f48b8') in 0.0037447 seconds
+Refreshing native plugins compatible for Editor in 3.08 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=f93828f323777d04c8fb5f8b387914c0): Total: 0.027 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house1_season2.png using Guid(1118f26b6de7c8e40b259d2fd410ee52) (TextureImporter) -> (artifact id: '9590aa7d9ed9b189dec973db955f48b8') in 0.0036638 seconds
+Refreshing native plugins compatible for Editor in 4.02 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=17d87b9caf6f66b4686158b43b04699d): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house2_season2.png using Guid(b3d6e38cac4dbe04fa7739f9f8856688) (TextureImporter) -> (artifact id: 'd4f09bb10a2319fceab5949762f2cd1b') in 0.0039121 seconds
+Refreshing native plugins compatible for Editor in 2.85 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=6978b060177d7304aa2704d357f8f1a3): Total: 0.028 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house2_season2.png using Guid(b3d6e38cac4dbe04fa7739f9f8856688) (TextureImporter) -> (artifact id: 'd4f09bb10a2319fceab5949762f2cd1b') in 0.0036881 seconds
+Refreshing native plugins compatible for Editor in 2.94 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=2d5ab2ddf7c66be4d940c55c7272184f): Total: 0.022 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house3_season2.png using Guid(cbf42bea1dedcbb43a6847b0ffc1f049) (TextureImporter) -> (artifact id: '1dcd331a7be43ff6cf6d5cf1ebc68b75') in 0.0034586 seconds
+Refreshing native plugins compatible for Editor in 2.94 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=c10ebab0692d23e4bb444bd7086b9ea9): Total: 0.026 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house3_season2.png using Guid(cbf42bea1dedcbb43a6847b0ffc1f049) (TextureImporter) -> (artifact id: '1dcd331a7be43ff6cf6d5cf1ebc68b75') in 0.0040127 seconds
+Refreshing native plugins compatible for Editor in 3.03 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=13a8b409a3158ec479cc3fb9ff928fc6): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house4_season2.png using Guid(d5a6935aee0c51a4da708e691a65e7d0) (TextureImporter) -> (artifact id: '69aec4d88303540365d1a80909c5a52a') in 0.0040012 seconds
+Refreshing native plugins compatible for Editor in 2.91 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=57382231f6ce5b942869c284d21436ab): Total: 0.027 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house4_season2.png using Guid(d5a6935aee0c51a4da708e691a65e7d0) (TextureImporter) -> (artifact id: '69aec4d88303540365d1a80909c5a52a') in 0.0035217 seconds
+Refreshing native plugins compatible for Editor in 3.10 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=df40ad065abbd5f46bf9ad25ed5c3e0b): Total: 0.023 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house5_season2.png using Guid(db9a08413d3453548af785cb3c190e61) (TextureImporter) -> (artifact id: 'ee9f9b738a2463a48c4d098df95d8b5a') in 0.0034911 seconds
+Refreshing native plugins compatible for Editor in 2.73 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=1f7cb1f71e41390408d07df37b5d022f): Total: 0.029 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house5_season2.png using Guid(db9a08413d3453548af785cb3c190e61) (TextureImporter) -> (artifact id: 'ee9f9b738a2463a48c4d098df95d8b5a') in 0.0033179 seconds
+Refreshing native plugins compatible for Editor in 2.89 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=42d0a870541c15548829694e1633f343): Total: 0.023 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house6_season2.png using Guid(b05c7bfde3401754a81a09d68ee9e3a9) (TextureImporter) -> (artifact id: '3668a2df0aa51f06e0c6ea3570a7f339') in 0.0042332 seconds
+Refreshing native plugins compatible for Editor in 3.23 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=0d27683b485c6524c9380d3b6b36bbbc): Total: 0.030 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house6_season2.png using Guid(b05c7bfde3401754a81a09d68ee9e3a9) (TextureImporter) -> (artifact id: '3668a2df0aa51f06e0c6ea3570a7f339') in 0.0049838 seconds
+Refreshing native plugins compatible for Editor in 3.02 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=92f0501968067d14ca865655e753681b): Total: 0.025 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house7_season2.png using Guid(c81074cb62ea94f44aaa29ba63a1d6d5) (TextureImporter) -> (artifact id: '3f2f7cd42a19eca1046ed2784bacbb8e') in 0.0033483 seconds
+Refreshing native plugins compatible for Editor in 2.88 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=6c3a16c94c3432047aac4f8ed8ca0c4c): Total: 0.022 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house7_season2.png using Guid(c81074cb62ea94f44aaa29ba63a1d6d5) (TextureImporter) -> (artifact id: '3f2f7cd42a19eca1046ed2784bacbb8e') in 0.003364 seconds
+Refreshing native plugins compatible for Editor in 2.96 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=31e8d0c93b668434aae3bc2f254e9656): Total: 0.023 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house8_season2.png using Guid(619c271506d677348b1931aa555012f2) (TextureImporter) -> (artifact id: 'f3ac9330e023644bc70e18a98cfbbe6a') in 0.0035136 seconds
+Refreshing native plugins compatible for Editor in 2.79 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=3553ca2f00b0dac47a4bb2eb18268594): Total: 0.028 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house8_season2.png using Guid(619c271506d677348b1931aa555012f2) (TextureImporter) -> (artifact id: 'f3ac9330e023644bc70e18a98cfbbe6a') in 0.0033461 seconds
+Refreshing native plugins compatible for Editor in 2.85 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=f08f54581e7d6a447971d980c7cecc2d): Total: 0.022 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house9_season2.png using Guid(d6428b5eab9755f43a979dbbd9030e44) (TextureImporter) -> (artifact id: '0f580ad74aba82302b8d97e8cdfba6e2') in 0.0050661 seconds
+Refreshing native plugins compatible for Editor in 2.92 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=b93bd1e3c5d973744b0469fbf4ee2f86): Total: 0.028 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house9_season2.png using Guid(d6428b5eab9755f43a979dbbd9030e44) (TextureImporter) -> (artifact id: '0f580ad74aba82302b8d97e8cdfba6e2') in 0.0040923 seconds
+Refreshing native plugins compatible for Editor in 3.23 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=00983fc239475b44d938c49da1bbc9e2): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/Season3.png using Guid(354b01d26afe23c449eae4c2084bac6e) (TextureImporter) -> (artifact id: '00d4e5019034abaf25365caf0d0f6bf7') in 0.0218112 seconds
+Refreshing native plugins compatible for Editor in 3.45 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=16989f8a3e90e764f848b6fc09caa644): Total: 0.043 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/Season3.png using Guid(354b01d26afe23c449eae4c2084bac6e) (TextureImporter) -> (artifact id: '00d4e5019034abaf25365caf0d0f6bf7') in 0.0312122 seconds
+Refreshing native plugins compatible for Editor in 3.07 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=b66c6b0bbd9f77f4c98d92a89e703243): Total: 0.068 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house0_season3.png using Guid(c1bf3b1007f20d547afafbc00c75c2e3) (TextureImporter) -> (artifact id: 'd7fcf7512cae18e7a4c2e0079bb030d1') in 0.003434 seconds
+Refreshing native plugins compatible for Editor in 2.77 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=e6cfd9449d163df4ba8e0861c6f46752): Total: 0.026 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house0_season3.png using Guid(c1bf3b1007f20d547afafbc00c75c2e3) (TextureImporter) -> (artifact id: 'd7fcf7512cae18e7a4c2e0079bb030d1') in 0.0035744 seconds
+Refreshing native plugins compatible for Editor in 2.89 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=3c6ba5e5207447748b6d943261458294): Total: 0.022 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house1_season3.png using Guid(5b98c736a2dc7604d9dfba549390214c) (TextureImporter) -> (artifact id: 'afda091082440c2502a9501de364edd1') in 0.0036218 seconds
+Refreshing native plugins compatible for Editor in 2.99 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=9a5fae194211f2f419545e3682ebfa6a): Total: 0.027 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house1_season3.png using Guid(5b98c736a2dc7604d9dfba549390214c) (TextureImporter) -> (artifact id: 'afda091082440c2502a9501de364edd1') in 0.0034963 seconds
+Refreshing native plugins compatible for Editor in 2.80 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=14bef4b2d765fa2478c24646458c5bc8): Total: 0.022 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house2_season3.png using Guid(54a6150961a5517489c1d91cca2c3897) (TextureImporter) -> (artifact id: '7e29c203ae54f81b26cd3427cf937130') in 0.0039723 seconds
+Refreshing native plugins compatible for Editor in 2.92 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=ad337d793e7228c48bea4bfef57a6d94): Total: 0.027 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house2_season3.png using Guid(54a6150961a5517489c1d91cca2c3897) (TextureImporter) -> (artifact id: '7e29c203ae54f81b26cd3427cf937130') in 0.0036728 seconds
+Refreshing native plugins compatible for Editor in 3.04 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=bcb237193a0221a419c918dabdd9ad2e): Total: 0.022 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house3_season3.png using Guid(9a8b3d75a0a81d94b9a2e136205ebf65) (TextureImporter) -> (artifact id: 'f3e33893b5aea6190e8048956d83a5c5') in 0.0035957 seconds
+Refreshing native plugins compatible for Editor in 2.90 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=a2125f907b28b8e4b8f1ccc75398ea64): Total: 0.028 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house3_season3.png using Guid(9a8b3d75a0a81d94b9a2e136205ebf65) (TextureImporter) -> (artifact id: 'f3e33893b5aea6190e8048956d83a5c5') in 0.0038294 seconds
+Refreshing native plugins compatible for Editor in 2.92 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=42e63ab80e66bdd42b80b1cf5d0f2137): Total: 0.023 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house4_season3.png using Guid(2565c5803d5c76547bff2940a2bcc743) (TextureImporter) -> (artifact id: 'd49eb0e53ab41534ca22b6285955aa1e') in 0.0036353 seconds
+Refreshing native plugins compatible for Editor in 2.82 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=7c1e079e26621af46b03812f90ffd45e): Total: 0.027 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house4_season3.png using Guid(2565c5803d5c76547bff2940a2bcc743) (TextureImporter) -> (artifact id: 'd49eb0e53ab41534ca22b6285955aa1e') in 0.0039898 seconds
+Refreshing native plugins compatible for Editor in 3.03 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=5478c192122b0ff42b0fd8030e85a612): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house5_season3.png using Guid(18136ab293876044aaf5d8009152dfbb) (TextureImporter) -> (artifact id: 'ec3876c3f731219b3f640ef2173a7da5') in 0.0033611 seconds
+Refreshing native plugins compatible for Editor in 2.97 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=c6a52fa024c42424c9e70db2c629be2c): Total: 0.027 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house5_season3.png using Guid(18136ab293876044aaf5d8009152dfbb) (TextureImporter) -> (artifact id: 'ec3876c3f731219b3f640ef2173a7da5') in 0.003517 seconds
+Refreshing native plugins compatible for Editor in 2.89 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=e92fe159e3594fe4984820327d98fd63): Total: 0.022 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house6_season3.png using Guid(e16a39a19a2dbac44b293204619e159f) (TextureImporter) -> (artifact id: '4a70f5b00894530bab19338a6e110502') in 0.004539 seconds
+Refreshing native plugins compatible for Editor in 2.84 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=32abd386735508d4682a0572faad21ab): Total: 0.029 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house6_season3.png using Guid(e16a39a19a2dbac44b293204619e159f) (TextureImporter) -> (artifact id: '4a70f5b00894530bab19338a6e110502') in 0.0042494 seconds
+Refreshing native plugins compatible for Editor in 2.88 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=e2e0c2ba4ee50d74196a9924ea35d181): Total: 0.023 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house7_season3.png using Guid(02162a62130b03d45afc8e628ae11ed8) (TextureImporter) -> (artifact id: 'f927ee336a501991e206f71d25f42a46') in 0.0036136 seconds
+Refreshing native plugins compatible for Editor in 2.82 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=6b70c4128f5a56e4eb46c2cb84e1140e): Total: 0.022 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house7_season3.png using Guid(02162a62130b03d45afc8e628ae11ed8) (TextureImporter) -> (artifact id: 'f927ee336a501991e206f71d25f42a46') in 0.0033674 seconds
+Refreshing native plugins compatible for Editor in 3.01 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=35d837fd705573042ab7093d8abfd73f): Total: 0.022 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house8_season3.png using Guid(b8e81c5a9cdc7314f81c40543e1bf91d) (TextureImporter) -> (artifact id: '0a5e76116e1a4fa9bcbf7806c7f26b0c') in 0.0034234 seconds
+Refreshing native plugins compatible for Editor in 3.25 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=aada0cebec26ae14b8697c72422025e1): Total: 0.027 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house8_season3.png using Guid(b8e81c5a9cdc7314f81c40543e1bf91d) (TextureImporter) -> (artifact id: '0a5e76116e1a4fa9bcbf7806c7f26b0c') in 0.0041511 seconds
+Refreshing native plugins compatible for Editor in 2.87 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=a503b76282aebec49a1262af034b1205): Total: 0.023 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house9_season3.png using Guid(b414332d4c3a4454e912b4987e3b461c) (TextureImporter) -> (artifact id: 'b007b66c3c05cc7638eff1cb9105d9c9') in 0.0041131 seconds
+Refreshing native plugins compatible for Editor in 2.82 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=0ba75f96d6ada7943b22b91f16ffb01f): Total: 0.029 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/house9_season3.png using Guid(b414332d4c3a4454e912b4987e3b461c) (TextureImporter) -> (artifact id: 'b007b66c3c05cc7638eff1cb9105d9c9') in 0.003959 seconds
+Refreshing native plugins compatible for Editor in 3.19 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=9e7858dba26ca9a45bc56d6694b909bf): Total: 0.025 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/tree1_0.png using Guid(2e62db92f40796648bf7a626ce1c3be2) (TextureImporter) -> (artifact id: '14c5077c97d87f03e87dbc211ad188b5') in 0.003481 seconds
+Refreshing native plugins compatible for Editor in 3.18 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=7174d193b8662b842a800b37ceb545ba): Total: 0.025 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/tree1_0.png using Guid(2e62db92f40796648bf7a626ce1c3be2) (TextureImporter) -> (artifact id: '14c5077c97d87f03e87dbc211ad188b5') in 0.002891 seconds
+Refreshing native plugins compatible for Editor in 2.81 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=986aff43d604c494db0d544d29156b04): Total: 0.022 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/tree1_1.png using Guid(86b8248ea6eaaf44e9a8e3367e7941e4) (TextureImporter) -> (artifact id: 'f40cb83995bdb7433fefdebef713af86') in 0.0029203 seconds
+Refreshing native plugins compatible for Editor in 2.80 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=bc7589b1e9a05cb43ae46b8de0965c91): Total: 0.021 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/tree1_1.png using Guid(86b8248ea6eaaf44e9a8e3367e7941e4) (TextureImporter) -> (artifact id: 'f40cb83995bdb7433fefdebef713af86') in 0.0028171 seconds
+Refreshing native plugins compatible for Editor in 3.20 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=5a2edb150bb6b1c41a7a6f3fed8200dd): Total: 0.022 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/tree1_2.png using Guid(f8636deb5bfa865468a19e420f262f07) (TextureImporter) -> (artifact id: '0fa3fbee4be7a4499ed7cf00a638bc56') in 0.0029401 seconds
+Refreshing native plugins compatible for Editor in 2.81 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=5063c4345a984e641bdfd7c652a0e821): Total: 0.023 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/tree1_2.png using Guid(f8636deb5bfa865468a19e420f262f07) (TextureImporter) -> (artifact id: '0fa3fbee4be7a4499ed7cf00a638bc56') in 0.0026684 seconds
+Refreshing native plugins compatible for Editor in 2.77 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=3c38e8e4be377784d8a9e9497344a074): Total: 0.021 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/tree1_3.png using Guid(34ceffc9ff9ebaf49b64671f8b63008d) (TextureImporter) -> (artifact id: '9e7b3475c5079e2c7b450d6e6059f40b') in 0.0031329 seconds
+Refreshing native plugins compatible for Editor in 2.77 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=17a94e4ad71f48f45a88d56de960b927): Total: 0.021 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/tree1_3.png using Guid(34ceffc9ff9ebaf49b64671f8b63008d) (TextureImporter) -> (artifact id: '9e7b3475c5079e2c7b450d6e6059f40b') in 0.0029336 seconds
+Refreshing native plugins compatible for Editor in 3.06 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=27a52cc7ed142cd4d87e65ff8cbf0418): Total: 0.021 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/tree2_0.png using Guid(9b75fe51b60a0f045a4a6dabb1ec453d) (TextureImporter) -> (artifact id: '21e0ea3ab90219ce1d226ea160878696') in 0.0026895 seconds
+Refreshing native plugins compatible for Editor in 2.80 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=ef34c4c040825f545b3fdbd139d03977): Total: 0.021 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/tree2_0.png using Guid(9b75fe51b60a0f045a4a6dabb1ec453d) (TextureImporter) -> (artifact id: '21e0ea3ab90219ce1d226ea160878696') in 0.002686 seconds
+Refreshing native plugins compatible for Editor in 2.80 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=1d49c6028336627468f2932d1081ee18): Total: 0.020 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/tree2_1.png using Guid(3d613f2c2d0a4bf4bbd614798109ce5b) (TextureImporter) -> (artifact id: '45cdb1cb910e8a92464cde3eb592ad3d') in 0.0026704 seconds
+Refreshing native plugins compatible for Editor in 2.89 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=bf2acff944dd29345bb40b2303e02e42): Total: 0.020 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/tree2_1.png using Guid(3d613f2c2d0a4bf4bbd614798109ce5b) (TextureImporter) -> (artifact id: '45cdb1cb910e8a92464cde3eb592ad3d') in 0.0026694 seconds
+Refreshing native plugins compatible for Editor in 2.80 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=335e635fb91aa4b45b267e9080d36c4f): Total: 0.020 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/tree2_2.png using Guid(cfebd23335d004d4096f39b5bc7f8f21) (TextureImporter) -> (artifact id: 'bafa7a91c5cb4de0fe60f62eb40cc5a8') in 0.0027175 seconds
+Refreshing native plugins compatible for Editor in 2.76 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=4d747b0fbe11ecb4c9ee3901a7afc12a): Total: 0.020 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/tree2_2.png using Guid(cfebd23335d004d4096f39b5bc7f8f21) (TextureImporter) -> (artifact id: 'bafa7a91c5cb4de0fe60f62eb40cc5a8') in 0.0026322 seconds
+Refreshing native plugins compatible for Editor in 2.75 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=63021526a1deaf743b48bdf8432302db): Total: 0.020 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/tree2_3.png using Guid(8f8b8e1097f7dc445ba3fe94d252a8e7) (TextureImporter) -> (artifact id: 'c11f1a9827b493b47085c7397f6a588b') in 0.0027746 seconds
+Refreshing native plugins compatible for Editor in 2.71 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=cf03e73ce8b7da94dbf98062260f65fe): Total: 0.021 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/tree2_3.png using Guid(8f8b8e1097f7dc445ba3fe94d252a8e7) (TextureImporter) -> (artifact id: 'c11f1a9827b493b47085c7397f6a588b') in 0.0026731 seconds
+Refreshing native plugins compatible for Editor in 2.69 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=d64bcc138f07a6340986b5b00592172f): Total: 0.020 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/tree3_0.png using Guid(506260278f52db641a872a6ff2f4e8f7) (TextureImporter) -> (artifact id: '6d2228dd2320d71d9272a297e083b8a1') in 0.0026691 seconds
+Refreshing native plugins compatible for Editor in 2.97 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=6b0d247eab1c50b4fbb356cebda449e8): Total: 0.020 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/tree3_0.png using Guid(506260278f52db641a872a6ff2f4e8f7) (TextureImporter) -> (artifact id: '6d2228dd2320d71d9272a297e083b8a1') in 0.0025463 seconds
+Refreshing native plugins compatible for Editor in 2.66 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=b73dec0e52d06b741bd9a1d62a226de3): Total: 0.020 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/tree3_1.png using Guid(5fc9de8656b2f53499811ddc9d1ccf0e) (TextureImporter) -> (artifact id: 'ed67b8a964a2b5aef0a9291d43a9db56') in 0.0032092 seconds
+Refreshing native plugins compatible for Editor in 3.61 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=15a35461a00efa24ca3f37914ed8a7d5): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/tree3_1.png using Guid(5fc9de8656b2f53499811ddc9d1ccf0e) (TextureImporter) -> (artifact id: 'ed67b8a964a2b5aef0a9291d43a9db56') in 0.003072 seconds
+Refreshing native plugins compatible for Editor in 2.81 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=0ba25e8350c926444bb414de82df5723): Total: 0.022 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/tree3_2.png using Guid(7ef0e9468d274bf479c50ec133e79024) (TextureImporter) -> (artifact id: '9ab08c049df23c8b6fd915d3962a0d1f') in 0.0028464 seconds
+Refreshing native plugins compatible for Editor in 2.87 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=f2552471b18bdd84bab2855da5194600): Total: 0.021 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/tree3_2.png using Guid(7ef0e9468d274bf479c50ec133e79024) (TextureImporter) -> (artifact id: '9ab08c049df23c8b6fd915d3962a0d1f') in 0.003082 seconds
+Refreshing native plugins compatible for Editor in 2.79 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=f53f9546b30781c4ab509fcc5b861ef2): Total: 0.021 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/tree3_3.png using Guid(e1e61d780cccbea42801400eb0d7d754) (TextureImporter) -> (artifact id: 'c64a562169011b19f4662adc654705a3') in 0.0026293 seconds
+Refreshing native plugins compatible for Editor in 2.90 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=df238588c63035442be33f5aaece749f): Total: 0.020 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/tree3_3.png using Guid(e1e61d780cccbea42801400eb0d7d754) (TextureImporter) -> (artifact id: 'c64a562169011b19f4662adc654705a3') in 0.0029013 seconds
+Refreshing native plugins compatible for Editor in 3.13 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=4a96cd7732ee1fc438611907b8616dff): Total: 0.023 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/tree4_0.png using Guid(ec4a2acb01c4d1244a5c8d8fa372b94b) (TextureImporter) -> (artifact id: 'e527a39608e4e81c9ea0bb86122145a4') in 0.0033058 seconds
+Refreshing native plugins compatible for Editor in 3.19 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=79dafe3c0abfd684bb292801ce941016): Total: 0.025 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/tree4_0.png using Guid(ec4a2acb01c4d1244a5c8d8fa372b94b) (TextureImporter) -> (artifact id: 'e527a39608e4e81c9ea0bb86122145a4') in 0.0027541 seconds
+Refreshing native plugins compatible for Editor in 3.32 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=e8445c9b80d6e5849b865fe65c667974): Total: 0.027 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/tree4_1.png using Guid(b5cd603cad749d746add308ed75313c4) (TextureImporter) -> (artifact id: '817976a56309a2a4733cd5ce3c9c538d') in 0.0029502 seconds
+Refreshing native plugins compatible for Editor in 2.95 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=fa5d16022426e864296b35ff31adc376): Total: 0.023 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/tree4_1.png using Guid(b5cd603cad749d746add308ed75313c4) (TextureImporter) -> (artifact id: '817976a56309a2a4733cd5ce3c9c538d') in 0.0030972 seconds
+Refreshing native plugins compatible for Editor in 3.42 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=1628fe923e90d1f47b010f3f8f9c5b3c): Total: 0.025 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/tree4_2.png using Guid(0038486d05f415045a2fbcce0800e550) (TextureImporter) -> (artifact id: 'ba606c9c9e6d2f777a80040f4b7e7d40') in 0.0033425 seconds
+Refreshing native plugins compatible for Editor in 3.71 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=facbe6fd7873b9548b7bc762ff3f698e): Total: 0.026 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/tree4_2.png using Guid(0038486d05f415045a2fbcce0800e550) (TextureImporter) -> (artifact id: 'ba606c9c9e6d2f777a80040f4b7e7d40') in 0.0029697 seconds
+Refreshing native plugins compatible for Editor in 3.01 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=6c9a5064599961644b5945ebdf485aa2): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/tree4_3.png using Guid(9bbab363e16eaea4db7128684820c2d5) (TextureImporter) -> (artifact id: 'e056c3928710b9a4f890258eeaf752b6') in 0.0028352 seconds
+Refreshing native plugins compatible for Editor in 2.91 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=576705b8ce9b04b4e9a7f90677afda93): Total: 0.022 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/tree4_3.png using Guid(9bbab363e16eaea4db7128684820c2d5) (TextureImporter) -> (artifact id: 'e056c3928710b9a4f890258eeaf752b6') in 0.0026851 seconds
+Refreshing native plugins compatible for Editor in 2.97 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=c138c2238b80b8c4cac7f514f800fdd6): Total: 0.022 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/SeasonGrass0.png using Guid(deb1325c5119c604f8f443fe0fba8f2f) (TextureImporter) -> (artifact id: '2c201ffeef829179551bcf148be86ddf') in 0.0026914 seconds
+Refreshing native plugins compatible for Editor in 2.85 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=7c8811689eb437e4bae9c2a906a11bd8): Total: 0.021 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/SeasonGrass0.png using Guid(deb1325c5119c604f8f443fe0fba8f2f) (TextureImporter) -> (artifact id: '2c201ffeef829179551bcf148be86ddf') in 0.0025468 seconds
+Refreshing native plugins compatible for Editor in 2.96 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=e6fefa8a31782ba489ce25b654e42d47): Total: 0.021 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/SeasonGrass1.png using Guid(b14ed01b1c541a34aac5c38a10f8e91e) (TextureImporter) -> (artifact id: '3a015d5ebb07599dbb52eebb8b286231') in 0.0026215 seconds
+Refreshing native plugins compatible for Editor in 2.80 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=90b3ae52217d34c43a1cef53eb40bdda): Total: 0.021 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/SeasonGrass1.png using Guid(b14ed01b1c541a34aac5c38a10f8e91e) (TextureImporter) -> (artifact id: '3a015d5ebb07599dbb52eebb8b286231') in 0.0030224 seconds
+Refreshing native plugins compatible for Editor in 2.90 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=76c17d397e1a3f0438101b14c7cd7cf9): Total: 0.022 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/SeasonGrass2.png using Guid(3b8fc5031dd8f6d4f82cd9f91799ef58) (TextureImporter) -> (artifact id: '2a42dda6724b19e32bc8c288166bb5bb') in 0.0025588 seconds
+Refreshing native plugins compatible for Editor in 3.00 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=93680bb24409ebe419c41f8fc66374fe): Total: 0.021 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/SeasonGrass2.png using Guid(3b8fc5031dd8f6d4f82cd9f91799ef58) (TextureImporter) -> (artifact id: '2a42dda6724b19e32bc8c288166bb5bb') in 0.0027024 seconds
+Refreshing native plugins compatible for Editor in 2.80 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=daf4eba6b6a45b541aede22a817da3c9): Total: 0.021 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/SeasonGrass3.png using Guid(e22933e5be95a7a498809d337e0bf5c4) (TextureImporter) -> (artifact id: 'd92bf0471d9a7c7c0bd39efe5405ae85') in 0.0026325 seconds
+Refreshing native plugins compatible for Editor in 2.74 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=1c20da4b0fce91d4793fcfa0a6f2ca52): Total: 0.020 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Art/TownGenerated/SeasonGrass3.png using Guid(e22933e5be95a7a498809d337e0bf5c4) (TextureImporter) -> (artifact id: 'd92bf0471d9a7c7c0bd39efe5405ae85') in 0.0024047 seconds
+Refreshing native plugins compatible for Editor in 2.78 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=8756ce7d3fa37e644aa819abe7614b2b): Total: 0.020 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Opening scene 'Assets/Vung2.unity'
+Unloading 3 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Vung2.unity'
+	Deserialize:            336.047 ms
+	Integration:            336.910 ms
+	Integration of assets:  0.234 ms
+	Thread Wait Time:       -0.221 ms
+	Total Operation Time:   672.971 ms
+Unloading 153 unused Assets / (2.7 MB). Loaded Objects now: 16102.
+Memory consumption went from 216.0 MB to 213.3 MB.
+Total: 9.894900 ms (FindLiveObjects: 0.956300 ms CreateObjectMapping: 0.349200 ms MarkObjects: 7.752400 ms  DeleteObjects: 0.836000 ms)
+
+TOWN VALIDATION PASS: 100 furnished houses
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TownBuilderEditor:Validate () (at Assets/Editor/TownBuilderEditor.cs:112)
+TownBuilderEditor:BuildOrganic () (at Assets/Editor/TownOrganicBuilder.cs:196)
+TownBuilderEditor:Build () (at Assets/Editor/TownBuilderEditor.cs:32)
+MapPixelRepair:RebuildAndApply () (at Assets/Editor/MapPixelRepair.cs:13)
+
+(Filename: Assets/Editor/TownBuilderEditor.cs Line: 112)
+
+Start importing Assets/Art/TownGenerated/seasonGround2.asset using Guid(304a8103bcdad3a42a577b473862c9ff) (NativeFormatImporter) -> (artifact id: '05becc51ac0c9dec8253e1faadc83e33') in 0.002162 seconds
+Start importing Assets/Art/TownGenerated/seasonGround1.asset using Guid(e0990ef23dd736b4eb168cbfe2f557bd) (NativeFormatImporter) -> (artifact id: 'bc8e0380144f74723e8842a3059254c9') in 0.0013835 seconds
+Start importing Assets/Art/TownGenerated/bloom6.asset using Guid(81055d8aaaffa954081ba3677a2a3046) (NativeFormatImporter) -> (artifact id: 'bbfa0c32d12ff8ce92685fa93bc27ec1') in 0.0012259 seconds
+Start importing Assets/Art/TownGenerated/flower3.asset using Guid(b1172a6793d354540910965cead1d9ab) (NativeFormatImporter) -> (artifact id: '42d9cfeb270f3c33a18027f4cd95f4c7') in 0.0013441 seconds
+Start importing Assets/Art/TownGenerated/flower5.asset using Guid(93dfba285512d2543a902dcdab5067e5) (NativeFormatImporter) -> (artifact id: 'd63441d34ad8c17bb4557679b2f080a4') in 0.0013928 seconds
+Start importing Assets/Art/TownGenerated/flower1.asset using Guid(841f31acb8edb5d47a3f382d32427be5) (NativeFormatImporter) -> (artifact id: 'e2be0f12410e6d5727bf24aa3b173dbc') in 0.0013029 seconds
+Start importing Assets/Data/TownSeasonLibrary.asset using Guid(18b08e0f32e383e4fa2160d4930f8379) (NativeFormatImporter) -> (artifact id: 'a1f3d096827cee8b4f211c3f8fb5a266') in 0.0014105 seconds
+Start importing Assets/Art/TownGenerated/bloom1.asset using Guid(3869677d9d42edb4f8585c759faedd22) (NativeFormatImporter) -> (artifact id: 'fd05778bf7c4079045c4869fb23434d1') in 0.0017547 seconds
+Start importing Assets/Data/TownDefinition.asset using Guid(78dadf17fc76b8846a6de451b35d2e11) (NativeFormatImporter) -> (artifact id: '01dcbcce63d32f29c9a8b14f78a65f07') in 0.0024152 seconds
+Start importing Assets/Art/TownGenerated/bloom0.asset using Guid(787d1f7fdfa746b49b82b729d60976d5) (NativeFormatImporter) -> (artifact id: 'f7f678b269ff2bb3895589d59370e50a') in 0.001491 seconds
+Start importing Assets/Art/TownGenerated/bloom3.asset using Guid(b9d9591eacd568f42b835e056d3caf2a) (NativeFormatImporter) -> (artifact id: 'b4d800ad6b5f5af4b0b2bb7f8552b3ff') in 0.0013694 seconds
+Start importing Assets/Art/TownGenerated/seasonGround0.asset using Guid(0c32633e5c11c4548a80881996544cfa) (NativeFormatImporter) -> (artifact id: '4ce40668f5058507eb8fbf8755cd1495') in 0.0015034 seconds
+Start importing Assets/Art/TownGenerated/road.asset using Guid(5ceea63f24de8d5469e53aabc7ffeb81) (NativeFormatImporter) -> (artifact id: '3c77b0bf63dbb2e113d1b2fe70af067c') in 0.0015764 seconds
+Start importing Assets/Art/TownGenerated/flower4.asset using Guid(bc87f08a1cfc3904a8fe27f03119dbc7) (NativeFormatImporter) -> (artifact id: '47f91523a3cb2684a96c651445db7939') in 0.0014656 seconds
+Start importing Assets/Art/TownGenerated/seasonGround3.asset using Guid(1e5abaf54cb127c4281eb9da489d1d17) (NativeFormatImporter) -> (artifact id: '5ff3bdbf97192d9756d2c08eea528176') in 0.0016272 seconds
+Start importing Assets/Art/TownGenerated/flower0.asset using Guid(9eecf5f9651a19643b21aac5f98c4cd5) (NativeFormatImporter) -> (artifact id: 'd1d11881b90a7c60def9deeb5cb521b4') in 0.0013639 seconds
+Start importing Assets/Art/TownGenerated/flower2.asset using Guid(bf921e693667b284996204c8472cb48b) (NativeFormatImporter) -> (artifact id: '57a9c9fb9955be25c429df2faeb2c59f') in 0.0013223 seconds
+Refreshing native plugins compatible for Editor in 3.11 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=8f81c185a57cf054d93f59b3df4b837a): Total: 0.074 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Vung2.unity using Guid(bbdd901e1d34dc440b599d362bb0d242) (DefaultImporter) -> (artifact id: '687267628898eef2742afd17784fb2c4') in 0.0010084 seconds
+Refreshing native plugins compatible for Editor in 2.87 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=3c3c4b1fa004750469526f7c22606135): Total: 0.042 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+COMPACT SEASONAL VILLAGE BUILT
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TownBuilderEditor:BuildOrganic () (at Assets/Editor/TownOrganicBuilder.cs:201)
+TownBuilderEditor:Build () (at Assets/Editor/TownBuilderEditor.cs:32)
+MapPixelRepair:RebuildAndApply () (at Assets/Editor/MapPixelRepair.cs:13)
+
+(Filename: Assets/Editor/TownOrganicBuilder.cs Line: 201)
+
+Opening scene 'Assets/Vung1.unity'
+Unloading 45 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Vung1.unity'
+	Deserialize:            281.298 ms
+	Integration:            422.424 ms
+	Integration of assets:  5.989 ms
+	Thread Wait Time:       -0.507 ms
+	Total Operation Time:   709.203 ms
+Unloading 434 unused Assets / (340.8 KB). Loaded Objects now: 15634.
+Memory consumption went from 216.5 MB to 216.1 MB.
+Total: 10.087900 ms (FindLiveObjects: 0.903800 ms CreateObjectMapping: 0.362900 ms MarkObjects: 8.184000 ms  DeleteObjects: 0.636100 ms)
+
+Start importing Assets/UI/FarmTheme/FarmText.asset using Guid(faa41ea2e0000fd43914eddabbf3f98e) (NativeFormatImporter) -> (artifact id: '21077179f3f2e30f7a7c0621282a9b13') in 0.0057123 seconds
+Refreshing native plugins compatible for Editor in 2.55 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=d1769b1dc0576e1449c28376e9949981): Total: 0.043 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Vung1.unity using Guid(2cda990e2423bbf4892e6590ba056729) (DefaultImporter) -> (artifact id: '9ed569a475ed27ea9355ed4559a62fce') in 0.0064182 seconds
+Refreshing native plugins compatible for Editor in 2.76 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=8cfb81e3c4304af49926031cec637c53): Total: 0.036 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Opening scene 'Assets/Vung2.unity'
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Vung2.unity'
+	Deserialize:            293.984 ms
+	Integration:            305.113 ms
+	Integration of assets:  0.245 ms
+	Thread Wait Time:       -0.234 ms
+	Total Operation Time:   599.108 ms
+Unloading 470 unused Assets / (274.3 KB). Loaded Objects now: 16125.
+Memory consumption went from 219.7 MB to 219.4 MB.
+Total: 10.059500 ms (FindLiveObjects: 0.996900 ms CreateObjectMapping: 0.460500 ms MarkObjects: 7.952500 ms  DeleteObjects: 0.649000 ms)
+
+Opening scene 'Assets/Scenes/Vung2.unity'
+Unloading 45 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/Vung2.unity'
+	Deserialize:            7.845 ms
+	Integration:            215.598 ms
+	Integration of assets:  0.009 ms
+	Thread Wait Time:       0.001 ms
+	Total Operation Time:   223.453 ms
+Unloading 82 unused Assets / (0.5 MB). Loaded Objects now: 8446.
+Memory consumption went from 200.7 MB to 200.2 MB.
+Total: 9.101000 ms (FindLiveObjects: 0.364100 ms CreateObjectMapping: 0.336000 ms MarkObjects: 8.173200 ms  DeleteObjects: 0.227000 ms)
+
+Opening scene 'Assets/Vung2.unity'
+Unloading 26 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Vung2.unity'
+	Deserialize:            288.266 ms
+	Integration:            324.563 ms
+	Integration of assets:  0.242 ms
+	Thread Wait Time:       -0.227 ms
+	Total Operation Time:   612.844 ms
+Unloading 26 unused Assets / (2.1 KB). Loaded Objects now: 16123.
+Memory consumption went from 217.3 MB to 217.3 MB.
+Total: 10.391700 ms (FindLiveObjects: 0.974100 ms CreateObjectMapping: 0.389200 ms MarkObjects: 8.961600 ms  DeleteObjects: 0.065500 ms)
+
+MAP PIXEL AUDIT PASS: 25 source textures checked
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MapPixelRepair:Apply () (at Assets/Editor/MapPixelRepair.cs:52)
+MapPixelRepair:RebuildAndApply () (at Assets/Editor/MapPixelRepair.cs:13)
+
+(Filename: Assets/Editor/MapPixelRepair.cs Line: 52)
+
+[Licensing::Client] Successfully resolved entitlement details
+Batchmode quit successfully invoked - shutting down!
+Pipeline Server stopped
+Clearing [FarmText] dynamic font asset data.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TMPro.EditorEventCallbacks/<>c:<InitializeFontAssetResourceChangeCallBacks>b__0_0 () (at ./Library/PackageCache/com.unity.ugui@b996e7548785/Editor/TMP/TMP_EditorResourceManager.cs:36)
+UnityEditor.EditorApplication:Internal_EditorApplicationQuit ()
+
+(Filename: ./Library/PackageCache/com.unity.ugui@b996e7548785/Editor/TMP/TMP_EditorResourceManager.cs Line: 36)
+
+Start importing Assets/UI/FarmTheme/FarmText.asset using Guid(faa41ea2e0000fd43914eddabbf3f98e) (NativeFormatImporter) -> (artifact id: '6032db304621d54832a7f698de98fae7') in 0.0023723 seconds
+Refreshing native plugins compatible for Editor in 2.79 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=76e85eb1d4871b04197d40e4b208f343): Total: 0.037 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input System polling thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-ADMIN-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-ADMIN channel disconnected successfully.
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+Exiting batchmode successfully now!
+Exiting without the bug reporter. Application will terminate with return code 0

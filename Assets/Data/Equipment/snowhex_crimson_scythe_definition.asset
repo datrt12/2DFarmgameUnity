@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7108edbd8fd0e4441a06c34ac3028d15, type: 3}
+  m_Name: snowhex_crimson_scythe_definition
+  m_EditorClassIdentifier: Assembly-CSharp::ToolDefinition
+  item: {fileID: 11400000, guid: f6aed1c4928059746adb61f63d8e300c, type: 2}
+  kind: 6
+  tier: 5
+  power: 16
+  stamina: 1
+  duration: 0.34
+  reach: 2.25
+  areaRadius: 2
+  visualLength: 0.78
+  grip: {x: 0.15, y: 0.15}
+  rarity: {r: 0.5738039, g: 0.17262746, b: 0.31607845, a: 1}
+  impact: {fileID: 8300000, guid: 3c5e360ed93567040b578f0821dd1e6f, type: 3}

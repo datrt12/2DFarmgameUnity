@@ -1,0 +1,9 @@
+PASS
+Direct Vung2 Play bootstraps exactly one original Player
+Direct Vung2 Play retains original Canvas
+Direct Vung2 Play enables movement
+Direct town start safe spawn 
+Direct Play resolves town named spawn
+Exactly one active AudioListener
+Saved winter Editor preview resets to actual game season on direct Play
+Saved winter ground resolves to current clock season

@@ -1,0 +1,5037 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4fcc2d65ddfcd247ac1ed53bda1ea02, type: 3}
+  m_Name: TownDefinition
+  m_EditorClassIdentifier: Assembly-CSharp::TownDefinition
+  seed: 630024
+  mapSize: {x: 224, y: 224}
+  houses:
+  - houseID: V2-H001
+    houseType: Town hall
+    district: A
+    interiorLayoutID: Civic0
+    exteriorPosition: {x: -18, y: 13, z: 0}
+    entrancePosition: {x: -18.25, y: 11.8, z: 0}
+    interiorSpawnPoint: {x: 7, y: 2, z: 0}
+    exitSpawnPoint: {x: -18.25, y: 10.5, z: 0}
+    randomSeed: 637943
+    locked: 0
+    roomSize: {x: 14, y: 12}
+    furnitureConfiguration:
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 11, y: 10}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 10.9375, y: 7.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 10.875, y: 5.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 2.875, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 12, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 9, y: 2}
+      size: {x: 1, y: 2}
+    - role: Public service desk
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 3, y: 8}
+      size: {x: 3, y: 2}
+  - houseID: V2-H002
+    houseType: Family
+    district: D
+    interiorLayoutID: L02
+    exteriorPosition: {x: -87, y: -60.5, z: 0}
+    entrancePosition: {x: -88, y: -61.7, z: 0}
+    interiorSpawnPoint: {x: 9, y: 2, z: 0}
+    exitSpawnPoint: {x: -88, y: -63, z: 0}
+    randomSeed: 645862
+    locked: 0
+    roomSize: {x: 18, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 15.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 15.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 3, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 2.9375, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 3.125, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 15, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 2, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 7, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 14.5, y: 8.5}
+      size: {x: 6, y: 1}
+  - houseID: V2-H003
+    houseType: Two bedrooms
+    district: C
+    interiorLayoutID: L03
+    exteriorPosition: {x: 6.5, y: 61, z: 0}
+    entrancePosition: {x: 6.5, y: 59.8, z: 0}
+    interiorSpawnPoint: {x: 9, y: 2, z: 0}
+    exitSpawnPoint: {x: 6.5, y: 58.5, z: 0}
+    randomSeed: 653781
+    locked: 0
+    roomSize: {x: 18, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 2.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 2.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 15, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 15, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 14.9375, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 3.125, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 16, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 11, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 3.5, y: 8.5}
+      size: {x: 6, y: 1}
+    - role: Second bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 5.5, y: 13}
+      size: {x: 2, y: 3}
+  - houseID: V2-H004
+    houseType: Clinic
+    district: A
+    interiorLayoutID: Civic1
+    exteriorPosition: {x: 5, y: 21, z: 0}
+    entrancePosition: {x: 4.8, y: 19.8, z: 0}
+    interiorSpawnPoint: {x: 11, y: 2, z: 0}
+    exitSpawnPoint: {x: 4.8, y: 18.5, z: 0}
+    randomSeed: 661700
+    locked: 0
+    roomSize: {x: 22, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 19.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 19.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 3, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 3, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 3.1875, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 18.875, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 2, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 9, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 18.5, y: 8.5}
+      size: {x: 6, y: 1}
+    - role: Second bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 16.5, y: 13}
+      size: {x: 2, y: 3}
+  - houseID: V2-H005
+    houseType: Market house
+    district: A
+    interiorLayoutID: Civic2
+    exteriorPosition: {x: 23, y: 5, z: 0}
+    entrancePosition: {x: 23, y: 3.8, z: 0}
+    interiorSpawnPoint: {x: 11, y: 2, z: 0}
+    exitSpawnPoint: {x: 23, y: 2.5, z: 0}
+    randomSeed: 669619
+    locked: 0
+    roomSize: {x: 22, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 2.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 2.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 19, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 19.0625, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 19, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 2.9375, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 20, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 13, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 3.5, y: 8.5}
+      size: {x: 6, y: 1}
+    - role: Second bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 5.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Shop counter
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 16, y: 5}
+      size: {x: 3, y: 2}
+  - houseID: V2-H006
+    houseType: Shared home
+    district: C
+    interiorLayoutID: L06
+    exteriorPosition: {x: 47.5, y: 63, z: 0}
+    entrancePosition: {x: 45.8, y: 61.8, z: 0}
+    interiorSpawnPoint: {x: 11, y: 2, z: 0}
+    exitSpawnPoint: {x: 45.8, y: 60.5, z: 0}
+    randomSeed: 677538
+    locked: 0
+    roomSize: {x: 22, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 19.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 19.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 3, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 3.0625, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 2.8125, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 19.0625, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 2, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 9, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 18.5, y: 8.5}
+      size: {x: 6, y: 1}
+    - role: Second bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 16.5, y: 13}
+      size: {x: 2, y: 3}
+  - houseID: V2-H007
+    houseType: Cottage
+    district: B
+    interiorLayoutID: L07
+    exteriorPosition: {x: -50.5, y: 35.5, z: 0}
+    entrancePosition: {x: -49.1, y: 34.3, z: 0}
+    interiorSpawnPoint: {x: 7, y: 2, z: 0}
+    exitSpawnPoint: {x: -49.1, y: 33, z: 0}
+    randomSeed: 685457
+    locked: 0
+    roomSize: {x: 14, y: 12}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 2.5, y: 9}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 2.5, y: 6.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 11, y: 10}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 11.125, y: 7.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 11.0625, y: 5.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 3.1875, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 12, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 9, y: 2}
+      size: {x: 1, y: 2}
+  - houseID: V2-H008
+    houseType: Two rooms
+    district: C
+    interiorLayoutID: L08
+    exteriorPosition: {x: 42, y: 27.5, z: 0}
+    entrancePosition: {x: 41.4, y: 26.3, z: 0}
+    interiorSpawnPoint: {x: 7, y: 2, z: 0}
+    exitSpawnPoint: {x: 41.4, y: 25, z: 0}
+    randomSeed: 693376
+    locked: 0
+    roomSize: {x: 14, y: 12}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 11.5, y: 9}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 11.5, y: 6.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 3, y: 10}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 3.1875, y: 7.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 2.875, y: 5.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 10.875, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 2, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 5, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 10.5, y: 4.5}
+      size: {x: 6, y: 1}
+  - houseID: V2-H009
+    houseType: Family
+    district: B
+    interiorLayoutID: L09
+    exteriorPosition: {x: -6.5, y: 58.5, z: 0}
+    entrancePosition: {x: -7.5, y: 57.3, z: 0}
+    interiorSpawnPoint: {x: 9, y: 2, z: 0}
+    exitSpawnPoint: {x: -7.5, y: 56, z: 0}
+    randomSeed: 701295
+    locked: 0
+    roomSize: {x: 18, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 2.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 2.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 15, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 15.1875, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 15.125, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 3, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 16, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 11, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 3.5, y: 8.5}
+      size: {x: 6, y: 1}
+  - houseID: V2-H010
+    houseType: Two bedrooms
+    district: C
+    interiorLayoutID: L10
+    exteriorPosition: {x: 49, y: -3.5, z: 0}
+    entrancePosition: {x: 49, y: -4.7, z: 0}
+    interiorSpawnPoint: {x: 9, y: 2, z: 0}
+    exitSpawnPoint: {x: 49, y: -6, z: 0}
+    randomSeed: 709214
+    locked: 0
+    roomSize: {x: 18, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 15.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 15.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 3, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 2.8125, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 2.9375, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 15.125, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 2, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 7, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 14.5, y: 8.5}
+      size: {x: 6, y: 1}
+    - role: Second bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 12.5, y: 13}
+      size: {x: 2, y: 3}
+  - houseID: V2-H011
+    houseType: Large home
+    district: A
+    interiorLayoutID: L11
+    exteriorPosition: {x: 17, y: 26.5, z: 0}
+    entrancePosition: {x: 17.8, y: 25.3, z: 0}
+    interiorSpawnPoint: {x: 11, y: 2, z: 0}
+    exitSpawnPoint: {x: 17.8, y: 24, z: 0}
+    randomSeed: 717133
+    locked: 0
+    roomSize: {x: 22, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 2.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 2.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 19, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 18.875, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 19.1875, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 2.875, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 20, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 13, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 3.5, y: 8.5}
+      size: {x: 6, y: 1}
+    - role: Second bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 5.5, y: 13}
+      size: {x: 2, y: 3}
+  - houseID: V2-H012
+    houseType: Shop home
+    district: D
+    interiorLayoutID: L12
+    exteriorPosition: {x: 59.5, y: -69.5, z: 0}
+    entrancePosition: {x: 56.7, y: -70.7, z: 0}
+    interiorSpawnPoint: {x: 11, y: 2, z: 0}
+    exitSpawnPoint: {x: 56.7, y: -72, z: 0}
+    randomSeed: 725052
+    locked: 0
+    roomSize: {x: 22, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 19.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 19.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 3, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 2.875, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 3, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 18.9375, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 2, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 9, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 18.5, y: 8.5}
+      size: {x: 6, y: 1}
+    - role: Second bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 16.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Shop counter
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 6, y: 5}
+      size: {x: 3, y: 2}
+  - houseID: V2-H013
+    houseType: Shared home
+    district: C
+    interiorLayoutID: L13
+    exteriorPosition: {x: 26.5, y: 55, z: 0}
+    entrancePosition: {x: 24.8, y: 53.8, z: 0}
+    interiorSpawnPoint: {x: 11, y: 2, z: 0}
+    exitSpawnPoint: {x: 24.8, y: 52.5, z: 0}
+    randomSeed: 732971
+    locked: 0
+    roomSize: {x: 22, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 2.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 2.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 19, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 18.9375, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 18.875, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 3.0625, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 20, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 13, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 3.5, y: 8.5}
+      size: {x: 6, y: 1}
+    - role: Second bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 5.5, y: 13}
+      size: {x: 2, y: 3}
+  - houseID: V2-H014
+    houseType: Cottage
+    district: A
+    interiorLayoutID: L00
+    exteriorPosition: {x: -7.5, y: 35, z: 0}
+    entrancePosition: {x: -6.1, y: 33.8, z: 0}
+    interiorSpawnPoint: {x: 7, y: 2, z: 0}
+    exitSpawnPoint: {x: -6.1, y: 32.5, z: 0}
+    randomSeed: 740890
+    locked: 0
+    roomSize: {x: 14, y: 12}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 11.5, y: 9}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 11.5, y: 6.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 3, y: 10}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 2.9375, y: 7.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 3.125, y: 5.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 11.1875, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 2, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 5, y: 2}
+      size: {x: 1, y: 2}
+  - houseID: V2-H015
+    houseType: Two rooms
+    district: D
+    interiorLayoutID: L01
+    exteriorPosition: {x: -49.5, y: -48.5, z: 0}
+    entrancePosition: {x: -50.1, y: -49.7, z: 0}
+    interiorSpawnPoint: {x: 7, y: 2, z: 0}
+    exitSpawnPoint: {x: -50.1, y: -51, z: 0}
+    randomSeed: 748809
+    locked: 0
+    roomSize: {x: 14, y: 12}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 2.5, y: 9}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 2.5, y: 6.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 11, y: 10}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 11, y: 7.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 10.9375, y: 5.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 2.9375, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 12, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 9, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 3.5, y: 4.5}
+      size: {x: 6, y: 1}
+  - houseID: V2-H016
+    houseType: Family
+    district: B
+    interiorLayoutID: L02
+    exteriorPosition: {x: -68, y: 48.5, z: 0}
+    entrancePosition: {x: -69, y: 47.3, z: 0}
+    interiorSpawnPoint: {x: 9, y: 2, z: 0}
+    exitSpawnPoint: {x: -69, y: 46, z: 0}
+    randomSeed: 756728
+    locked: 0
+    roomSize: {x: 18, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 15.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 15.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 3, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 3.0625, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 3.1875, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 15, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 2, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 7, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 14.5, y: 8.5}
+      size: {x: 6, y: 1}
+  - houseID: V2-H017
+    houseType: Two bedrooms
+    district: D
+    interiorLayoutID: L03
+    exteriorPosition: {x: 73.5, y: -44.5, z: 0}
+    entrancePosition: {x: 73.5, y: -45.7, z: 0}
+    interiorSpawnPoint: {x: 9, y: 2, z: 0}
+    exitSpawnPoint: {x: 73.5, y: -47, z: 0}
+    randomSeed: 764647
+    locked: 0
+    roomSize: {x: 18, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 2.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 2.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 15, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 15.0625, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 15, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 3.125, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 16, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 11, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 3.5, y: 8.5}
+      size: {x: 6, y: 1}
+    - role: Second bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 5.5, y: 13}
+      size: {x: 2, y: 3}
+  - houseID: V2-H018
+    houseType: Large home
+    district: D
+    interiorLayoutID: L04
+    exteriorPosition: {x: -30.5, y: -52.5, z: 0}
+    entrancePosition: {x: -29.7, y: -53.7, z: 0}
+    interiorSpawnPoint: {x: 11, y: 2, z: 0}
+    exitSpawnPoint: {x: -29.7, y: -55, z: 0}
+    randomSeed: 772566
+    locked: 0
+    roomSize: {x: 22, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 19.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 19.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 3, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 3.125, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 2.8125, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 18.875, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 2, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 9, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 18.5, y: 8.5}
+      size: {x: 6, y: 1}
+    - role: Second bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 16.5, y: 13}
+      size: {x: 2, y: 3}
+  - houseID: V2-H019
+    houseType: Shop home
+    district: B
+    interiorLayoutID: L05
+    exteriorPosition: {x: -56, y: -29.5, z: 0}
+    entrancePosition: {x: -58.8, y: -30.7, z: 0}
+    interiorSpawnPoint: {x: 11, y: 2, z: 0}
+    exitSpawnPoint: {x: -58.8, y: -32, z: 0}
+    randomSeed: 780485
+    locked: 0
+    roomSize: {x: 22, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 2.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 2.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 19, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 19.125, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 19.0625, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 2.9375, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 20, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 13, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 3.5, y: 8.5}
+      size: {x: 6, y: 1}
+    - role: Second bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 5.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Shop counter
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 16, y: 5}
+      size: {x: 3, y: 2}
+  - houseID: V2-H020
+    houseType: Shared home
+    district: C
+    interiorLayoutID: L06
+    exteriorPosition: {x: 80.5, y: 76.5, z: 0}
+    entrancePosition: {x: 78.8, y: 75.3, z: 0}
+    interiorSpawnPoint: {x: 11, y: 2, z: 0}
+    exitSpawnPoint: {x: 78.8, y: 74, z: 0}
+    randomSeed: 788404
+    locked: 0
+    roomSize: {x: 22, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 19.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 19.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 3, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 3.1875, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 2.875, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 19.0625, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 2, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 9, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 18.5, y: 8.5}
+      size: {x: 6, y: 1}
+    - role: Second bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 16.5, y: 13}
+      size: {x: 2, y: 3}
+  - houseID: V2-H021
+    houseType: Cottage
+    district: B
+    interiorLayoutID: L07
+    exteriorPosition: {x: -53, y: 17, z: 0}
+    entrancePosition: {x: -51.6, y: 15.8, z: 0}
+    interiorSpawnPoint: {x: 7, y: 2, z: 0}
+    exitSpawnPoint: {x: -51.6, y: 14.5, z: 0}
+    randomSeed: 796323
+    locked: 0
+    roomSize: {x: 14, y: 12}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 2.5, y: 9}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 2.5, y: 6.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 11, y: 10}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 10.8125, y: 7.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 11.125, y: 5.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 3.1875, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 12, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 9, y: 2}
+      size: {x: 1, y: 2}
+  - houseID: V2-H022
+    houseType: Two rooms
+    district: B
+    interiorLayoutID: L08
+    exteriorPosition: {x: -84.5, y: 65.5, z: 0}
+    entrancePosition: {x: -85.1, y: 64.3, z: 0}
+    interiorSpawnPoint: {x: 7, y: 2, z: 0}
+    exitSpawnPoint: {x: -85.1, y: 63, z: 0}
+    randomSeed: 804242
+    locked: 0
+    roomSize: {x: 14, y: 12}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 11.5, y: 9}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 11.5, y: 6.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 3, y: 10}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 2.8125, y: 7.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 2.9375, y: 5.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 10.9375, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 2, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 5, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 10.5, y: 4.5}
+      size: {x: 6, y: 1}
+  - houseID: V2-H023
+    houseType: Family
+    district: D
+    interiorLayoutID: L09
+    exteriorPosition: {x: 94.5, y: -66, z: 0}
+    entrancePosition: {x: 93.5, y: -67.2, z: 0}
+    interiorSpawnPoint: {x: 9, y: 2, z: 0}
+    exitSpawnPoint: {x: 93.5, y: -68.5, z: 0}
+    randomSeed: 812161
+    locked: 0
+    roomSize: {x: 18, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 2.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 2.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 15, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 14.875, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 15.1875, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 3, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 16, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 11, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 3.5, y: 8.5}
+      size: {x: 6, y: 1}
+  - houseID: V2-H024
+    houseType: Two bedrooms
+    district: D
+    interiorLayoutID: L10
+    exteriorPosition: {x: 24, y: -51, z: 0}
+    entrancePosition: {x: 24, y: -52.2, z: 0}
+    interiorSpawnPoint: {x: 9, y: 2, z: 0}
+    exitSpawnPoint: {x: 24, y: -53.5, z: 0}
+    randomSeed: 820080
+    locked: 0
+    roomSize: {x: 18, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 15.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 15.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 3, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 2.9375, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 3, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 15.125, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 2, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 7, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 14.5, y: 8.5}
+      size: {x: 6, y: 1}
+    - role: Second bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 12.5, y: 13}
+      size: {x: 2, y: 3}
+  - houseID: V2-H025
+    houseType: Large home
+    district: D
+    interiorLayoutID: L11
+    exteriorPosition: {x: 54.5, y: -31.5, z: 0}
+    entrancePosition: {x: 55.3, y: -32.7, z: 0}
+    interiorSpawnPoint: {x: 11, y: 2, z: 0}
+    exitSpawnPoint: {x: 55.3, y: -34, z: 0}
+    randomSeed: 827999
+    locked: 0
+    roomSize: {x: 22, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 2.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 2.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 19, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 18.9375, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 18.875, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 2.875, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 20, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 13, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 3.5, y: 8.5}
+      size: {x: 6, y: 1}
+    - role: Second bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 5.5, y: 13}
+      size: {x: 2, y: 3}
+  - houseID: V2-H026
+    houseType: Shop home
+    district: D
+    interiorLayoutID: L12
+    exteriorPosition: {x: 44, y: -69.5, z: 0}
+    entrancePosition: {x: 41.2, y: -70.7, z: 0}
+    interiorSpawnPoint: {x: 11, y: 2, z: 0}
+    exitSpawnPoint: {x: 41.2, y: -72, z: 0}
+    randomSeed: 835918
+    locked: 0
+    roomSize: {x: 22, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 19.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 19.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 3, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 3, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 3.0625, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 18.9375, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 2, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 9, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 18.5, y: 8.5}
+      size: {x: 6, y: 1}
+    - role: Second bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 16.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Shop counter
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 6, y: 5}
+      size: {x: 3, y: 2}
+  - houseID: V2-H027
+    houseType: Shared home
+    district: B
+    interiorLayoutID: L13
+    exteriorPosition: {x: -40, y: 79, z: 0}
+    entrancePosition: {x: -41.7, y: 77.8, z: 0}
+    interiorSpawnPoint: {x: 11, y: 2, z: 0}
+    exitSpawnPoint: {x: -41.7, y: 76.5, z: 0}
+    randomSeed: 843837
+    locked: 0
+    roomSize: {x: 22, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 2.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 2.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 19, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 19, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 18.9375, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 3.0625, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 20, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 13, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 3.5, y: 8.5}
+      size: {x: 6, y: 1}
+    - role: Second bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 5.5, y: 13}
+      size: {x: 2, y: 3}
+  - houseID: V2-H028
+    houseType: Cottage
+    district: B
+    interiorLayoutID: L00
+    exteriorPosition: {x: -66.5, y: 28.5, z: 0}
+    entrancePosition: {x: -65.1, y: 27.3, z: 0}
+    interiorSpawnPoint: {x: 7, y: 2, z: 0}
+    exitSpawnPoint: {x: -65.1, y: 26, z: 0}
+    randomSeed: 851756
+    locked: 0
+    roomSize: {x: 14, y: 12}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 11.5, y: 9}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 11.5, y: 6.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 3, y: 10}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 3.0625, y: 7.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 3.125, y: 5.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 11.1875, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 2, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 5, y: 2}
+      size: {x: 1, y: 2}
+  - houseID: V2-H029
+    houseType: Two rooms
+    district: B
+    interiorLayoutID: L01
+    exteriorPosition: {x: -77.5, y: 11.5, z: 0}
+    entrancePosition: {x: -78.1, y: 10.3, z: 0}
+    interiorSpawnPoint: {x: 7, y: 2, z: 0}
+    exitSpawnPoint: {x: -78.1, y: 9, z: 0}
+    randomSeed: 859675
+    locked: 0
+    roomSize: {x: 14, y: 12}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 2.5, y: 9}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 2.5, y: 6.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 11, y: 10}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 11.0625, y: 7.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 11, y: 5.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 2.9375, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 12, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 9, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 3.5, y: 4.5}
+      size: {x: 6, y: 1}
+  - houseID: V2-H030
+    houseType: Family
+    district: B
+    interiorLayoutID: L02
+    exteriorPosition: {x: -26, y: 80.5, z: 0}
+    entrancePosition: {x: -27, y: 79.3, z: 0}
+    interiorSpawnPoint: {x: 9, y: 2, z: 0}
+    exitSpawnPoint: {x: -27, y: 78, z: 0}
+    randomSeed: 867594
+    locked: 0
+    roomSize: {x: 18, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 15.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 15.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 3, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 3.125, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 2.8125, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 15, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 2, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 7, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 14.5, y: 8.5}
+      size: {x: 6, y: 1}
+  - houseID: V2-H031
+    houseType: Two bedrooms
+    district: D
+    interiorLayoutID: L03
+    exteriorPosition: {x: 9, y: -50, z: 0}
+    entrancePosition: {x: 9, y: -51.2, z: 0}
+    interiorSpawnPoint: {x: 9, y: 2, z: 0}
+    exitSpawnPoint: {x: 9, y: -52.5, z: 0}
+    randomSeed: 875513
+    locked: 0
+    roomSize: {x: 18, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 2.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 2.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 15, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 15.125, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 15.0625, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 3.125, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 16, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 11, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 3.5, y: 8.5}
+      size: {x: 6, y: 1}
+    - role: Second bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 5.5, y: 13}
+      size: {x: 2, y: 3}
+  - houseID: V2-H032
+    houseType: Large home
+    district: D
+    interiorLayoutID: L04
+    exteriorPosition: {x: 72, y: -70.5, z: 0}
+    entrancePosition: {x: 72.8, y: -71.7, z: 0}
+    interiorSpawnPoint: {x: 11, y: 2, z: 0}
+    exitSpawnPoint: {x: 72.8, y: -73, z: 0}
+    randomSeed: 883432
+    locked: 0
+    roomSize: {x: 22, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 19.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 19.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 3, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 3.1875, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 2.875, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 18.875, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 2, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 9, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 18.5, y: 8.5}
+      size: {x: 6, y: 1}
+    - role: Second bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 16.5, y: 13}
+      size: {x: 2, y: 3}
+  - houseID: V2-H033
+    houseType: Shop home
+    district: D
+    interiorLayoutID: L05
+    exteriorPosition: {x: 37, y: -41.5, z: 0}
+    entrancePosition: {x: 34.2, y: -42.7, z: 0}
+    interiorSpawnPoint: {x: 11, y: 2, z: 0}
+    exitSpawnPoint: {x: 34.2, y: -44, z: 0}
+    randomSeed: 891351
+    locked: 0
+    roomSize: {x: 22, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 2.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 2.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 19, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 18.8125, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 19.125, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 2.9375, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 20, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 13, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 3.5, y: 8.5}
+      size: {x: 6, y: 1}
+    - role: Second bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 5.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Shop counter
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 16, y: 5}
+      size: {x: 3, y: 2}
+  - houseID: V2-H034
+    houseType: Shared home
+    district: D
+    interiorLayoutID: L06
+    exteriorPosition: {x: 50, y: -86.5, z: 0}
+    entrancePosition: {x: 48.3, y: -87.7, z: 0}
+    interiorSpawnPoint: {x: 11, y: 2, z: 0}
+    exitSpawnPoint: {x: 48.3, y: -89, z: 0}
+    randomSeed: 899270
+    locked: 0
+    roomSize: {x: 22, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 19.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 19.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 3, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 2.875, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 2.9375, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 19.0625, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 2, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 9, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 18.5, y: 8.5}
+      size: {x: 6, y: 1}
+    - role: Second bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 16.5, y: 13}
+      size: {x: 2, y: 3}
+  - houseID: V2-H035
+    houseType: Cottage
+    district: A
+    interiorLayoutID: L07
+    exteriorPosition: {x: 4, y: 37.5, z: 0}
+    entrancePosition: {x: 5.4, y: 36.3, z: 0}
+    interiorSpawnPoint: {x: 7, y: 2, z: 0}
+    exitSpawnPoint: {x: 5.4, y: 35, z: 0}
+    randomSeed: 907189
+    locked: 0
+    roomSize: {x: 14, y: 12}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 2.5, y: 9}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 2.5, y: 6.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 11, y: 10}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 10.875, y: 7.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 11.1875, y: 5.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 3.1875, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 12, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 9, y: 2}
+      size: {x: 1, y: 2}
+  - houseID: V2-H036
+    houseType: Two rooms
+    district: D
+    interiorLayoutID: L08
+    exteriorPosition: {x: 15, y: -83, z: 0}
+    entrancePosition: {x: 14.4, y: -84.2, z: 0}
+    interiorSpawnPoint: {x: 7, y: 2, z: 0}
+    exitSpawnPoint: {x: 14.4, y: -85.5, z: 0}
+    randomSeed: 915108
+    locked: 0
+    roomSize: {x: 14, y: 12}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 11.5, y: 9}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 11.5, y: 6.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 3, y: 10}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 2.9375, y: 7.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 3, y: 5.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 10.9375, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 2, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 5, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 10.5, y: 4.5}
+      size: {x: 6, y: 1}
+  - houseID: V2-H037
+    houseType: Family
+    district: B
+    interiorLayoutID: L09
+    exteriorPosition: {x: -37, y: -28, z: 0}
+    entrancePosition: {x: -38, y: -29.2, z: 0}
+    interiorSpawnPoint: {x: 9, y: 2, z: 0}
+    exitSpawnPoint: {x: -38, y: -30.5, z: 0}
+    randomSeed: 923027
+    locked: 0
+    roomSize: {x: 18, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 2.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 2.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 15, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 14.9375, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 14.875, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 3, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 16, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 11, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 3.5, y: 8.5}
+      size: {x: 6, y: 1}
+  - houseID: V2-H038
+    houseType: Two bedrooms
+    district: B
+    interiorLayoutID: L10
+    exteriorPosition: {x: -21, y: 48.5, z: 0}
+    entrancePosition: {x: -21, y: 47.3, z: 0}
+    interiorSpawnPoint: {x: 9, y: 2, z: 0}
+    exitSpawnPoint: {x: -21, y: 46, z: 0}
+    randomSeed: 930946
+    locked: 0
+    roomSize: {x: 18, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 15.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 15.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 3, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 3, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 3.0625, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 15.125, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 2, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 7, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 14.5, y: 8.5}
+      size: {x: 6, y: 1}
+    - role: Second bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 12.5, y: 13}
+      size: {x: 2, y: 3}
+  - houseID: V2-H039
+    houseType: Large home
+    district: B
+    interiorLayoutID: L11
+    exteriorPosition: {x: -80, y: 39, z: 0}
+    entrancePosition: {x: -79.2, y: 37.8, z: 0}
+    interiorSpawnPoint: {x: 11, y: 2, z: 0}
+    exitSpawnPoint: {x: -79.2, y: 36.5, z: 0}
+    randomSeed: 938865
+    locked: 0
+    roomSize: {x: 22, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 2.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 2.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 19, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 19, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 18.9375, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 2.875, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 20, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 13, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 3.5, y: 8.5}
+      size: {x: 6, y: 1}
+    - role: Second bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 5.5, y: 13}
+      size: {x: 2, y: 3}
+  - houseID: V2-H040
+    houseType: Shop home
+    district: C
+    interiorLayoutID: L12
+    exteriorPosition: {x: 62.5, y: 0, z: 0}
+    entrancePosition: {x: 59.7, y: -1.2, z: 0}
+    interiorSpawnPoint: {x: 11, y: 2, z: 0}
+    exitSpawnPoint: {x: 59.7, y: -2.5, z: 0}
+    randomSeed: 946784
+    locked: 0
+    roomSize: {x: 22, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 19.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 19.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 3, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 3.0625, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 3.125, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 18.9375, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 2, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 9, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 18.5, y: 8.5}
+      size: {x: 6, y: 1}
+    - role: Second bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 16.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Shop counter
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 6, y: 5}
+      size: {x: 3, y: 2}
+  - houseID: V2-H041
+    houseType: Shared home
+    district: C
+    interiorLayoutID: L13
+    exteriorPosition: {x: 42, y: 47, z: 0}
+    entrancePosition: {x: 40.3, y: 45.8, z: 0}
+    interiorSpawnPoint: {x: 11, y: 2, z: 0}
+    exitSpawnPoint: {x: 40.3, y: 44.5, z: 0}
+    randomSeed: 954703
+    locked: 0
+    roomSize: {x: 22, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 2.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 2.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 19, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 19.125, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 19, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 3.0625, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 20, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 13, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 3.5, y: 8.5}
+      size: {x: 6, y: 1}
+    - role: Second bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 5.5, y: 13}
+      size: {x: 2, y: 3}
+  - houseID: V2-H042
+    houseType: Cottage
+    district: A
+    interiorLayoutID: L00
+    exteriorPosition: {x: 32.5, y: -14.5, z: 0}
+    entrancePosition: {x: 33.9, y: -15.7, z: 0}
+    interiorSpawnPoint: {x: 7, y: 2, z: 0}
+    exitSpawnPoint: {x: 33.9, y: -17, z: 0}
+    randomSeed: 962622
+    locked: 0
+    roomSize: {x: 14, y: 12}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 11.5, y: 9}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 11.5, y: 6.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 3, y: 10}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 3.125, y: 7.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 2.8125, y: 5.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 11.1875, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 2, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 5, y: 2}
+      size: {x: 1, y: 2}
+  - houseID: V2-H043
+    houseType: Two rooms
+    district: B
+    interiorLayoutID: L01
+    exteriorPosition: {x: -41, y: 62.5, z: 0}
+    entrancePosition: {x: -41.6, y: 61.3, z: 0}
+    interiorSpawnPoint: {x: 7, y: 2, z: 0}
+    exitSpawnPoint: {x: -41.6, y: 60, z: 0}
+    randomSeed: 970541
+    locked: 0
+    roomSize: {x: 14, y: 12}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 2.5, y: 9}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 2.5, y: 6.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 11, y: 10}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 11.1875, y: 7.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 11.0625, y: 5.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 2.9375, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 12, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 9, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 3.5, y: 4.5}
+      size: {x: 6, y: 1}
+  - houseID: V2-H044
+    houseType: Family
+    district: B
+    interiorLayoutID: L02
+    exteriorPosition: {x: -62, y: 65, z: 0}
+    entrancePosition: {x: -63, y: 63.8, z: 0}
+    interiorSpawnPoint: {x: 9, y: 2, z: 0}
+    exitSpawnPoint: {x: -63, y: 62.5, z: 0}
+    randomSeed: 978460
+    locked: 0
+    roomSize: {x: 18, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 15.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 15.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 3, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 3.1875, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 2.875, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 15, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 2, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 7, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 14.5, y: 8.5}
+      size: {x: 6, y: 1}
+  - houseID: V2-H045
+    houseType: Two bedrooms
+    district: D
+    interiorLayoutID: L03
+    exteriorPosition: {x: -65.5, y: -49.5, z: 0}
+    entrancePosition: {x: -65.5, y: -50.7, z: 0}
+    interiorSpawnPoint: {x: 9, y: 2, z: 0}
+    exitSpawnPoint: {x: -65.5, y: -52, z: 0}
+    randomSeed: 986379
+    locked: 0
+    roomSize: {x: 18, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 2.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 2.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 15, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 14.8125, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 15.125, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 3.125, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 16, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 11, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 3.5, y: 8.5}
+      size: {x: 6, y: 1}
+    - role: Second bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 5.5, y: 13}
+      size: {x: 2, y: 3}
+  - houseID: V2-H046
+    houseType: Large home
+    district: C
+    interiorLayoutID: L04
+    exteriorPosition: {x: 87.5, y: 47.5, z: 0}
+    entrancePosition: {x: 88.3, y: 46.3, z: 0}
+    interiorSpawnPoint: {x: 11, y: 2, z: 0}
+    exitSpawnPoint: {x: 88.3, y: 45, z: 0}
+    randomSeed: 994298
+    locked: 0
+    roomSize: {x: 22, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 19.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 19.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 3, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 2.875, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 2.9375, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 18.875, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 2, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 9, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 18.5, y: 8.5}
+      size: {x: 6, y: 1}
+    - role: Second bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 16.5, y: 13}
+      size: {x: 2, y: 3}
+  - houseID: V2-H047
+    houseType: Shop home
+    district: C
+    interiorLayoutID: L05
+    exteriorPosition: {x: 80.5, y: 12.5, z: 0}
+    entrancePosition: {x: 77.7, y: 11.3, z: 0}
+    interiorSpawnPoint: {x: 11, y: 2, z: 0}
+    exitSpawnPoint: {x: 77.7, y: 10, z: 0}
+    randomSeed: 1002217
+    locked: 0
+    roomSize: {x: 22, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 2.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 2.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 19, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 18.875, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 19.1875, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 2.9375, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 20, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 13, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 3.5, y: 8.5}
+      size: {x: 6, y: 1}
+    - role: Second bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 5.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Shop counter
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 16, y: 5}
+      size: {x: 3, y: 2}
+  - houseID: V2-H048
+    houseType: Shared home
+    district: B
+    interiorLayoutID: L06
+    exteriorPosition: {x: -74, y: -4, z: 0}
+    entrancePosition: {x: -75.7, y: -5.2, z: 0}
+    interiorSpawnPoint: {x: 11, y: 2, z: 0}
+    exitSpawnPoint: {x: -75.7, y: -6.5, z: 0}
+    randomSeed: 1010136
+    locked: 0
+    roomSize: {x: 22, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 19.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 19.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 3, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 2.9375, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 3, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 19.0625, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 2, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 9, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 18.5, y: 8.5}
+      size: {x: 6, y: 1}
+    - role: Second bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 16.5, y: 13}
+      size: {x: 2, y: 3}
+  - houseID: V2-H049
+    houseType: Cottage
+    district: B
+    interiorLayoutID: L07
+    exteriorPosition: {x: -32, y: 43, z: 0}
+    entrancePosition: {x: -30.6, y: 41.8, z: 0}
+    interiorSpawnPoint: {x: 7, y: 2, z: 0}
+    exitSpawnPoint: {x: -30.6, y: 40.5, z: 0}
+    randomSeed: 1018055
+    locked: 0
+    roomSize: {x: 14, y: 12}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 2.5, y: 9}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 2.5, y: 6.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 11, y: 10}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 11, y: 7.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 10.8125, y: 5.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 3.1875, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 12, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 9, y: 2}
+      size: {x: 1, y: 2}
+  - houseID: V2-H050
+    houseType: Two rooms
+    district: A
+    interiorLayoutID: L08
+    exteriorPosition: {x: -34.5, y: 20, z: 0}
+    entrancePosition: {x: -35.1, y: 18.8, z: 0}
+    interiorSpawnPoint: {x: 7, y: 2, z: 0}
+    exitSpawnPoint: {x: -35.1, y: 17.5, z: 0}
+    randomSeed: 1025974
+    locked: 0
+    roomSize: {x: 14, y: 12}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 11.5, y: 9}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 11.5, y: 6.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 3, y: 10}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 3, y: 7.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 3.0625, y: 5.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 10.9375, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 2, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 5, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 10.5, y: 4.5}
+      size: {x: 6, y: 1}
+  - houseID: V2-H051
+    houseType: Family
+    district: B
+    interiorLayoutID: L09
+    exteriorPosition: {x: -20, y: 64.5, z: 0}
+    entrancePosition: {x: -21, y: 63.3, z: 0}
+    interiorSpawnPoint: {x: 9, y: 2, z: 0}
+    exitSpawnPoint: {x: -21, y: 62, z: 0}
+    randomSeed: 1033893
+    locked: 0
+    roomSize: {x: 18, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 2.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 2.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 15, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 15.0625, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 14.9375, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 3, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 16, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 11, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 3.5, y: 8.5}
+      size: {x: 6, y: 1}
+  - houseID: V2-H052
+    houseType: Two bedrooms
+    district: B
+    interiorLayoutID: L10
+    exteriorPosition: {x: -1, y: 89.5, z: 0}
+    entrancePosition: {x: -1, y: 88.3, z: 0}
+    interiorSpawnPoint: {x: 9, y: 2, z: 0}
+    exitSpawnPoint: {x: -1, y: 87, z: 0}
+    randomSeed: 1041812
+    locked: 0
+    roomSize: {x: 18, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 15.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 15.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 3, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 3.0625, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 3.125, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 15.125, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 2, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 7, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 14.5, y: 8.5}
+      size: {x: 6, y: 1}
+    - role: Second bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 12.5, y: 13}
+      size: {x: 2, y: 3}
+  - houseID: V2-H053
+    houseType: Large home
+    district: B
+    interiorLayoutID: L11
+    exteriorPosition: {x: -48.5, y: -12.5, z: 0}
+    entrancePosition: {x: -47.7, y: -13.7, z: 0}
+    interiorSpawnPoint: {x: 11, y: 2, z: 0}
+    exitSpawnPoint: {x: -47.7, y: -15, z: 0}
+    randomSeed: 1049731
+    locked: 0
+    roomSize: {x: 22, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 2.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 2.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 19, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 19.125, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 19, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 2.875, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 20, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 13, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 3.5, y: 8.5}
+      size: {x: 6, y: 1}
+    - role: Second bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 5.5, y: 13}
+      size: {x: 2, y: 3}
+  - houseID: V2-H054
+    houseType: Shop home
+    district: B
+    interiorLayoutID: L12
+    exteriorPosition: {x: -64.5, y: 89, z: 0}
+    entrancePosition: {x: -67.3, y: 87.8, z: 0}
+    interiorSpawnPoint: {x: 11, y: 2, z: 0}
+    exitSpawnPoint: {x: -67.3, y: 86.5, z: 0}
+    randomSeed: 1057650
+    locked: 0
+    roomSize: {x: 22, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 19.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 19.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 3, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 3.125, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 2.8125, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 18.9375, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 2, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 9, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 18.5, y: 8.5}
+      size: {x: 6, y: 1}
+    - role: Second bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 16.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Shop counter
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 6, y: 5}
+      size: {x: 3, y: 2}
+  - houseID: V2-H055
+    houseType: Shared home
+    district: C
+    interiorLayoutID: L13
+    exteriorPosition: {x: 29.5, y: 39.5, z: 0}
+    entrancePosition: {x: 27.8, y: 38.3, z: 0}
+    interiorSpawnPoint: {x: 11, y: 2, z: 0}
+    exitSpawnPoint: {x: 27.8, y: 37, z: 0}
+    randomSeed: 1065569
+    locked: 0
+    roomSize: {x: 22, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 2.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 2.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 19, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 19.1875, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 19.0625, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 3.0625, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 20, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 13, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 3.5, y: 8.5}
+      size: {x: 6, y: 1}
+    - role: Second bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 5.5, y: 13}
+      size: {x: 2, y: 3}
+  - houseID: V2-H056
+    houseType: Cottage
+    district: C
+    interiorLayoutID: L00
+    exteriorPosition: {x: 59.5, y: 77, z: 0}
+    entrancePosition: {x: 60.9, y: 75.8, z: 0}
+    interiorSpawnPoint: {x: 7, y: 2, z: 0}
+    exitSpawnPoint: {x: 60.9, y: 74.5, z: 0}
+    randomSeed: 1073488
+    locked: 0
+    roomSize: {x: 14, y: 12}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 11.5, y: 9}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 11.5, y: 6.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 3, y: 10}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 2.8125, y: 7.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 2.875, y: 5.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 11.1875, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 2, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 5, y: 2}
+      size: {x: 1, y: 2}
+  - houseID: V2-H057
+    houseType: Two rooms
+    district: D
+    interiorLayoutID: L01
+    exteriorPosition: {x: 85, y: -42.5, z: 0}
+    entrancePosition: {x: 84.4, y: -43.7, z: 0}
+    interiorSpawnPoint: {x: 7, y: 2, z: 0}
+    exitSpawnPoint: {x: 84.4, y: -45, z: 0}
+    randomSeed: 1081407
+    locked: 0
+    roomSize: {x: 14, y: 12}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 2.5, y: 9}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 2.5, y: 6.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 11, y: 10}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 10.875, y: 7.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 11.125, y: 5.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 2.9375, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 12, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 9, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 3.5, y: 4.5}
+      size: {x: 6, y: 1}
+  - houseID: V2-H058
+    houseType: Family
+    district: B
+    interiorLayoutID: L02
+    exteriorPosition: {x: -82.5, y: 89, z: 0}
+    entrancePosition: {x: -83.5, y: 87.8, z: 0}
+    interiorSpawnPoint: {x: 9, y: 2, z: 0}
+    exitSpawnPoint: {x: -83.5, y: 86.5, z: 0}
+    randomSeed: 1089326
+    locked: 0
+    roomSize: {x: 18, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 15.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 15.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 3, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 2.875, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 2.9375, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 15, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 2, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 7, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 14.5, y: 8.5}
+      size: {x: 6, y: 1}
+  - houseID: V2-H059
+    houseType: Two bedrooms
+    district: B
+    interiorLayoutID: L03
+    exteriorPosition: {x: -13.5, y: 83.5, z: 0}
+    entrancePosition: {x: -13.5, y: 82.3, z: 0}
+    interiorSpawnPoint: {x: 9, y: 2, z: 0}
+    exitSpawnPoint: {x: -13.5, y: 81, z: 0}
+    randomSeed: 1097245
+    locked: 0
+    roomSize: {x: 18, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 2.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 2.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 15, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 14.9375, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 15.1875, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 3.125, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 16, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 11, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 3.5, y: 8.5}
+      size: {x: 6, y: 1}
+    - role: Second bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 5.5, y: 13}
+      size: {x: 2, y: 3}
+  - houseID: V2-H060
+    houseType: Large home
+    district: C
+    interiorLayoutID: L04
+    exteriorPosition: {x: 58.5, y: 36.5, z: 0}
+    entrancePosition: {x: 59.3, y: 35.3, z: 0}
+    interiorSpawnPoint: {x: 11, y: 2, z: 0}
+    exitSpawnPoint: {x: 59.3, y: 34, z: 0}
+    randomSeed: 1105164
+    locked: 0
+    roomSize: {x: 22, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 19.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 19.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 3, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 2.9375, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 3, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 18.875, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 2, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 9, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 18.5, y: 8.5}
+      size: {x: 6, y: 1}
+    - role: Second bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 16.5, y: 13}
+      size: {x: 2, y: 3}
+  - houseID: V2-H061
+    houseType: Shop home
+    district: D
+    interiorLayoutID: L05
+    exteriorPosition: {x: -89.5, y: -37, z: 0}
+    entrancePosition: {x: -92.3, y: -38.2, z: 0}
+    interiorSpawnPoint: {x: 11, y: 2, z: 0}
+    exitSpawnPoint: {x: -92.3, y: -39.5, z: 0}
+    randomSeed: 1113083
+    locked: 0
+    roomSize: {x: 22, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 2.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 2.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 19, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 19, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 18.8125, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 2.9375, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 20, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 13, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 3.5, y: 8.5}
+      size: {x: 6, y: 1}
+    - role: Second bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 5.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Shop counter
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 16, y: 5}
+      size: {x: 3, y: 2}
+  - houseID: V2-H062
+    houseType: Shared home
+    district: D
+    interiorLayoutID: L06
+    exteriorPosition: {x: -62.5, y: -81.5, z: 0}
+    entrancePosition: {x: -64.2, y: -82.7, z: 0}
+    interiorSpawnPoint: {x: 11, y: 2, z: 0}
+    exitSpawnPoint: {x: -64.2, y: -84, z: 0}
+    randomSeed: 1121002
+    locked: 0
+    roomSize: {x: 22, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 19.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 19.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 3, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 3, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 3.0625, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 19.0625, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 2, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 9, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 18.5, y: 8.5}
+      size: {x: 6, y: 1}
+    - role: Second bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 16.5, y: 13}
+      size: {x: 2, y: 3}
+  - houseID: V2-H063
+    houseType: Cottage
+    district: D
+    interiorLayoutID: L07
+    exteriorPosition: {x: 56, y: -52, z: 0}
+    entrancePosition: {x: 57.4, y: -53.2, z: 0}
+    interiorSpawnPoint: {x: 7, y: 2, z: 0}
+    exitSpawnPoint: {x: 57.4, y: -54.5, z: 0}
+    randomSeed: 1128921
+    locked: 0
+    roomSize: {x: 14, y: 12}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 2.5, y: 9}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 2.5, y: 6.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 11, y: 10}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 11.0625, y: 7.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 10.875, y: 5.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 3.1875, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 12, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 9, y: 2}
+      size: {x: 1, y: 2}
+  - houseID: V2-H064
+    houseType: Two rooms
+    district: C
+    interiorLayoutID: L08
+    exteriorPosition: {x: 12, y: 77.5, z: 0}
+    entrancePosition: {x: 11.4, y: 76.3, z: 0}
+    interiorSpawnPoint: {x: 7, y: 2, z: 0}
+    exitSpawnPoint: {x: 11.4, y: 75, z: 0}
+    randomSeed: 1136840
+    locked: 0
+    roomSize: {x: 14, y: 12}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 11.5, y: 9}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 11.5, y: 6.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 3, y: 10}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 3.0625, y: 7.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 3.125, y: 5.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 10.9375, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 2, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 5, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 10.5, y: 4.5}
+      size: {x: 6, y: 1}
+  - houseID: V2-H065
+    houseType: Family
+    district: B
+    interiorLayoutID: L09
+    exteriorPosition: {x: -88.5, y: -3.5, z: 0}
+    entrancePosition: {x: -89.5, y: -4.7, z: 0}
+    interiorSpawnPoint: {x: 9, y: 2, z: 0}
+    exitSpawnPoint: {x: -89.5, y: -6, z: 0}
+    randomSeed: 1144759
+    locked: 0
+    roomSize: {x: 18, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 2.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 2.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 15, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 15.125, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 14.9375, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 3, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 16, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 11, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 3.5, y: 8.5}
+      size: {x: 6, y: 1}
+  - houseID: V2-H066
+    houseType: Two bedrooms
+    district: C
+    interiorLayoutID: L10
+    exteriorPosition: {x: 63.5, y: 61.5, z: 0}
+    entrancePosition: {x: 63.5, y: 60.3, z: 0}
+    interiorSpawnPoint: {x: 9, y: 2, z: 0}
+    exitSpawnPoint: {x: 63.5, y: 59, z: 0}
+    randomSeed: 1152678
+    locked: 0
+    roomSize: {x: 18, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 15.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 15.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 3, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 3.1875, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 2.8125, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 15.125, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 2, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 7, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 14.5, y: 8.5}
+      size: {x: 6, y: 1}
+    - role: Second bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 12.5, y: 13}
+      size: {x: 2, y: 3}
+  - houseID: V2-H067
+    houseType: Large home
+    district: A
+    interiorLayoutID: L11
+    exteriorPosition: {x: 36, y: 10, z: 0}
+    entrancePosition: {x: 36.8, y: 8.8, z: 0}
+    interiorSpawnPoint: {x: 11, y: 2, z: 0}
+    exitSpawnPoint: {x: 36.8, y: 7.5, z: 0}
+    randomSeed: 1160597
+    locked: 0
+    roomSize: {x: 22, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 2.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 2.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 19, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 19.1875, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 19.0625, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 2.875, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 20, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 13, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 3.5, y: 8.5}
+      size: {x: 6, y: 1}
+    - role: Second bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 5.5, y: 13}
+      size: {x: 2, y: 3}
+  - houseID: V2-H068
+    houseType: Shop home
+    district: B
+    interiorLayoutID: L12
+    exteriorPosition: {x: -81.5, y: -20, z: 0}
+    entrancePosition: {x: -84.3, y: -21.2, z: 0}
+    interiorSpawnPoint: {x: 11, y: 2, z: 0}
+    exitSpawnPoint: {x: -84.3, y: -22.5, z: 0}
+    randomSeed: 1168516
+    locked: 0
+    roomSize: {x: 22, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 19.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 19.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 3, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 2.8125, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 2.875, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 18.9375, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 2, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 9, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 18.5, y: 8.5}
+      size: {x: 6, y: 1}
+    - role: Second bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 16.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Shop counter
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 6, y: 5}
+      size: {x: 3, y: 2}
+  - houseID: V2-H069
+    houseType: Shared home
+    district: D
+    interiorLayoutID: L13
+    exteriorPosition: {x: -11, y: -69.5, z: 0}
+    entrancePosition: {x: -12.7, y: -70.7, z: 0}
+    interiorSpawnPoint: {x: 11, y: 2, z: 0}
+    exitSpawnPoint: {x: -12.7, y: -72, z: 0}
+    randomSeed: 1176435
+    locked: 0
+    roomSize: {x: 22, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 2.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 2.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 19, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 18.875, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 19.125, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 3.0625, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 20, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 13, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 3.5, y: 8.5}
+      size: {x: 6, y: 1}
+    - role: Second bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 5.5, y: 13}
+      size: {x: 2, y: 3}
+  - houseID: V2-H070
+    houseType: Cottage
+    district: C
+    interiorLayoutID: L00
+    exteriorPosition: {x: 67.5, y: -26, z: 0}
+    entrancePosition: {x: 68.9, y: -27.2, z: 0}
+    interiorSpawnPoint: {x: 7, y: 2, z: 0}
+    exitSpawnPoint: {x: 68.9, y: -28.5, z: 0}
+    randomSeed: 1184354
+    locked: 0
+    roomSize: {x: 14, y: 12}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 11.5, y: 9}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 11.5, y: 6.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 3, y: 10}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 2.875, y: 7.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 2.9375, y: 5.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 11.1875, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 2, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 5, y: 2}
+      size: {x: 1, y: 2}
+  - houseID: V2-H071
+    houseType: Two rooms
+    district: C
+    interiorLayoutID: L01
+    exteriorPosition: {x: 85, y: -24, z: 0}
+    entrancePosition: {x: 84.4, y: -25.2, z: 0}
+    interiorSpawnPoint: {x: 7, y: 2, z: 0}
+    exitSpawnPoint: {x: 84.4, y: -26.5, z: 0}
+    randomSeed: 1192273
+    locked: 0
+    roomSize: {x: 14, y: 12}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 2.5, y: 9}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 2.5, y: 6.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 11, y: 10}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 10.9375, y: 7.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 11.1875, y: 5.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 2.9375, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 12, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 9, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 3.5, y: 4.5}
+      size: {x: 6, y: 1}
+  - houseID: V2-H072
+    houseType: Family
+    district: C
+    interiorLayoutID: L02
+    exteriorPosition: {x: 30.5, y: 86, z: 0}
+    entrancePosition: {x: 29.5, y: 84.8, z: 0}
+    interiorSpawnPoint: {x: 9, y: 2, z: 0}
+    exitSpawnPoint: {x: 29.5, y: 83.5, z: 0}
+    randomSeed: 1200192
+    locked: 0
+    roomSize: {x: 18, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 15.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 15.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 3, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 2.9375, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 3, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 15, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 2, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 7, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 14.5, y: 8.5}
+      size: {x: 6, y: 1}
+  - houseID: V2-H073
+    houseType: Two bedrooms
+    district: B
+    interiorLayoutID: L03
+    exteriorPosition: {x: -61.5, y: -4, z: 0}
+    entrancePosition: {x: -61.5, y: -5.2, z: 0}
+    interiorSpawnPoint: {x: 9, y: 2, z: 0}
+    exitSpawnPoint: {x: -61.5, y: -6.5, z: 0}
+    randomSeed: 1208111
+    locked: 0
+    roomSize: {x: 18, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 2.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 2.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 15, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 15, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 14.8125, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 3.125, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 16, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 11, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 3.5, y: 8.5}
+      size: {x: 6, y: 1}
+    - role: Second bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 5.5, y: 13}
+      size: {x: 2, y: 3}
+  - houseID: V2-H074
+    houseType: Large home
+    district: A
+    interiorLayoutID: L04
+    exteriorPosition: {x: -19.5, y: -11, z: 0}
+    entrancePosition: {x: -18.7, y: -12.2, z: 0}
+    interiorSpawnPoint: {x: 11, y: 2, z: 0}
+    exitSpawnPoint: {x: -18.7, y: -13.5, z: 0}
+    randomSeed: 1216030
+    locked: 0
+    roomSize: {x: 22, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 19.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 19.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 3, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 3.0625, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 3.0625, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 18.875, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 2, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 9, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 18.5, y: 8.5}
+      size: {x: 6, y: 1}
+    - role: Second bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 16.5, y: 13}
+      size: {x: 2, y: 3}
+  - houseID: V2-H075
+    houseType: Shop home
+    district: D
+    interiorLayoutID: L05
+    exteriorPosition: {x: -32, y: -73.5, z: 0}
+    entrancePosition: {x: -34.8, y: -74.7, z: 0}
+    interiorSpawnPoint: {x: 11, y: 2, z: 0}
+    exitSpawnPoint: {x: -34.8, y: -76, z: 0}
+    randomSeed: 1223949
+    locked: 0
+    roomSize: {x: 22, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 2.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 2.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 19, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 19.0625, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 18.875, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 2.9375, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 20, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 13, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 3.5, y: 8.5}
+      size: {x: 6, y: 1}
+    - role: Second bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 5.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Shop counter
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 16, y: 5}
+      size: {x: 3, y: 2}
+  - houseID: V2-H076
+    houseType: Shared home
+    district: D
+    interiorLayoutID: L06
+    exteriorPosition: {x: 36.5, y: -87, z: 0}
+    entrancePosition: {x: 34.8, y: -88.2, z: 0}
+    interiorSpawnPoint: {x: 11, y: 2, z: 0}
+    exitSpawnPoint: {x: 34.8, y: -89.5, z: 0}
+    randomSeed: 1231868
+    locked: 0
+    roomSize: {x: 22, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 19.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 19.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 3, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 3.125, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 3.125, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 19.0625, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 2, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 9, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 18.5, y: 8.5}
+      size: {x: 6, y: 1}
+    - role: Second bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 16.5, y: 13}
+      size: {x: 2, y: 3}
+  - houseID: V2-H077
+    houseType: Cottage
+    district: B
+    interiorLayoutID: L07
+    exteriorPosition: {x: -64.5, y: 13, z: 0}
+    entrancePosition: {x: -63.1, y: 11.8, z: 0}
+    interiorSpawnPoint: {x: 7, y: 2, z: 0}
+    exitSpawnPoint: {x: -63.1, y: 10.5, z: 0}
+    randomSeed: 1239787
+    locked: 0
+    roomSize: {x: 14, y: 12}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 2.5, y: 9}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 2.5, y: 6.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 11, y: 10}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 11.125, y: 7.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 10.9375, y: 5.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 3.1875, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 12, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 9, y: 2}
+      size: {x: 1, y: 2}
+  - houseID: V2-H078
+    houseType: Two rooms
+    district: C
+    interiorLayoutID: L08
+    exteriorPosition: {x: 71, y: 33.5, z: 0}
+    entrancePosition: {x: 70.4, y: 32.3, z: 0}
+    interiorSpawnPoint: {x: 7, y: 2, z: 0}
+    exitSpawnPoint: {x: 70.4, y: 31, z: 0}
+    randomSeed: 1247706
+    locked: 0
+    roomSize: {x: 14, y: 12}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 11.5, y: 9}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 11.5, y: 6.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 3, y: 10}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 3.1875, y: 7.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 3.1875, y: 5.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 10.9375, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 2, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 5, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 10.5, y: 4.5}
+      size: {x: 6, y: 1}
+  - houseID: V2-H079
+    houseType: Family
+    district: D
+    interiorLayoutID: L09
+    exteriorPosition: {x: 24, y: -32, z: 0}
+    entrancePosition: {x: 23, y: -33.2, z: 0}
+    interiorSpawnPoint: {x: 9, y: 2, z: 0}
+    exitSpawnPoint: {x: 23, y: -34.5, z: 0}
+    randomSeed: 1255625
+    locked: 0
+    roomSize: {x: 18, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 2.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 2.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 15, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 14.8125, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 15, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 3, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 16, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 11, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 3.5, y: 8.5}
+      size: {x: 6, y: 1}
+  - houseID: V2-H080
+    houseType: Two bedrooms
+    district: D
+    interiorLayoutID: L10
+    exteriorPosition: {x: 84.5, y: -91, z: 0}
+    entrancePosition: {x: 84.5, y: -92.2, z: 0}
+    interiorSpawnPoint: {x: 9, y: 2, z: 0}
+    exitSpawnPoint: {x: 84.5, y: -93.5, z: 0}
+    randomSeed: 1263544
+    locked: 0
+    roomSize: {x: 18, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 15.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 15.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 3, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 2.8125, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 2.875, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 15.125, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 2, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 7, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 14.5, y: 8.5}
+      size: {x: 6, y: 1}
+    - role: Second bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 12.5, y: 13}
+      size: {x: 2, y: 3}
+  - houseID: V2-H081
+    houseType: Large home
+    district: B
+    interiorLayoutID: L11
+    exteriorPosition: {x: -92.5, y: 13.5, z: 0}
+    entrancePosition: {x: -91.7, y: 12.3, z: 0}
+    interiorSpawnPoint: {x: 11, y: 2, z: 0}
+    exitSpawnPoint: {x: -91.7, y: 11, z: 0}
+    randomSeed: 1271463
+    locked: 0
+    roomSize: {x: 22, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 2.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 2.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 19, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 18.875, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 19.0625, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 2.875, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 20, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 13, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 3.5, y: 8.5}
+      size: {x: 6, y: 1}
+    - role: Second bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 5.5, y: 13}
+      size: {x: 2, y: 3}
+  - houseID: V2-H082
+    houseType: Shop home
+    district: D
+    interiorLayoutID: L12
+    exteriorPosition: {x: -68.5, y: -32.5, z: 0}
+    entrancePosition: {x: -71.3, y: -33.7, z: 0}
+    interiorSpawnPoint: {x: 11, y: 2, z: 0}
+    exitSpawnPoint: {x: -71.3, y: -35, z: 0}
+    randomSeed: 1279382
+    locked: 0
+    roomSize: {x: 22, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 19.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 19.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 3, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 2.9375, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 2.9375, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 18.9375, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 2, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 9, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 18.5, y: 8.5}
+      size: {x: 6, y: 1}
+    - role: Second bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 16.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Shop counter
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 6, y: 5}
+      size: {x: 3, y: 2}
+  - houseID: V2-H083
+    houseType: Shared home
+    district: D
+    interiorLayoutID: L13
+    exteriorPosition: {x: 24.5, y: -67.5, z: 0}
+    entrancePosition: {x: 22.8, y: -68.7, z: 0}
+    interiorSpawnPoint: {x: 11, y: 2, z: 0}
+    exitSpawnPoint: {x: 22.8, y: -70, z: 0}
+    randomSeed: 1287301
+    locked: 0
+    roomSize: {x: 22, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 2.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 2.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 19, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 18.9375, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 19.1875, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 3.0625, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 20, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 13, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 3.5, y: 8.5}
+      size: {x: 6, y: 1}
+    - role: Second bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 5.5, y: 13}
+      size: {x: 2, y: 3}
+  - houseID: V2-H084
+    houseType: Cottage
+    district: C
+    interiorLayoutID: L00
+    exteriorPosition: {x: 91, y: 29.5, z: 0}
+    entrancePosition: {x: 92.4, y: 28.3, z: 0}
+    interiorSpawnPoint: {x: 7, y: 2, z: 0}
+    exitSpawnPoint: {x: 92.4, y: 27, z: 0}
+    randomSeed: 1295220
+    locked: 0
+    roomSize: {x: 14, y: 12}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 11.5, y: 9}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 11.5, y: 6.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 3, y: 10}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 3, y: 7.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 3, y: 5.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 11.1875, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 2, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 5, y: 2}
+      size: {x: 1, y: 2}
+  - houseID: V2-H085
+    houseType: Two rooms
+    district: D
+    interiorLayoutID: L01
+    exteriorPosition: {x: 67.5, y: -86, z: 0}
+    entrancePosition: {x: 66.9, y: -87.2, z: 0}
+    interiorSpawnPoint: {x: 7, y: 2, z: 0}
+    exitSpawnPoint: {x: 66.9, y: -88.5, z: 0}
+    randomSeed: 1303139
+    locked: 0
+    roomSize: {x: 14, y: 12}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 2.5, y: 9}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 2.5, y: 6.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 11, y: 10}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 11, y: 7.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 10.8125, y: 5.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 2.9375, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 12, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 9, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 3.5, y: 4.5}
+      size: {x: 6, y: 1}
+  - houseID: V2-H086
+    houseType: Family
+    district: D
+    interiorLayoutID: L02
+    exteriorPosition: {x: -22.5, y: -34, z: 0}
+    entrancePosition: {x: -23.5, y: -35.2, z: 0}
+    interiorSpawnPoint: {x: 9, y: 2, z: 0}
+    exitSpawnPoint: {x: -23.5, y: -36.5, z: 0}
+    randomSeed: 1311058
+    locked: 0
+    roomSize: {x: 18, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 15.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 15.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 3, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 3.0625, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 3.0625, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 15, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 2, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 7, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 14.5, y: 8.5}
+      size: {x: 6, y: 1}
+  - houseID: V2-H087
+    houseType: Two bedrooms
+    district: A
+    interiorLayoutID: L03
+    exteriorPosition: {x: -32, y: -3, z: 0}
+    entrancePosition: {x: -32, y: -4.2, z: 0}
+    interiorSpawnPoint: {x: 9, y: 2, z: 0}
+    exitSpawnPoint: {x: -32, y: -5.5, z: 0}
+    randomSeed: 1318977
+    locked: 0
+    roomSize: {x: 18, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 2.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 2.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 15, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 15.0625, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 14.875, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 3.125, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 16, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 11, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 3.5, y: 8.5}
+      size: {x: 6, y: 1}
+    - role: Second bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 5.5, y: 13}
+      size: {x: 2, y: 3}
+  - houseID: V2-H088
+    houseType: Large home
+    district: B
+    interiorLayoutID: L04
+    exteriorPosition: {x: -94.5, y: 89, z: 0}
+    entrancePosition: {x: -93.7, y: 87.8, z: 0}
+    interiorSpawnPoint: {x: 11, y: 2, z: 0}
+    exitSpawnPoint: {x: -93.7, y: 86.5, z: 0}
+    randomSeed: 1326896
+    locked: 0
+    roomSize: {x: 22, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 19.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 19.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 3, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 3.125, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 3.125, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 18.875, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 2, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 9, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 18.5, y: 8.5}
+      size: {x: 6, y: 1}
+    - role: Second bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 16.5, y: 13}
+      size: {x: 2, y: 3}
+  - houseID: V2-H089
+    houseType: Shop home
+    district: D
+    interiorLayoutID: L05
+    exteriorPosition: {x: -68, y: -65.5, z: 0}
+    entrancePosition: {x: -70.8, y: -66.7, z: 0}
+    interiorSpawnPoint: {x: 11, y: 2, z: 0}
+    exitSpawnPoint: {x: -70.8, y: -68, z: 0}
+    randomSeed: 1334815
+    locked: 0
+    roomSize: {x: 22, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 2.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 2.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 19, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 19.125, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 18.9375, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 3, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 20, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 13, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 3.5, y: 8.5}
+      size: {x: 6, y: 1}
+    - role: Second bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 5.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Shop counter
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 16, y: 5}
+      size: {x: 3, y: 2}
+  - houseID: V2-H090
+    houseType: Shared home
+    district: C
+    interiorLayoutID: L06
+    exteriorPosition: {x: 62, y: 17, z: 0}
+    entrancePosition: {x: 60.3, y: 15.8, z: 0}
+    interiorSpawnPoint: {x: 11, y: 2, z: 0}
+    exitSpawnPoint: {x: 60.3, y: 14.5, z: 0}
+    randomSeed: 1342734
+    locked: 0
+    roomSize: {x: 22, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 19.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 19.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 3, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 3.1875, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 3.1875, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 19.0625, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 2, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 9, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 18.5, y: 8.5}
+      size: {x: 6, y: 1}
+    - role: Second bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 16.5, y: 13}
+      size: {x: 2, y: 3}
+  - houseID: V2-H091
+    houseType: Cottage
+    district: B
+    interiorLayoutID: L07
+    exteriorPosition: {x: -73.5, y: 69.5, z: 0}
+    entrancePosition: {x: -72.1, y: 68.3, z: 0}
+    interiorSpawnPoint: {x: 7, y: 2, z: 0}
+    exitSpawnPoint: {x: -72.1, y: 67, z: 0}
+    randomSeed: 1350653
+    locked: 0
+    roomSize: {x: 14, y: 12}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 2.5, y: 9}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 2.5, y: 6.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 11, y: 10}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 10.8125, y: 7.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 11, y: 5.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 3.1875, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 12, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 9, y: 2}
+      size: {x: 1, y: 2}
+  - houseID: V2-H092
+    houseType: Two rooms
+    district: D
+    interiorLayoutID: L08
+    exteriorPosition: {x: -73.5, y: -89, z: 0}
+    entrancePosition: {x: -74.1, y: -90.2, z: 0}
+    interiorSpawnPoint: {x: 7, y: 2, z: 0}
+    exitSpawnPoint: {x: -74.1, y: -91.5, z: 0}
+    randomSeed: 1358572
+    locked: 0
+    roomSize: {x: 14, y: 12}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 11.5, y: 9}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 11.5, y: 6.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 3, y: 10}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 2.875, y: 7.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 2.875, y: 5.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 10.9375, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 2, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 5, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 10.5, y: 4.5}
+      size: {x: 6, y: 1}
+  - houseID: V2-H093
+    houseType: Family
+    district: B
+    interiorLayoutID: L09
+    exteriorPosition: {x: -53, y: 84.5, z: 0}
+    entrancePosition: {x: -54, y: 83.3, z: 0}
+    interiorSpawnPoint: {x: 9, y: 2, z: 0}
+    exitSpawnPoint: {x: -54, y: 82, z: 0}
+    randomSeed: 1366491
+    locked: 0
+    roomSize: {x: 18, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 2.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 2.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 15, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 14.875, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 15.0625, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 3, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 16, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 11, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 3.5, y: 8.5}
+      size: {x: 6, y: 1}
+  - houseID: V2-H094
+    houseType: Two bedrooms
+    district: C
+    interiorLayoutID: L10
+    exteriorPosition: {x: 94, y: 63.5, z: 0}
+    entrancePosition: {x: 94, y: 62.3, z: 0}
+    interiorSpawnPoint: {x: 9, y: 2, z: 0}
+    exitSpawnPoint: {x: 94, y: 61, z: 0}
+    randomSeed: 1374410
+    locked: 0
+    roomSize: {x: 18, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 15.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 15.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 3, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 2.9375, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 2.9375, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 15.125, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 2, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 7, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 14.5, y: 8.5}
+      size: {x: 6, y: 1}
+    - role: Second bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 12.5, y: 13}
+      size: {x: 2, y: 3}
+  - houseID: V2-H095
+    houseType: Large home
+    district: C
+    interiorLayoutID: L11
+    exteriorPosition: {x: 45, y: 82.5, z: 0}
+    entrancePosition: {x: 45.8, y: 81.3, z: 0}
+    interiorSpawnPoint: {x: 11, y: 2, z: 0}
+    exitSpawnPoint: {x: 45.8, y: 80, z: 0}
+    randomSeed: 1382329
+    locked: 0
+    roomSize: {x: 22, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 2.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 2.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 19, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 18.9375, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 19.125, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 2.875, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 20, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 13, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 3.5, y: 8.5}
+      size: {x: 6, y: 1}
+    - role: Second bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 5.5, y: 13}
+      size: {x: 2, y: 3}
+  - houseID: V2-H096
+    houseType: Shop home
+    district: C
+    interiorLayoutID: L12
+    exteriorPosition: {x: 24, y: 70.5, z: 0}
+    entrancePosition: {x: 21.2, y: 69.3, z: 0}
+    interiorSpawnPoint: {x: 11, y: 2, z: 0}
+    exitSpawnPoint: {x: 21.2, y: 68, z: 0}
+    randomSeed: 1390248
+    locked: 0
+    roomSize: {x: 22, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 19.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 19.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 3, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 3, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 3, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 19, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 2, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 9, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 18.5, y: 8.5}
+      size: {x: 6, y: 1}
+    - role: Second bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 16.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Shop counter
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 6, y: 5}
+      size: {x: 3, y: 2}
+  - houseID: V2-H097
+    houseType: Shared home
+    district: A
+    interiorLayoutID: L13
+    exteriorPosition: {x: 20, y: -14.5, z: 0}
+    entrancePosition: {x: 18.3, y: -15.7, z: 0}
+    interiorSpawnPoint: {x: 11, y: 2, z: 0}
+    exitSpawnPoint: {x: 18.3, y: -17, z: 0}
+    randomSeed: 1398167
+    locked: 0
+    roomSize: {x: 22, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 2.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 2.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 19, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 19, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 18.8125, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 3.0625, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 20, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 13, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 3.5, y: 8.5}
+      size: {x: 6, y: 1}
+    - role: Second bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 5.5, y: 13}
+      size: {x: 2, y: 3}
+  - houseID: V2-H098
+    houseType: Cottage
+    district: B
+    interiorLayoutID: L00
+    exteriorPosition: {x: -95.5, y: 49.5, z: 0}
+    entrancePosition: {x: -94.1, y: 48.3, z: 0}
+    interiorSpawnPoint: {x: 7, y: 2, z: 0}
+    exitSpawnPoint: {x: -94.1, y: 47, z: 0}
+    randomSeed: 1406086
+    locked: 0
+    roomSize: {x: 14, y: 12}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 11.5, y: 9}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 11.5, y: 6.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 3, y: 10}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 3.0625, y: 7.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 3.0625, y: 5.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 11.1875, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 2, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 5, y: 2}
+      size: {x: 1, y: 2}
+  - houseID: V2-H099
+    houseType: Two rooms
+    district: C
+    interiorLayoutID: L01
+    exteriorPosition: {x: 74.5, y: 53, z: 0}
+    entrancePosition: {x: 73.9, y: 51.8, z: 0}
+    interiorSpawnPoint: {x: 7, y: 2, z: 0}
+    exitSpawnPoint: {x: 73.9, y: 50.5, z: 0}
+    randomSeed: 1414005
+    locked: 0
+    roomSize: {x: 14, y: 12}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 2.5, y: 9}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 2.5, y: 6.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 11, y: 10}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 11.0625, y: 7.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 10.875, y: 5.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 2.9375, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 12, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 9, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 3.5, y: 4.5}
+      size: {x: 6, y: 1}
+  - houseID: V2-H100
+    houseType: Family
+    district: C
+    interiorLayoutID: L02
+    exteriorPosition: {x: 79.5, y: -3, z: 0}
+    entrancePosition: {x: 78.5, y: -4.2, z: 0}
+    interiorSpawnPoint: {x: 9, y: 2, z: 0}
+    exitSpawnPoint: {x: 78.5, y: -5.5, z: 0}
+    randomSeed: 1421924
+    locked: 0
+    roomSize: {x: 18, y: 16}
+    furnitureConfiguration:
+    - role: Bedroom bed
+      sprite: {fileID: 21300000, guid: 2746116118e78914ea3e1e0250ff09ca, type: 3}
+      position: {x: 15.5, y: 13}
+      size: {x: 2, y: 3}
+    - role: Wardrobe
+      sprite: {fileID: 21300000, guid: c9067e8f7dbf59a46a7db64d93bc7fb3, type: 3}
+      position: {x: 15.5, y: 10.5}
+      size: {x: 2, y: 2}
+    - role: Kitchen counter
+      sprite: {fileID: 21300000, guid: a2557089eceb43a49b7ad3f1c2cdf17d, type: 3}
+      position: {x: 3, y: 14}
+      size: {x: 4, y: 2}
+    - role: Dining table
+      sprite: {fileID: 21300000, guid: 9ff3b244cf0c1b049bc33edeb66fecc9, type: 3}
+      position: {x: 3.125, y: 11.5}
+      size: {x: 3, y: 2}
+    - role: Dining chair
+      sprite: {fileID: 21300000, guid: c3799af014cd7bb4e9329cd0bb61c186, type: 3}
+      position: {x: 3.125, y: 9.5}
+      size: {x: 1, y: 2}
+    - role: Living sofa
+      sprite: {fileID: 21300000, guid: 3b53bf884888b564a8440452f9496f84, type: 3}
+      position: {x: 15, y: 3}
+      size: {x: 3, y: 2}
+    - role: Bookcase
+      sprite: {fileID: 21300000, guid: 5310644a4536e8c4d8a7e4309ae6dce4, type: 3}
+      position: {x: 2, y: 3}
+      size: {x: 2, y: 3}
+    - role: Plant
+      sprite: {fileID: 21300000, guid: 8c3c6f3368663ba44aec31f6e0d1778e, type: 3}
+      position: {x: 7, y: 2}
+      size: {x: 1, y: 2}
+    - role: Bedroom partition
+      sprite: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+      position: {x: 14.5, y: 8.5}
+      size: {x: 6, y: 1}
+  floor: {fileID: 21300000, guid: 534fe31a009458342bd349a390e7d850, type: 3}
+  wall: {fileID: 21300000, guid: 99518633a6e20ca4ea4deec28aa74a77, type: 3}
+  townSpawn: {x: 0, y: -100}
+  townPortal: {x: 0, y: -107}

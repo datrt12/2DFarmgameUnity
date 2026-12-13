@@ -1,0 +1,168 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c1ad12dfa362814781c59e09f4f4dd1, type: 3}
+  m_Name: ForestTreeLibrary
+  m_EditorClassIdentifier: Assembly-CSharp::ForestTreeLibrary
+  species:
+  - species: 0
+    displayName: "C\xE2y s\u1ED3i"
+    canopy:
+    - {fileID: 21300000, guid: 77eb03248eba8bf41b0379b4b8f8a2b2, type: 3}
+    - {fileID: 21300000, guid: 74263379b0cb6664bb8309cbcc855bf1, type: 3}
+    - {fileID: 21300000, guid: 48c4b8d075a63044aa4cbb5eb7b9c205, type: 3}
+    - {fileID: 21300000, guid: 3351928db6349b7469ddd7c891d4d654, type: 3}
+    stump:
+    - {fileID: 21300000, guid: f62f800a142fba64eb9247701c7b8c35, type: 3}
+    - {fileID: 21300000, guid: 6920077fe963e334e8ccfb810da70816, type: 3}
+    - {fileID: 21300000, guid: 405bb3b8656521b40955b14fbf2a2d2e, type: 3}
+    - {fileID: 21300000, guid: 1e2176bf68624aa4f95378cdfa578257, type: 3}
+    seed:
+    - {fileID: 21300000, guid: 0d706a80d3a5e2849ab0576785654e06, type: 3}
+    - {fileID: 21300000, guid: 7ddb23f0781ea0f48ad7f40daa396564, type: 3}
+    - {fileID: 21300000, guid: e5034f921475ee44abbf70d8f214ed40, type: 3}
+    - {fileID: 21300000, guid: 1686b459f019ca4498da42bf1e774300, type: 3}
+    sprout:
+    - {fileID: 21300000, guid: 0b5ab59938bcd5e44b7f8ff123c9ab96, type: 3}
+    - {fileID: 21300000, guid: bac2f7afab2f9d941b9e7ea8f24fd5c6, type: 3}
+    - {fileID: 21300000, guid: e0176b8521cd5eb4fae94a83bfd7e6f7, type: 3}
+    - {fileID: 21300000, guid: d70ec0fa861a9524c9f8cce19ae4b73a, type: 3}
+    sapling:
+    - {fileID: 21300000, guid: fd52f84776231d349b85d63b3e740667, type: 3}
+    - {fileID: 21300000, guid: 3fa799ffa98973f47a6cc50ba82b505a, type: 3}
+    - {fileID: 21300000, guid: 68cca3990f3611a4fba6c151a5d3fe59, type: 3}
+    - {fileID: 21300000, guid: 82e0b0b1c1bc2204a9272b65eac65a29, type: 3}
+    youngTree:
+    - {fileID: 21300000, guid: b42fc33b28df8b44b9092b689e355a53, type: 3}
+    - {fileID: 21300000, guid: 685a67c262126be419db6f862d967e44, type: 3}
+    - {fileID: 21300000, guid: 7495160593254d949b92fd3d201ba44f, type: 3}
+    - {fileID: 21300000, guid: 59472d515d4b22a4c9e7df26b9b5d4fb, type: 3}
+    leafA:
+    - {fileID: 21300000, guid: 189ce6a28c0581a41b03d534c9b8959e, type: 3}
+    - {fileID: 21300000, guid: dfa0c69a6671702459cb02dd1c3202de, type: 3}
+    - {fileID: 21300000, guid: 3a5142fe1528c7742b281e5272ef08e9, type: 3}
+    - {fileID: 21300000, guid: 19971473b7a903f46948a6480b57f2f2, type: 3}
+    leafB:
+    - {fileID: 21300000, guid: e7cac0dea9dcc7f488edac702545e3d3, type: 3}
+    - {fileID: 21300000, guid: fe0c92f3ad67c8f4fb5c1a767dae87b3, type: 3}
+    - {fileID: 21300000, guid: ab1f60d92b224874780eed1122488816, type: 3}
+    - {fileID: 21300000, guid: a18f1516cb5214d4a8b974af1a6e9e06, type: 3}
+    seedItem: {fileID: 11400000, guid: 2617e55c17bf5d145a3bfe095027f465, type: 2}
+  - species: 1
+    displayName: "C\xE2y phong"
+    canopy:
+    - {fileID: 21300000, guid: fa41c223033472443b65080d70dc7539, type: 3}
+    - {fileID: 21300000, guid: c203ca53f87cf9f41afa1d02d758d35f, type: 3}
+    - {fileID: 21300000, guid: be521d2f9eb588d478fa4b7aacdd32df, type: 3}
+    - {fileID: 21300000, guid: ab080b615d13b2045bc8e5393be1c15b, type: 3}
+    stump:
+    - {fileID: 21300000, guid: 66f9a16908c0fd247843049f508ce912, type: 3}
+    - {fileID: 21300000, guid: e1eb2fc795adae54fb4ec2ef14f3995a, type: 3}
+    - {fileID: 21300000, guid: 129d8212a824ed64491c639c31698729, type: 3}
+    - {fileID: 21300000, guid: 102e29c7b99d6fd47b9930281c9da347, type: 3}
+    seed:
+    - {fileID: 21300000, guid: 64ce6e9be09b35444866dc2f9ba0b495, type: 3}
+    - {fileID: 21300000, guid: ffd0f857847194c4882a7b2d71ae8496, type: 3}
+    - {fileID: 21300000, guid: f27ac80321db78847be749b897713889, type: 3}
+    - {fileID: 21300000, guid: aa191adaa5fffc84db49de9d6926a7f1, type: 3}
+    sprout:
+    - {fileID: 21300000, guid: a13fc0998b767b8489b6d5956de3cb6d, type: 3}
+    - {fileID: 21300000, guid: c224fabd03dd4a041a3efcf526c0968b, type: 3}
+    - {fileID: 21300000, guid: 8327e5d9a1024e947a59d55adf6b049d, type: 3}
+    - {fileID: 21300000, guid: e20597e8d40e8074e8cfddaca7924167, type: 3}
+    sapling:
+    - {fileID: 21300000, guid: f00ff187204dca84084c1d2cfe338f9f, type: 3}
+    - {fileID: 21300000, guid: 48c2c2bf36c49ad40ad7ee30283991f0, type: 3}
+    - {fileID: 21300000, guid: 3a6027725687fe144ad247ef27803fb4, type: 3}
+    - {fileID: 21300000, guid: 83532a98c01643b4d9241112c0090420, type: 3}
+    youngTree:
+    - {fileID: 21300000, guid: 8d30ed20fffe36643b753e7db2188471, type: 3}
+    - {fileID: 21300000, guid: 7002033a041b7394ab907c94f04981d6, type: 3}
+    - {fileID: 21300000, guid: 4bef5d3f945ad6d4891e0974fc568d9c, type: 3}
+    - {fileID: 21300000, guid: 5ebfec3a3f6ad9b40b21f639c5cfdc14, type: 3}
+    leafA:
+    - {fileID: 21300000, guid: 70f4acfdc1f1c1241bab146109d3c223, type: 3}
+    - {fileID: 21300000, guid: 04afd9a8dd1577542b1b90786c177cee, type: 3}
+    - {fileID: 21300000, guid: b00052762aa62ab43bbfe01b1baf33f0, type: 3}
+    - {fileID: 21300000, guid: 103088b1e800d0b48b8d43b5931e9126, type: 3}
+    leafB:
+    - {fileID: 21300000, guid: e281a1f8d80a0da4ab2c8c8832fb0c64, type: 3}
+    - {fileID: 21300000, guid: a39a6d09223c43346b548c0ea9b3a664, type: 3}
+    - {fileID: 21300000, guid: 4b5a2520793adac45ac2136bc58ae481, type: 3}
+    - {fileID: 21300000, guid: 223ce41c6e303d248968df462c805f19, type: 3}
+    seedItem: {fileID: 11400000, guid: 6418180fbb4abd042a74fcab06accb14, type: 2}
+  - species: 2
+    displayName: "C\xE2y th\xF4ng"
+    canopy:
+    - {fileID: 21300000, guid: 56731de04cc4aab43bb47f9033c34863, type: 3}
+    - {fileID: 21300000, guid: 41d73f491bc4163428c65d390be5e023, type: 3}
+    - {fileID: 21300000, guid: e91b01a8bf4d9d642b6b40a2a292f428, type: 3}
+    - {fileID: 21300000, guid: 2d657860573457748923683ace332527, type: 3}
+    stump:
+    - {fileID: 21300000, guid: 6f76ba034a9d56a4499e0a43fd8c5945, type: 3}
+    - {fileID: 21300000, guid: 98b456901c90fe54bab1b4b476acede7, type: 3}
+    - {fileID: 21300000, guid: eb255c7a98a950d43bc4a53d12e05ff0, type: 3}
+    - {fileID: 21300000, guid: 84cf553c56c01a048849f6bea140a26b, type: 3}
+    seed:
+    - {fileID: 21300000, guid: 7ebe52b66d5298b418ba6f86b7e0fdb2, type: 3}
+    - {fileID: 21300000, guid: 91ff5a7fe45d94649a27699c8f89ac9d, type: 3}
+    - {fileID: 21300000, guid: f2c1a0ba3921e824b9caec608de5119c, type: 3}
+    - {fileID: 21300000, guid: c7fae312a17a7634287b4ef44591590e, type: 3}
+    sprout:
+    - {fileID: 21300000, guid: 9c94206d8b38e9f4188cfc2a3322b4fc, type: 3}
+    - {fileID: 21300000, guid: 89e92b7ae26715c43bd265c082f9dc07, type: 3}
+    - {fileID: 21300000, guid: 6463ad2195e8d324ab71a681a8ad7628, type: 3}
+    - {fileID: 21300000, guid: 943f7056047d851409bf36985b5f97b1, type: 3}
+    sapling:
+    - {fileID: 21300000, guid: e0d55bf96bccae4438b5eff412895578, type: 3}
+    - {fileID: 21300000, guid: c7eb92b0b5c7fe24aab66c065a5fcecd, type: 3}
+    - {fileID: 21300000, guid: 83df1305b7c38f34bbdd6b5be39197cb, type: 3}
+    - {fileID: 21300000, guid: 7c0f8254a8308f14db847b90812910da, type: 3}
+    youngTree:
+    - {fileID: 21300000, guid: 95e3101688d430b4884c0c76511aa9f8, type: 3}
+    - {fileID: 21300000, guid: bd377df6c48fd0c468ce81bc8706b9a1, type: 3}
+    - {fileID: 21300000, guid: 661841db7c393dc46be287491b90a96e, type: 3}
+    - {fileID: 21300000, guid: 357e1cbcb783c99409e999b484dc4372, type: 3}
+    leafA:
+    - {fileID: 21300000, guid: 80da64f4c2a4ae14586b4c3469de1549, type: 3}
+    - {fileID: 21300000, guid: 9a838aedc66f88e4a90647284520dcae, type: 3}
+    - {fileID: 21300000, guid: bb69b80c7351466449227cd1f5888968, type: 3}
+    - {fileID: 21300000, guid: 96713d7e7f3cbb846962d1fe4d718317, type: 3}
+    leafB:
+    - {fileID: 21300000, guid: 875ed2531de5df340979e67693ac3904, type: 3}
+    - {fileID: 21300000, guid: a53a3a63aed33a24cae73e9a43cd2f80, type: 3}
+    - {fileID: 21300000, guid: f7ba373e6265f2642822073ea1845bd8, type: 3}
+    - {fileID: 21300000, guid: 61e4f132855b34c4a818c7f1e71e0084, type: 3}
+    seedItem: {fileID: 11400000, guid: b958a7385c220f74e9adc14c7c29a860, type: 2}
+  shadowSprite: {fileID: 21300000, guid: 85e1b9d56cd6f4f49b21fe275c3ac1e3, type: 3}
+  chopSound: {fileID: 8300000, guid: 44849c5be63e8d341993519314578d83, type: 3}
+  fallImpactSound: {fileID: 8300000, guid: 7440969e16dbd1748ab1050169489edb, type: 3}
+  woodItem: {fileID: 11400000, guid: eb648f7c1bc77184e978c230f622d285, type: 2}
+  sapItem: {fileID: 11400000, guid: 41e20eca4d98f2e4aa33120cce2bbaac, type: 2}
+  matureWoodMin: 6
+  matureWoodMax: 10
+  matureSapMin: 2
+  matureSapMax: 4
+  matureSeedChance: 0.85
+  matureSeedMin: 1
+  matureSeedMax: 2
+  stumpWoodMin: 3
+  stumpWoodMax: 5
+  stumpSapMin: 1
+  stumpSapMax: 2
+  youngWoodMin: 1
+  youngWoodMax: 2
+  youngSapMin: 0
+  youngSapMax: 1
+  clearedToSeedDays: 1
+  daysPerGrowthStage: 1
+  stumpToYoungDays: 3
+  growInWinter: 1

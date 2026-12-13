@@ -1,0 +1,6 @@
+PASS
+Source: Assets/Font/m5x7.ttf
+TMP font: Assets/Resources/GameFont.asset
+Labels configured: 224
+Font references updated: 0
+Text content, font sizes, IDs and transforms preserved.

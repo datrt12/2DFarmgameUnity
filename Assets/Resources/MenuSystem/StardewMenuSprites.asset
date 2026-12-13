@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6c5be60ad9e55234bac397dff78d0dce, type: 3}
+  m_Name: StardewMenuSprites
+  m_EditorClassIdentifier: Assembly-CSharp::FarmGame.MenuSystem.StardewMenuSprites
+  menuWindow9Slice: {fileID: 21300000, guid: 809618cf3cebee840b3baed527e25205, type: 3}
+  menuDividerH: {fileID: 21300000, guid: 48c0ce35a34de5146bdec47d845f8182, type: 3}
+  menuInset9Slice: {fileID: 21300000, guid: 99d6d53d365841041848385cecf41867, type: 3}
+  woodFrame9Slice: {fileID: 21300000, guid: 9844084f9bc7a6746b910b127accc003, type: 3}
+  tooltipBox9Slice: {fileID: 21300000, guid: cb0b2d1450a01f3488033203c9cc8665, type: 3}
+  portraitFrame9Slice: {fileID: 21300000, guid: d82956aaecc4916448a0fe0c3e1e3737, type: 3}
+  itemSlotNormal: {fileID: 21300000, guid: 6190639dee9077349986f8daf51b6506, type: 3}
+  itemSlotSelected: {fileID: 21300000, guid: f30f3afe1f91c8c449a74787a4f99ea7, type: 3}
+  itemSlotLocked: {fileID: 21300000, guid: c0d1e5ff6f84d0447b0edf4d1b41200b, type: 3}
+  trashCan: {fileID: 21300000, guid: 14d608d508a641f4c90e9f0b94eefa57, type: 3}
+  closeButton: {fileID: 21300000, guid: 157500cc6993fd94584806489c747190, type: 3}
+  okButton: {fileID: 21300000, guid: e1d4f7df1f9bda94da97d9b130b952ab, type: 3}
+  cancelButton: {fileID: 21300000, guid: a4daf83b73d25af4695dcf4fd256fa6c, type: 3}
+  portraitBackground: {fileID: 21300000, guid: d13b4e308d1fd4645a198fc3371f7214, type: 3}
+  equipHatIcon: {fileID: 21300000, guid: e21e51b1293f1e845b5628baba2a6eaa, type: 3}
+  equipBootsIcon: {fileID: 21300000, guid: f654c0dba8e32064bafae1ab28c7162b, type: 3}
+  equipRingIcon: {fileID: 21300000, guid: 5773e2c8ad6d05545949238d14a197d9, type: 3}
+  tabInventory: {fileID: 21300000, guid: 595d4b31141e4a14dad8b0874462c330, type: 3}
+  tabSkillsBlank: {fileID: 21300000, guid: 1bd4013f5b4b5504caab38110615f03f, type: 3}
+  tabSocial: {fileID: 21300000, guid: 78b84148b0b71fe419f57477967ac6b5, type: 3}
+  tabMap: {fileID: 21300000, guid: b8205b0b1978f504fa7bf2de84a50631, type: 3}
+  tabCrafting: {fileID: 21300000, guid: 428d9ab650367f74286f342f7804bb7a, type: 3}
+  tabCollections: {fileID: 21300000, guid: 60182cd149c386947b6fef5968f0f14f, type: 3}
+  tabSettings: {fileID: 21300000, guid: fcfd812396be8a54ebb35539a44c7df7, type: 3}
+  tabExit: {fileID: 21300000, guid: dbb819b42b6d5334ca6bee1cc43b024c, type: 3}
+  skillFarming: {fileID: 21300000, guid: 6443dffb394b1c948ab256c19dfeb8f3, type: 3}
+  skillMining: {fileID: 21300000, guid: 89ff651d5baba3e43966aaf8734d2fb1, type: 3}
+  skillForaging: {fileID: 21300000, guid: c932c5d60702fe348a2b8d5a84feacb1, type: 3}
+  skillFishing: {fileID: 21300000, guid: c17b9b0ed9107cd46ad0e7c501d57bfb, type: 3}
+  skillCombat: {fileID: 21300000, guid: 288ea1e06fd11364aa7e2b132c8c8768, type: 3}
+  pipSmallEmpty: {fileID: 21300000, guid: f1a0a886d11837744ad405d757bc630e, type: 3}
+  pipSmallFilled: {fileID: 21300000, guid: 6cbae4fe44922b342b6e06a3da02de0b, type: 3}
+  pipBigEmpty: {fileID: 21300000, guid: f10fb4688126afc4bac81c2fbd4a8dcb, type: 3}
+  pipBigFilled: {fileID: 21300000, guid: dc53ea6ac74f3ad4386cdcb3ca6c45a6, type: 3}
+  levelUpBanner: {fileID: 21300000, guid: 8e3c260f38d60a44296c1411610c61d1, type: 3}
+  goldStar: {fileID: 21300000, guid: d2691a57538fa9d4bb9d4650936cc844, type: 3}
+  smallGoldStar: {fileID: 21300000, guid: 4d0e65cb1afefdd4cbd6aa71cafa2823, type: 3}
+  worldMapSprite: {fileID: 21300000, guid: 0f5e470367c2cb940a0018a80d228279, type: 3}
+  buffFarming: {fileID: 21300000, guid: f15df637a82f53f45ad98944bca19068, type: 3}
+  buffMining: {fileID: 21300000, guid: 9a30acd1fcb1eb740b15eb1f30abc295, type: 3}
+  buffFishing: {fileID: 21300000, guid: 1b6637bba3146464c9eae2b4678a7d12, type: 3}
+  buffCombat: {fileID: 21300000, guid: 471dffd9597fd8242bd6b3117d6af705, type: 3}
+  buffGreenThumb: {fileID: 21300000, guid: e68ffe3da3ad6ac46918b0c477aeeb59, type: 3}
+  buffBountifulHarvest: {fileID: 21300000, guid: 1d863549c2a6f6144824e666900f625e, type: 3}
+  buffMasterCultivator: {fileID: 21300000, guid: f5e4cafb3280ab04f9f7c073745593ef, type: 3}
+  buffGoldenHarvest: {fileID: 21300000, guid: d654a8b2bc7d08643a3e6b2223c3d1e8, type: 3}
+  buffExcavator: {fileID: 21300000, guid: 4d9d8768d0e5a8940acd46b8872f61a1, type: 3}
+  buffProspector: {fileID: 21300000, guid: 09139bb9b35057f44a9ad5dddc438d90, type: 3}
+  buffMasterMiner: {fileID: 21300000, guid: 9a30acd1fcb1eb740b15eb1f30abc295, type: 3}
+  buffGeologist: {fileID: 21300000, guid: 411a3c242aaf3ea4daa2425cfab0e9e1, type: 3}
+  buffWarrior: {fileID: 21300000, guid: 471dffd9597fd8242bd6b3117d6af705, type: 3}
+  buffHunter: {fileID: 21300000, guid: 09139bb9b35057f44a9ad5dddc438d90, type: 3}
+  buffBerserker: {fileID: 21300000, guid: 9a5877567232b714e9088eece9fff339, type: 3}
+  buffTreasureHunter: {fileID: 21300000, guid: d654a8b2bc7d08643a3e6b2223c3d1e8, type: 3}

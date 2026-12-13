@@ -1,0 +1,962 @@
+﻿[
+    {
+        "File":  "Assets/Vung2.unity",
+        "SHA256":  "B102811023219F67C171FB1F4E78CC1172AAED5797E1742DECD1631A6C6A65E0",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets/Data/TownDefinition.asset",
+        "SHA256":  "53C7400A19A31B75B5C43834847D03A0009AE25E369C2A5474586DF956663E7F",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets/Data/TownSeasonLibrary.asset",
+        "SHA256":  "7B102CCF379A328B4FBF31A0D984B1D97C2F68608237075C29C987F7B7EEE906",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets/Data/TownSeasonLibrary.asset.meta",
+        "SHA256":  "BAAD9C17E3E468C570A54D41F1F3527B7E08DDF86C2F8B1AA87EC4ACE843D396",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets/Editor/TownBuilderEditor.cs",
+        "SHA256":  "60295C69D39154D25FF6391C6126165D678ACB0B07AA6DE0912FA1A88925F43A",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets/Editor/TownOrganicBuilder.cs",
+        "SHA256":  "AF3E9FEE2782AC3A1E38A4A89466DC12E9DCFF25798ABA06F71481A2D9B910CD",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets/Editor/TownOrganicBuilder.cs.meta",
+        "SHA256":  "49F1CCC4F4E7EFEFCFF9144E1CAB6B3CFC22AEACBEB27374CBD5B45B4FCD4CA2",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets/Editor/TownIntegrationChecks.cs",
+        "SHA256":  "CDA71F3E5C614F94935B4ABD634E03E6DD14BD3E4F5E91C1D7556E7022A263B6",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\bloom0.asset",
+        "SHA256":  "C0A955249B75DA587BC8E5057629B6B0E31FB06B1816FFFF78AAA632635C64EA",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\bloom0.asset.meta",
+        "SHA256":  "F95CFBAED1F5F27C7C61FE3C5D6A201D2BA6B2C6CFCC98612CD9E4F1D9B65C19",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\bloom1.asset",
+        "SHA256":  "D200872723907A3AA4808CAFC057421986D6700752A4A0EFA9C4E7F40BB434BC",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\bloom1.asset.meta",
+        "SHA256":  "107FE788748A1AE86BB32E3267F6F3D3CD0CBB6ADC9D3E0C189962515C412D5A",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\bloom3.asset",
+        "SHA256":  "3C04AD5257E0127FBE6EA0107DBF0E874ACBF93AAC9F48A9F670B08F1ED8A9CF",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\bloom3.asset.meta",
+        "SHA256":  "85D3B98CBE290D7F0B5EC5663CE7931F4F26649E61E6B6C74D89AA7B5DD8929B",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\bloom6.asset",
+        "SHA256":  "33266D257857A67F5F5C9AA15242275908F723C4CE6AB933039B0CAB71BB9E85",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\bloom6.asset.meta",
+        "SHA256":  "C07B78226F2FFED94580445E9859E639D172193E2DB1E22465B01404E115A5A1",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\Exterior.png",
+        "SHA256":  "1BF901A308C871C00EC9D41D115CD294BF7DA4B7CF51171B18570E6827A2656D",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\Exterior.png.meta",
+        "SHA256":  "78C197CD6A8B1EF88BA48DC712BE0E59CE548B566FB8FDE8972C8AAA5A58E40C",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\flower0.asset",
+        "SHA256":  "F441F8DA2163B454D73D339287CF983210FDF25DDDD62D4066510A71ACB1C137",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\flower0.asset.meta",
+        "SHA256":  "3104F66E42AA57029D9FA35FEE26EAB2B609536D3D9445455D6EEC702855BE39",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\flower1.asset",
+        "SHA256":  "7F6B2322B1406B4F346E0BD02BD7B5CD945C2DFE4352B75DFAD166A304E2620B",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\flower1.asset.meta",
+        "SHA256":  "EFF1906902865D1D9FDFCA0A3B066AD428A2A42FED3C193A0AC849EDD44FCA82",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\flower2.asset",
+        "SHA256":  "B3EDB176D105E787D07367665D15D5A0C03B05A5DBC66575BC5A2E44ECFC58EA",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\flower2.asset.meta",
+        "SHA256":  "11F2F37480B687C9AE709087F03820D79D577CD46B99B08BC8F85F7FE8DBF95D",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\flower3.asset",
+        "SHA256":  "4080339C1730113C9F0063C14716A6EA95F9C28B715E26DF9748CB55B31F6521",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\flower3.asset.meta",
+        "SHA256":  "4AF5CDDD1FA99C5E65A1C5C12A295AC897C76E32DDEA88CB2C8F716D53661205",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\flower4.asset",
+        "SHA256":  "B8E16E5B531E46E4DE22B81DB1AEF89991770B9C1407F9A0BDBD3FAC3A4A818C",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\flower4.asset.meta",
+        "SHA256":  "388D7D194E84D041F4B9241A083AA2CA275E357DFAAED43D100B293E28020EE0",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\flower5.asset",
+        "SHA256":  "B1910005D7A6B318824CD2395C797BC6ABB04A4FD45C628E87D3CAF083770CC0",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\flower5.asset.meta",
+        "SHA256":  "C10F8208A4BDB1251AE773ACDDAF0C58DBF5D8491AF154BA2EC802B34FBF9997",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\Gate.png",
+        "SHA256":  "6787C6E22A4D44CEEE4F158309B2519707BDB70C59ACA00B3D49006CADCCA06E",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\Gate.png.meta",
+        "SHA256":  "CDC6E55489BEA875DB6DC045EB16FB4D97A967A10E4421B10394BC29CFF59394",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\grass.asset",
+        "SHA256":  "7FAC81BDF16CCBDDA00775E6CCBA8F641ED961311A228E5F105A4ED897C17352",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\grass.asset.meta",
+        "SHA256":  "40C0A6A68192F10F84F10C7C9BECB45BD5D8186747C9843B6045E4313D7FF4E4",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\GrassTile.png",
+        "SHA256":  "69F658676FAD349C588F73DE74D00AE99615634963BCB445FD62652849F19E9D",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\GrassTile.png.meta",
+        "SHA256":  "DC9F07109E404489822A241BAC8B2DF96B07C3E8E90B0839A762CC02EF2E8F7F",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\Ground.png",
+        "SHA256":  "E111065065EDF806E7E893330086E68EFC8755175D92F14D087B42D40A331E16",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\Ground.png.meta",
+        "SHA256":  "D8205A06536362DD7EA9EDEAE5B87CB89A3F5C8F19493E365304901D08C4026B",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house0_season0.png",
+        "SHA256":  "EE1E5EF265E8ADE8FD73E70329F024F3FB1854C9A79FA42F1CA34B7181017B88",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house0_season0.png.meta",
+        "SHA256":  "E8F660E40E57AEBD781F01CE01ACEB86E0AB207FC9B660DD57CE65EEBA4D9E66",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house0_season1.png",
+        "SHA256":  "0BC29EFD96F33E3F736D88007D91B4FCEB0CEB42E553FCB5C22E006DF0FEC372",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house0_season1.png.meta",
+        "SHA256":  "A238EFF511384CADA95F2105BE2C38E13444FCC8C2D9CB91111EC882E71A608C",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house0_season2.png",
+        "SHA256":  "374EDF7998E5D986A4067705A0884DFDC56287F4A67A62035AAF9B8C6C1EAFCE",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house0_season2.png.meta",
+        "SHA256":  "FE29A161AF5B9C33039AEA898DF224D92A8D93E1E36157CB197B74F884B430B0",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house0_season3.png",
+        "SHA256":  "58C344F248C30DF91090C1BE4EDACDFCA095D437C1A77C2FAA11CB17AC010516",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house0_season3.png.meta",
+        "SHA256":  "722D705881D3EAE8C38070087EAF00CD3E2CD9F04E66049E96F89841C7ABBF0E",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house1_season0.png",
+        "SHA256":  "8F547F6E36C6419F669F8B95D2B3C46637AA6E7070B3FDEF20B50AFA0C988032",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house1_season0.png.meta",
+        "SHA256":  "61B751ECC9F55B5CA7ADDACB387C0BF6A4A168E424294E3C172DF992BB3D96ED",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house1_season1.png",
+        "SHA256":  "7DA61C2EA33FA6704C24A83FE79478CCF06767429BE8A3AE45F61806A93C8680",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house1_season1.png.meta",
+        "SHA256":  "73EBED74591F36769A256E7B86DCE7BF56027B8234E79242B51E54B7BDEDEC7D",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house1_season2.png",
+        "SHA256":  "9CB20C51BDCB05A61AA3C87A2B145F2D642BC357C77F57BE22F3CE30DCB7AC5A",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house1_season2.png.meta",
+        "SHA256":  "948CEEDB99C2F8E85BAF6CDA2BE8116F773845CC264DB239DCCC6B8F376010FA",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house1_season3.png",
+        "SHA256":  "2B348BAA4CAB7511D70196F719EA6B94F5AA658A8811AF19DAC9318933F6C7E3",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house1_season3.png.meta",
+        "SHA256":  "F86B4EC6D41C57BB48D21225F463945AC38E1FBECC99DA6FD7A9DE00C3931E27",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house2_season0.png",
+        "SHA256":  "48424B34CB2F35726325F418D5C1F4C11AC2C53C392AFFD58FEDC8E27B2533AC",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house2_season0.png.meta",
+        "SHA256":  "21043F0FD06DA8FF12C99EFD55B669D798C47CF1248F84D17F592B226C765C34",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house2_season1.png",
+        "SHA256":  "0755DF84B4F6B19DD48CB93E94865B35E3C4B9721827B5A12B50E2B24C567E38",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house2_season1.png.meta",
+        "SHA256":  "3FCD8035E7C6E468B772D6268B7A5F62062EB98776741BB2C93348C9FCC054C1",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house2_season2.png",
+        "SHA256":  "891D248B43BE86413146AAAD1F5C237F85F233FED294064229D542A38E46D5DF",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house2_season2.png.meta",
+        "SHA256":  "AC59D36DB3F1C7EDC8262CA78C8B5304B73A73D4E67107A13AAC1F003DF4FF01",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house2_season3.png",
+        "SHA256":  "6FA6A6FA7B251FFD584CAC6F1EC4E320C9228877FB29EC06A2E7ED15CF1F9067",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house2_season3.png.meta",
+        "SHA256":  "721896D3239393D0A10D323D64B0A1C96CA7D7FB40307369C3C73264A73BEDE1",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house3_season0.png",
+        "SHA256":  "156363D193B4DB68F86570DC20FE37F21C92BEE4AB079934CF9A9F77FDD94C9A",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house3_season0.png.meta",
+        "SHA256":  "A177D4FF183B73D70FBE9C4D89B576C9E826FCC777186684CDBEED09E560B670",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house3_season1.png",
+        "SHA256":  "AF5D09A817CA5084908A97AB1238CED3B824EB96F6B79CE348DCD645CFDCC9FF",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house3_season1.png.meta",
+        "SHA256":  "19B4A479C30C350F00A64AAF7F275B34A95752AF6066A5469D41A9997834FED6",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house3_season2.png",
+        "SHA256":  "4A75DD0800562D8B8D1B1C4073E4ABA7DF669D7698C585A407BA1E2EF63DC29A",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house3_season2.png.meta",
+        "SHA256":  "13BBA76DC823B286F24182D9E595E8F8DD216B7C85B7DF861DD914B4964F8FB8",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house3_season3.png",
+        "SHA256":  "7FC1A2ECAA4D434AAB4FA4901A01E113FE069AA3DB5FB4BF2430806CC5B6EF53",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house3_season3.png.meta",
+        "SHA256":  "C76F337CA8A0A1B0B09B3AE4AFA10423A52888D830E5DCAC21404A639CFCBC44",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house4_season0.png",
+        "SHA256":  "E2F6961A75B954C712FE853DD56F5430956279D494EDB33F5C4A1B98C84CBC00",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house4_season0.png.meta",
+        "SHA256":  "4F662B57E67D791F028FCB51C21C0D57F7D7A15DD52CE503F41012B6883AE7F1",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house4_season1.png",
+        "SHA256":  "57734F7C847261ADA70B99232965B32028B7E34B3FD4BDFEDA10C7E8A95CD591",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house4_season1.png.meta",
+        "SHA256":  "DA99AB14908B17F7EEB80CC903E0E0AE784C6E874E4A8D4A2272203EA570D8A6",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house4_season2.png",
+        "SHA256":  "3D2D20F00753948B08846312A265868549F5FF1E6093770998A626DD7E0867CA",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house4_season2.png.meta",
+        "SHA256":  "A4A2B897B3EF71CDB71C8CABB9034A90A164D94BAD6D163B2D2840E60F16F68A",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house4_season3.png",
+        "SHA256":  "2EB275F7DB67D8AAE6FCE49BD2CED2AFF18171F15181E9406AFD30651C75705E",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house4_season3.png.meta",
+        "SHA256":  "7071B9A8BFCC41A67987B9D40A8D924C9D350DFE656370449D6DA8DD0AB8F0D9",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house5_season0.png",
+        "SHA256":  "0AB20210A9370FC65295145AB9B91722DB326E916A8A2DA964CCCB342CB5C7FA",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house5_season0.png.meta",
+        "SHA256":  "C4524ED757F8092C2B1794080BC299092856006F2538FF873D4A6077E84BF062",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house5_season1.png",
+        "SHA256":  "2E396045DE24C215346212394447550EEDA88C039DCFF5B76E2DE4B205EDEFCC",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house5_season1.png.meta",
+        "SHA256":  "DCFDE5585A664F060FDC943C6AF0590A77F08F1D3E4477DA910F90BC495AA030",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house5_season2.png",
+        "SHA256":  "B26FE1A8104B05CACD14D11C607346B046D4A3044AFC85CFB885CA1756CDB512",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house5_season2.png.meta",
+        "SHA256":  "565401CD5DEBAF57C51403E642067B7D6FD49402DE883E229979B2B841B47513",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house5_season3.png",
+        "SHA256":  "1E2D392888DE730C31937F8AEFFCA75EFEEF8CC479A5F012506B8B94C87DC142",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house5_season3.png.meta",
+        "SHA256":  "4B434B0F7D80CE2A9F9F0D9C01642767D4F06AA8806CBF25213BA68B3EC668E3",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house6_season0.png",
+        "SHA256":  "6BBDD77F14CA5E7E4A10512EFDCE23168B48552CD67143A542F4BCDC2F3D399F",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house6_season0.png.meta",
+        "SHA256":  "20011ECE7DAB675877F7C40765A2520DA590F9FD9ACE40102AEEACE05B90FD21",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house6_season1.png",
+        "SHA256":  "73C0905072AAA39607700F54E58E329927815898F7A14DB613B4CFBCC73A5331",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house6_season1.png.meta",
+        "SHA256":  "FF331F623BAA2D2C004B07EA20D710D24CCC6445CA931B499F97798AA4A5448D",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house6_season2.png",
+        "SHA256":  "A213E6C169EA2574C796B7C667DAEC243B1E5FE35385EE163ECB7AF0D06B92BF",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house6_season2.png.meta",
+        "SHA256":  "3A7B39D9A58380D93B32DD1F278ED7A48821D31888201CFD965B345C1FF83CE4",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house6_season3.png",
+        "SHA256":  "125395213BC700D4DE2BFE7719B431FFC3496F9474CDC189C0CE4842BBB5A64B",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house6_season3.png.meta",
+        "SHA256":  "E274C6E7453AE8A1F743158D4AC2FE4E5CC92889DF093F8A6AB63CDAD260D2B9",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house7_season0.png",
+        "SHA256":  "A6580B9897BC71D49A216FC1444246E6A32D0A0EF138B441E7D6BCE3477E4A2D",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house7_season0.png.meta",
+        "SHA256":  "10267F8ED7E9A101007E215C4968D855BC355CAD889B8C30424341BC66B5704E",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house7_season1.png",
+        "SHA256":  "8970656B2F851F7542BA0B92AD180B6B8994A970A9136FD610B574111557AC8D",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house7_season1.png.meta",
+        "SHA256":  "2501BC58C6FF8AF5756C79E097B54DCD91E406D0CF854E1D7F74D953E79800B8",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house7_season2.png",
+        "SHA256":  "118DBF72BEF17C373D0ECC1FDE7F272E5FC29579DAFD00E64CC0E8713132CE1E",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house7_season2.png.meta",
+        "SHA256":  "F4C381BBCBEE047A64F7AB4E207E18136C49213C6885ED94F6D26204EC814E08",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house7_season3.png",
+        "SHA256":  "C55C327ED30411EF97945A478B45D3D2D1A954792C93EDFF83FD9384B5BBC6E9",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house7_season3.png.meta",
+        "SHA256":  "88DC011F23F43244C800A8608AFE1A23175494166949219E0949C180251CF940",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house8_season0.png",
+        "SHA256":  "1AD7E8E4C70D0081CF2D3C25F472DC6E00E96E583E83B9EC6EDB8C6B56FEC39B",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house8_season0.png.meta",
+        "SHA256":  "46EB568D7607C8F7A5515037112B445F3126A1A1C20F2BD94290ED7E1AEC2290",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house8_season1.png",
+        "SHA256":  "B5092457C6E448A7F7C88EC0F27F041988EBB535FA751550F4DBFE8AA1B53FBD",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house8_season1.png.meta",
+        "SHA256":  "68EB72668B8631E9373DA6A3C8AA75E34692076D876A62A3864F31ACE127AD27",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house8_season2.png",
+        "SHA256":  "26726C3059617DC4AC088FD2135404D49850165B1C730B3856E1524B3A5D7436",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house8_season2.png.meta",
+        "SHA256":  "05911C501553E99BFD0C6D0CD34F493338E6A2388E9F8066F888C6F9B0D43F82",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house8_season3.png",
+        "SHA256":  "9661656562801017B2470B873F457B848C08F37A49370EC8C4A0E4A8C66A03EC",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house8_season3.png.meta",
+        "SHA256":  "3DD14BC083D8B408F7CAC69486CB61A1F7396A94AB6FB6BD90F61AE2E05B6DDF",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house9_season0.png",
+        "SHA256":  "2B8217CF733117FE1958728FB1B3D89CF619690C8CAEF804BC801416373AFBD0",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house9_season0.png.meta",
+        "SHA256":  "6E07735F1FD04BAD7D943E25F56701872A932CADD0FFE325BCFA1AC2B103A45E",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house9_season1.png",
+        "SHA256":  "982B7809701AD0DAE9C65D44B8DB6E616BD6B2E0B2F838832ED3D725BD2D0B32",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house9_season1.png.meta",
+        "SHA256":  "9DA965D22442F19F00C076B24133CA334E80B21DC78160D6258337B86ECEDE94",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house9_season2.png",
+        "SHA256":  "4C26D8B4E714636D0A99AC6C40FB7B719CE33F0AD94E73AD3216DFA186918039",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house9_season2.png.meta",
+        "SHA256":  "0A0D78A813E905CD86606EF3950B7E2AA23CEAB383BD89E0431995735C8AE286",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house9_season3.png",
+        "SHA256":  "2CA5384C28036AF5EE976C2A6D400C33A3570A293E95718748A2D0F85D11F46D",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\house9_season3.png.meta",
+        "SHA256":  "FB609E5B6C42DC8A53D1C7997FB195C4467B127F602EA86D414888512EAEE0AA",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\Interior.png",
+        "SHA256":  "95778EDE42C69814996FC1819C5419EE203107339795BA42DFAED11CFCC965B7",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\Interior.png.meta",
+        "SHA256":  "453054C90696B53B09FCB209078DA2CD33CA93CB37EE42C35BB0E87C5B21DA3B",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\road.asset",
+        "SHA256":  "7934ED0CA8FEE8B5BE600A79D3F4EBED2C46A0437CC1294E4BD0C1B582194F6A",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\road.asset.meta",
+        "SHA256":  "6BF7FF2CA38E7D53E2C5D19E9E90AF974F964EA7CC8852282911E481FDAB512A",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\RoadTile.png",
+        "SHA256":  "0784F9379946D4EC35EDBC23E9E36D414ACF82B72ACEC4F891A487A555C0A3FF",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\RoadTile.png.meta",
+        "SHA256":  "BF257F27C743F81B3071187C16CA11A2C4758DAA309A7521F26A109AC16F31B7",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\Season0.png",
+        "SHA256":  "CFF81CDDD93E8D0C49ECA02ABD12FD9C6B08995CFD1E52329184A2D6640FA104",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\Season0.png.meta",
+        "SHA256":  "0902A32DB9A9DF9DA2AAF3A6EDA8B5C7A184D059B11D9FD7E56728E44875C6A2",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\Season1.png",
+        "SHA256":  "1BF901A308C871C00EC9D41D115CD294BF7DA4B7CF51171B18570E6827A2656D",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\Season1.png.meta",
+        "SHA256":  "F48D34F2E437FEB50EECF819DF704C4C8BEE0B6532F11A5301496A2E446E1FE7",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\Season2.png",
+        "SHA256":  "222084C6C3BE932152796B579FED4419DA78378F6ACD5287FDAA3EF1B4A9CF39",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\Season2.png.meta",
+        "SHA256":  "0574E6EA8B841D12619C4D20C3525BD77BBC420E6F781E7A83B64E9FF38AA25A",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\Season3.png",
+        "SHA256":  "059D5EFD30818A09373BE41E502BED901527A43614A9229C884FE744DD1E46B4",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\Season3.png.meta",
+        "SHA256":  "52EB1CDB391B23C54772B93FB7E9CA2495380DE6F366C09DB913C913D2A4C1EF",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\SeasonGrass0.png",
+        "SHA256":  "69F658676FAD349C588F73DE74D00AE99615634963BCB445FD62652849F19E9D",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\SeasonGrass0.png.meta",
+        "SHA256":  "537D3624FF6E658ADD95479BE9D6B802AC77A781A01FC53B71DB91238130534F",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\SeasonGrass1.png",
+        "SHA256":  "69F658676FAD349C588F73DE74D00AE99615634963BCB445FD62652849F19E9D",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\SeasonGrass1.png.meta",
+        "SHA256":  "34E3D160A1DE8839648D8B5DF78E2C4B987B67531EF78C2880B769FB7AA1B76B",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\SeasonGrass2.png",
+        "SHA256":  "69F658676FAD349C588F73DE74D00AE99615634963BCB445FD62652849F19E9D",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\SeasonGrass2.png.meta",
+        "SHA256":  "05BB9631ECCF0A8B8897DC4E228670C6C53D4A604D617D9DC407F3D89A8EB7D3",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\SeasonGrass3.png",
+        "SHA256":  "DB993F2D24618C82972FB8A7BC2C85A44CC6C2F8C34609CA0AF3A0E4C34C15A7",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\SeasonGrass3.png.meta",
+        "SHA256":  "6C86E20669EB303EC7A39B092573C4C272E05CB1C2BF7E2ADAC65F37BB8FE2A5",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\seasonGround0.asset",
+        "SHA256":  "DB8DC145D23CC14375F3FBC1847720BBA28D66D945DA1384751CE2E413CCA8C3",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\seasonGround0.asset.meta",
+        "SHA256":  "B30991C70F67B381BA718F6C042BC808F1935F519B138EE279E540509ADE727E",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\seasonGround1.asset",
+        "SHA256":  "904B423F9D864E1D5D3D82FAF7803CF458DFFE77D54D62F48FCB3AE0CE620C55",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\seasonGround1.asset.meta",
+        "SHA256":  "EF049F18D0659A061E8008A347FA27C0F4E42299779A3CB4CD856911B2900AC3",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\seasonGround2.asset",
+        "SHA256":  "7E2C808FC73C61A1DC3E8F18CEED42619A7BCD8D183099ACCE998233676C0FD7",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\seasonGround2.asset.meta",
+        "SHA256":  "21268542754450E74D492C557021DD84FF4B1BCDB81261659DAF0B7D165C2896",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\seasonGround3.asset",
+        "SHA256":  "3F76BD81A2189DE8F2A2D76234FB5101336E783910DA55BDB0F8CA9C794C154E",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\seasonGround3.asset.meta",
+        "SHA256":  "9B6BF73F67E3D953BFA272F058E8015E153CC88023448E4B76F5E14BF79E0D87",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\tree1_0.png",
+        "SHA256":  "2AFE68CBC0AB09A428E3CA4ABCC6EC6B3F4B0722E20E582682B28B2A317FEB60",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\tree1_0.png.meta",
+        "SHA256":  "5E0C00AC907DC85F4633D498EE25B58DB6BC9D0752D773393B1A9F9BF4C1B298",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\tree1_1.png",
+        "SHA256":  "2AFE68CBC0AB09A428E3CA4ABCC6EC6B3F4B0722E20E582682B28B2A317FEB60",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\tree1_1.png.meta",
+        "SHA256":  "AF2E2CC69553E0AB221598351881FC2FF6C4C0E4D3BC0041469A1093AAD5F930",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\tree1_2.png",
+        "SHA256":  "2AFE68CBC0AB09A428E3CA4ABCC6EC6B3F4B0722E20E582682B28B2A317FEB60",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\tree1_2.png.meta",
+        "SHA256":  "63AA4F90026E5773120832489CB26B99B6884C2767067F9E4DF5288BDBF12755",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\tree1_3.png",
+        "SHA256":  "C44D4B012F7099AE2AC7794E7A8259A016AF9E03170C4991877487EE2A9AD6A9",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\tree1_3.png.meta",
+        "SHA256":  "F5F0FC244BDA9B9F5546D9C49E13239C5C6AC1EBBFD188884552D9F18E66095D",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\tree2_0.png",
+        "SHA256":  "D3F5FC4807263604D00C41C30DF81BAF5792AB83FE194B3F99915F04435C8AD0",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\tree2_0.png.meta",
+        "SHA256":  "BBB45A9C7239BB668ED80EC8FEA2341F6019A6B00A26A3CB61E7A6F8D403BC00",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\tree2_1.png",
+        "SHA256":  "707335CD5EB50A081D446F7270B99FC1982FFBE1239EC605DF36D2CFDCFE4228",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\tree2_1.png.meta",
+        "SHA256":  "9F9007C2DF2789865282D527B22CD60941C6EAF663E1D915851C60EA71C08584",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\tree2_2.png",
+        "SHA256":  "D7191B8EF20E4D8C9A525B3832A3362225F64A39FB5A9907F83AAAFE13492DC2",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\tree2_2.png.meta",
+        "SHA256":  "C43087E8367622D09379F7A31F409886BF796D3697D99CF2930900540063BAE0",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\tree2_3.png",
+        "SHA256":  "5B8F55593E59AF6396EB4204410648C3E1A70150AC85B5E357E9C7599E1E8B05",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\tree2_3.png.meta",
+        "SHA256":  "A1AF9A3079A095E92592571A9B197A4738852BE7D6C4383B6DB23F94EC75716C",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\tree3_0.png",
+        "SHA256":  "CAA700A900BFDC6D75ED72590AF8506F07C55393C0CB8AE01C600EEBD5685846",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\tree3_0.png.meta",
+        "SHA256":  "3CE88FF44D9342B800E33687C9BEE0006C3CD712AC8F1E39D60FC59892703F89",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\tree3_1.png",
+        "SHA256":  "88287A76D16BD77C7A4085399928861C8EC655530F52F99B603AB32BE5057625",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\tree3_1.png.meta",
+        "SHA256":  "CECA584CB7F5F2168F3FE56A50F63934B0EFBB7D30452D5E631A42628741A565",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\tree3_2.png",
+        "SHA256":  "D7191B8EF20E4D8C9A525B3832A3362225F64A39FB5A9907F83AAAFE13492DC2",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\tree3_2.png.meta",
+        "SHA256":  "60A30BAAABC0F5FF1A6B0C7AB8A934CC1A4C40152A8F8464C5D32FFCCB0617ED",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\tree3_3.png",
+        "SHA256":  "8B80276E55809969D0A759FF1623F346AFE312A4C4CA45CF3DC53541B899ED38",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\tree3_3.png.meta",
+        "SHA256":  "3FE7DA16F036AC32D22B6F6DFB27E565EF84B109D456A6E583141508007DB30A",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\tree4_0.png",
+        "SHA256":  "057D86BB2D3D871752BE758C3D1EA492CC3481E99FFA34D11085D010BD118FD4",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\tree4_0.png.meta",
+        "SHA256":  "C56F97050540625332AF0DF3A607014EB454F797CADF536F308B41D3E21C4491",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\tree4_1.png",
+        "SHA256":  "D8B0BFE74DB6A62C6481117EF5E8F86755DB1A723F1298C0858670D75EF73912",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\tree4_1.png.meta",
+        "SHA256":  "789F831296CC9E4E077E1E3E44AB07D2504F248E1B0C6A724AAC273090CBD731",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\tree4_2.png",
+        "SHA256":  "D7191B8EF20E4D8C9A525B3832A3362225F64A39FB5A9907F83AAAFE13492DC2",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\tree4_2.png.meta",
+        "SHA256":  "C134E5FE1A195E13D09BADCF42C0EB19896AD9729A9B968875ED7053B7B25380",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\tree4_3.png",
+        "SHA256":  "A62235FD54DC43ACABF1E5F4E3BB3954EED48B6EDFDCC8C86C801E1D3DD8D5CB",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Art\\TownGenerated\\tree4_3.png.meta",
+        "SHA256":  "BF7A6C37EA9B9C2F075F9EC4DF6AD1EC2DD94FB175010D0436668FA22BFB62AC",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Script\\World\\Town\\TownDefinition.cs",
+        "SHA256":  "3EE0777AE924D0FDCC58DB91DB2741EA546DD80DB428527C32132426A8C46F74",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Script\\World\\Town\\TownDefinition.cs.meta",
+        "SHA256":  "B9DEEB3E0B20477C27735D43EFB6378A9BF6742CBC5C322CD7EC95D97CCA9C7F",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Script\\World\\Town\\TownDirectStart.cs",
+        "SHA256":  "1B00BB3E850B3248D433E5C1CC4EBDA6A14A95997CF5943B0C8CD4C50123FF94",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Script\\World\\Town\\TownDirectStart.cs.meta",
+        "SHA256":  "3EE0A14D63387EB20991436C971CECAB048FBC9DEC209B18CBFCE032E5C0C897",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Script\\World\\Town\\TownDoor.cs",
+        "SHA256":  "25F263273558747DFA2ED9F5C6EA5698C9400F6E8B4669DDC405F2205503158C",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Script\\World\\Town\\TownDoor.cs.meta",
+        "SHA256":  "AA05896940DEEAF9E8B6E8AE36ACCA3375893FA375EC168678C8FBE850C2B438",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Script\\World\\Town\\TownRuntime.cs",
+        "SHA256":  "9B94F846B17AA52BD69C14FB28B47B0AF61D2E9A44F9D2DD201B25025918A265",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Script\\World\\Town\\TownRuntime.cs.meta",
+        "SHA256":  "507A7D2C4EBCB28A1871D68421C3EA88DEF31071C68436429A5AD004379E8B6C",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Script\\World\\Town\\TownSeasonController.cs",
+        "SHA256":  "C9BA3D5B39589B63A503FFD5612A543E9CE7FC4AB1D864B8CF70480E926F23FF",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Script\\World\\Town\\TownSeasonController.cs.meta",
+        "SHA256":  "AC146627A4DD802A873E539A919FA8449887673D864E54360FEC269326138641",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Script\\World\\Town\\TownSeasonLibrary.cs",
+        "SHA256":  "78FED0BD662BC6A76D31B5B6DB0997552469E9A9EE6A1552134621FAAD99693C",
+        "MatchesTestedProject":  true
+    },
+    {
+        "File":  "Assets\\Script\\World\\Town\\TownSeasonLibrary.cs.meta",
+        "SHA256":  "C376EC7352B5FA2F4E771B8C322C82859AAFBED0DB0E59EEC3D37CF9EE2DDC04",
+        "MatchesTestedProject":  true
+    }
+]

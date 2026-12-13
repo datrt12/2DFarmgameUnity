@@ -1,0 +1,9 @@
+PASS
+1280x720 and 960x540: tooltip and can panel within screen.
+Water bar geometry = 14/20 = 70%; crop bar = 45%.
+Tooltip tracks camera; clamps and flips pointer near top/right edges.
+Wet crop age 3240/7200 -> 3600 game minutes remaining at 110%.
+Dry crop age 3240/7200 -> 3960 game minutes remaining at 100%.
+Mature tooltip says Co the thu hoach.
+Rain uses 90 pooled renderers and existing splash frames.
+TMP inline water icon renders without missing glyph warning.

@@ -1,0 +1,1 @@
+PASS: Fresh Player.Start restored prior Play Mode session save: vitals, currency, inventory slots, selected weapon, seed, four chests, elevator and farm crops.

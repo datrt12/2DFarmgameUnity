@@ -1,0 +1,12 @@
+﻿KHÔI PHỤC HÌNH ẢNH VẬT PHẨM THEO YÊU CẦU
+
+Đã hoàn tác việc gán chung icon hạt giống: 11 ItemData lấy lại sprite riêng theo seed-icons-before.txt. Hạt củ dền dùng beetroot_00_0, hạt cà rốt dùng carrot_00_0.
+Cuốc trong ItemData và Assets/Prefabs/Hoe.prefab dùng lại sprite Cuoc_0 từ Assets/UI/Cuoc.png, khớp tham chiếu sprite gốc trong Git. Không sửa pixel của ảnh.
+Đã bỏ câu lệnh tự đổi icon cuốc thành StarterSprite("hoe") trong FarmInventoryUIDesigner để tránh tái diễn.
+Đã hoàn tác phần PrepareVisual/worldVisualSize: đồ đặt sẵn giữ SpriteRenderer, sprite, scale và collider gốc; đồ SpawnDrop dùng lại kích thước 0.38 trước lần chỉnh kích thước. Chỉ báo chỉ đọc renderer, không thay hình ảnh vật phẩm.
+Đã trả lại quy tắc kích thước icon hạt giống trong InventorySlotUI như trước.
+Giữ phần mũi tên kích thước 0.34 world unit, bù scale prefab để bằng nhau, căn theo bounds và không đè món đồ.
+Giữ giao diện thể lực ngoài Dungeon, máu/thể lực trong Dungeon theo yêu cầu trước.
+
+Play Mode: PASS 27 kiểm tra; xem item-restore-results.txt. Kiểm tra sprite riêng, cuốc gốc, renderer/size không bị thay, arrow cùng kích thước dưới scale X/Y khác nhau, nhặt đồ, Inventory, chuyển Dungeon và trạng thái chỉ số. Console: 0 error/warning. Dùng save thử riêng trong Docs/HUD, không dùng save cá nhân.
+Các báo cáo kích thước 0.56 và icon seeds_generic ở lần sửa trước đã được thay thế bởi bản khôi phục này.

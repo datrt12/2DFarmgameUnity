@@ -1,0 +1,19 @@
+Unity 6000.3.24f1 - Bird animation and behavior
+PASS: 11/11 PlayMode tests, 0 failures.
+Source scripts, species data and new tests match the tested project copy by SHA256.
+
+EncountersAppearAutomaticallyOverTime: Passed
+GroundAvoidsWaterGapsAndSolidObstacles: Passed
+Vung1HasWorkingEncounters: Passed
+Vung2HasWorkingEncounters: Passed
+BirdTravelsLeftThenLandsFeedsAndTakesOff: Passed
+BirdTravelsRightThenLandsFeedsAndTakesOff: Passed
+BlockedLandingIsAbortedWithoutFeedingInsideAnObstacle: Passed
+NoSafeGroundMeansBirdFliesThroughInsteadOfLandingInWater: Passed
+ActualMapRendersDayDuskAndNightWithoutTintingHud: Passed
+GpuMultiplyKeepsBlackPixelsSharpAndWindowLightsWarm: Passed
+PaletteIsNeutralByDayContinuousAtMidnightAndReadableAtNight: Passed
+
+Visual QA: flight in both directions, landing, feeding and takeoff rendered and inspected.
+Confirmed flight frames 80,81,82; feeding frames 77,78; left-facing source sprite orientation.
+No interaction, collider or rigidbody added. Existing wildlife and lighting tests passed.

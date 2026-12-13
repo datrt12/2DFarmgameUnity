@@ -12,16 +12,28 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e748c3c27310bf64dbd1d71403852475, type: 3}
   m_Name: CarrotCrop
   m_EditorClassIdentifier: Assembly-CSharp::CropData
-  cropName: 'carrot '
+  cropID: crop_carrot
+  cropName: "C\xE0 r\u1ED1t"
+  englishName: Carrot
   seedItem: {fileID: 11400000, guid: fd5078667629d454c963cf43072d9363, type: 2}
   growthSprites:
-  - {fileID: -110202509705018397, guid: a15116f60eb98264c9bc1b7dca1a8e8f, type: 3}
-  - {fileID: -4589858782877362093, guid: 752fa928e2abfa948b2c92cc9eb08537, type: 3}
-  - {fileID: -1155486168486944139, guid: e147d0025ed41c24a87d89bc220cce00, type: 3}
-  - {fileID: -3616871226989106798, guid: d7d70355061ca1247953bcdb2a7d67e3, type: 3}
-  - {fileID: 2288580185458606559, guid: d44aa9162cdf23f40968e135c18146a2, type: 3}
-  - {fileID: -3829704256182829468, guid: 212e2e3d6ccf4d644be3bea3236894ab, type: 3}
-  stageDuration: 3
+  - {fileID: 21300000, guid: 3872258f6de477144ad0a9f2aab6b4d5, type: 3}
+  - {fileID: 21300000, guid: 273703cae53e8404283a10b4b6115e87, type: 3}
+  - {fileID: 21300000, guid: e1331804150125542ac2857f4ac11137, type: 3}
+  - {fileID: 21300000, guid: a69cdc6be5c1cbd4eadb1e9ca7e4daf5, type: 3}
+  - {fileID: 21300000, guid: 9993ab528dea3594784866e4d7b13bc6, type: 3}
+  - {fileID: 21300000, guid: f47208dde76cad84b8643d940f4db3a5, type: 3}
+  stageDuration: 1152
+  legacyStageSeconds: 3
+  requireWaterToGrow: 1
+  regrowsAfterHarvest: 0
+  regrowDurationMinutes: 4320
+  regrowSprite: {fileID: 0}
+  growInSpring: 1
+  growInSummer: 0
+  growInAutumn: 1
+  growInWinter: 0
+  allowInGreenhouse: 1
   harvestItem: {fileID: 11400000, guid: 0d2ad6d9eaad1bd4db4a42b48c164607, type: 2}
   harvestAmount: 1
   matureDropDelay: 0

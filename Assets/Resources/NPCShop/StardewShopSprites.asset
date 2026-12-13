@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9bfe812b687882e47b93c9f42f329058, type: 3}
+  m_Name: StardewShopSprites
+  m_EditorClassIdentifier: Assembly-CSharp::FarmGame.NPCShop.StardewShopSprites
+  merchantPortrait: {fileID: 21300000, guid: 3f7ffd3e594ee3041aac712661292a8a, type: 3}
+  blacksmithPortrait: {fileID: 21300000, guid: d3d719e82444b5141a24df65396f9e2c, type: 3}
+  goldCoinIcon: {fileID: 21300000, guid: 84d81cba6998e834bacec4a5a1cd9821, type: 3}
+  scrollArrowUp: {fileID: 21300000, guid: cadc31981601b2945ad2650cc3dafaff, type: 3}
+  scrollArrowDown: {fileID: 21300000, guid: c288dfc122b6e07489f1c9e0328a898a, type: 3}
+  scrollThumb: {fileID: 21300000, guid: 7b2c247f62efb4b489d314d1e809ddf6, type: 3}
+  scrollTrack: {fileID: 21300000, guid: e29a3ef1e645d5f4bb4e65715dfa381c, type: 3}
+  closeButton: {fileID: 21300000, guid: 157500cc6993fd94584806489c747190, type: 3}
+  goldStar: {fileID: 21300000, guid: 4d0e65cb1afefdd4cbd6aa71cafa2823, type: 3}
+  interactBubble: {fileID: 0}
+  windowFrame9Slice: {fileID: 21300000, guid: 809618cf3cebee840b3baed527e25205, type: 3}
+  portraitFrame9Slice: {fileID: 21300000, guid: d82956aaecc4916448a0fe0c3e1e3737, type: 3}
+  dialogueBox9Slice: {fileID: 21300000, guid: 809618cf3cebee840b3baed527e25205, type: 3}
+  rowBox9Slice: {fileID: 21300000, guid: 16929220bf8bfcb4fa1925417aaf86e3, type: 3}
+  goldPlaque9Slice: {fileID: 21300000, guid: 242cb6f647b4db54483516d122fadce9, type: 3}
+  itemSlotNormal: {fileID: 21300000, guid: 6190639dee9077349986f8daf51b6506, type: 3}
+  itemSlotSelected: {fileID: 21300000, guid: f30f3afe1f91c8c449a74787a4f99ea7, type: 3}
+  cozyWindowFrame9Slice: {fileID: 21300000, guid: c3076169d203dfd4784a73d439174021, type: 3}
+  cozySubPanel9Slice: {fileID: 21300000, guid: 83c3ee8d8af04fe48b97e90d3699ca15, type: 3}
+  cozyPortraitFrame9Slice: {fileID: 21300000, guid: e7eabc5ce99963248a50fe18abc82d60, type: 3}
+  cozyCurrencyPill9Slice: {fileID: 21300000, guid: 407fbafec3a26384896edfd433eca660, type: 3}
+  cozyTooltip9Slice: {fileID: 21300000, guid: 0d8b7fcbc885f744f8285c396dd3cf38, type: 3}
+  cozySlotNormal: {fileID: 21300000, guid: 9a27298a8da98294d82ea408ca0fe46c, type: 3}
+  cozySlotSelected: {fileID: 21300000, guid: 170854b1c9a484f4781c1150b1cef22b, type: 3}
+  btnPrimaryNormal: {fileID: 21300000, guid: f3e30f4f8ba56844797453a0b9f1dca1, type: 3}
+  btnPrimaryHover: {fileID: 21300000, guid: 33bba6984f119494c8df15e9e7fc3607, type: 3}
+  btnPrimaryPressed: {fileID: 21300000, guid: 9c460523362f35042b5afcdebe4d969f, type: 3}
+  btnPrimaryDisabled: {fileID: 21300000, guid: 9683de86cc675214e9e3b082be45cdc0, type: 3}
+  btnSecondaryNormal: {fileID: 21300000, guid: cb07fa37caba3044a8351b470331fde8, type: 3}
+  btnSecondaryHover: {fileID: 21300000, guid: 0699187a4895d304880a528d3595a515, type: 3}
+  btnSecondaryPressed: {fileID: 21300000, guid: a230ef7c6266b8e419c4cb5fba506136, type: 3}
+  btnSecondaryDisabled: {fileID: 21300000, guid: f869b17367c0f2141960146532497159, type: 3}
+  btnQtyNormal: {fileID: 21300000, guid: 517ebd42f2fa73f4fbe4769aceae57e0, type: 3}
+  btnQtyHover: {fileID: 21300000, guid: 22c237769bed676479cb4742cba50370, type: 3}
+  btnQtyPressed: {fileID: 21300000, guid: 9b0e8b2a6061bdc479420d8555b0a167, type: 3}
+  btnQtyDisabled: {fileID: 21300000, guid: a68d1fd9179ba834ebd731bf2f415e05, type: 3}
+  btnTabActive: {fileID: 21300000, guid: f623d3b7813c83f4a956efa7b786b4a0, type: 3}
+  btnTabInactive: {fileID: 21300000, guid: 5e52be30a33004240ac7db1f95cde06e, type: 3}
+  btnTabHover: {fileID: 21300000, guid: 4f6fd8f6e1f60e34c8349a41952e19d3, type: 3}
+  btnCatActive: {fileID: 21300000, guid: 5820b7efbf300cf4d8d24f4bebf0a37b, type: 3}
+  btnCatInactive: {fileID: 21300000, guid: 52b6084f0943b184fb916a1d7400ba41, type: 3}
+  btnCatHover: {fileID: 21300000, guid: 85ffa9b46d754ff4f993b92c20ed833c, type: 3}
+  btnCloseNormal: {fileID: 21300000, guid: 1fe2c46f03993934392a3a8b9f3f3bd7, type: 3}
+  btnCloseHover: {fileID: 21300000, guid: 96d55c4831ff45d42a6e0317da34c2b8, type: 3}
+  btnClosePressed: {fileID: 21300000, guid: 06ff2b10dc703de42811fc366514627c, type: 3}
+  trashCanIcons:
+  - {fileID: 21300000, guid: 17771d8b09fcfd940ae171349afada73, type: 3}
+  - {fileID: 21300000, guid: 5207051a78382d34d8b57b01724c9ac7, type: 3}
+  - {fileID: 21300000, guid: 8a09c532b0db155489bc1bb39d1ded65, type: 3}
+  - {fileID: 21300000, guid: 500b837e56be2d540bc22ee46c4e86a1, type: 3}
+  - {fileID: 21300000, guid: 21776a9b53d6f59479ac999b71af5764, type: 3}

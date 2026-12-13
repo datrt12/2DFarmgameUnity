@@ -1,0 +1,36 @@
+@startuml
+!include _style.iuml
+autonumber "<b>[00]</b> "
+
+title BIỂU ĐỒ TUẦN TỰ — CHIẾN ĐẤU TRONG HẦM NGỤC VÀ KHÔI PHỤC KHI BỊ HẠ GỤC
+
+actor "Người chơi" as P
+participant "Quản lý Hầm ngục\n(DungeonManager)" as DM
+participant "Chiến đấu & Chỉ số\n(Combat / PlayerStats)" as Combat
+participant "Quái vật Hầm ngục\n(DungeonEnemy)" as Enemy
+participant "Điều phối chuyển ngày\n(DayAdvanceController)" as DAC
+
+== Giai đoạn 1: Vào Hầm ngục & Chiến đấu ==
+P -> DM : Vào cửa Hầm mỏ và chọn tầng (1–100)
+DM --> P : Nạp bản đồ tầng, đá quặng, quái vật & hiện thanh HP
+
+P -> Combat : Tấn công cận chiến bằng Kiếm hoặc Dao găm
+activate Combat
+Combat -> Combat : Kiểm tra và trừ thể lực (1–2 Energy)
+Combat -> Enemy : Gây sát thương (kèm tỉ lệ chí mạng & hệ số kỹ năng)
+activate Enemy
+Enemy -> DM : [HP quái <= 0] Ghi nhận tiêu diệt & rơi vàng / vật phẩm
+Enemy -> Combat : Cộng điểm kinh nghiệm Kỹ năng Chiến đấu
+Enemy -> Combat : [Quái còn sống] Phản công gây sát thương -> trừ HP
+deactivate Enemy
+
+== Giai đoạn 2: Khôi phục khi bị hạ gục (HP = 0) ==
+Combat -> DAC : [HP nhân vật = 0] Kích hoạt hồi phục (DungeonDefeat)
+activate DAC
+DAC -> DM : Thoát Hầm ngục về cảnh Nông trại (không lưu trạng thái HP = 0)
+DAC -> DAC : Chuyển sang 06:00 sáng hôm sau,\nhồi 50% HP & 50% Energy (không mất đồ/vàng)
+DAC --> P : Đưa nhân vật về phòng ngủ & lưu tiến trình an toàn
+deactivate DAC
+deactivate Combat
+
+@enduml

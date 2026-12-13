@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 707c5d3807643ef448927b1966877d29, type: 3}
+  m_Name: sapling_cherry
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  equipment: {fileID: 0}
+  itemID: sapling_cherry
+  itemName: "C\xE2y gi\u1ED1ng Anh \u0110\xE0o"
+  icon: {fileID: 21300000, guid: 6a8eec3270aa7314b8b6c9c9d94df15b, type: 3}
+  description: "C\xE2y \u0103n qu\u1EA3 m\xF9a Xu\xE2n, cho hoa v\xE0 qu\u1EA3 anh
+    \u0111\xE0o t\u01B0\u01A1i ngon."
+  maxStack: 99
+  collectablePrefab: {fileID: 0}
+  itemCategory: 0
+  toolType: 0
+  buyPrice: 3400
+  sellPrice: 850
+  cannotSell: 0
+  isQuestItem: 0
+  isUnique: 0
+  shopGroup: 2

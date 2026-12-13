@@ -1,0 +1,45 @@
+@startuml
+!include _style.iuml
+left to right direction
+skinparam nodesep 12
+skinparam ranksep 52
+
+title BIỂU ĐỒ USE CASE TỔNG QUÁT HỆ THỐNG TRÒ CHƠI NÔNG TRẠI
+
+actor "Người chơi\n(Player)" as Player
+actor "Hệ thống Thời gian\n& Thời tiết" as TimeSys
+
+rectangle "Hệ thống trò chơi Nông Trại (FarmGame)" {
+  usecase "UC01: Khởi tạo nhân vật\n& Quản lý tệp lưu (Multi-slot)" as UC1
+  usecase "UC02: Điều khiển nhân vật\n& Chuyển cảnh bản đồ" as UC2
+  usecase "UC03: Canh tác nông nghiệp\n& Nhà kính (15 giống cây)" as UC3
+  usecase "UC04: Quản lý túi đồ (20 ô),\nRương đồ & Nâng cấp công cụ" as UC4
+  usecase "UC05: Sinh hoạt Nhà nông trại\n& Ngủ chuyển ngày" as UC5
+  usecase "UC06: Giao dịch Cửa hàng NPC\n(Sigma & Thợ rèn)" as UC6
+  usecase "UC07: Chăn nuôi vật nuôi\n(9 loài) & Câu cá nhịp điệu 4K" as UC7
+  usecase "UC08: Khám phá Hầm ngục\n100 tầng & Chiến đấu" as UC8
+  usecase "UC09: Phát triển 4 Kỹ năng\n& Cài đặt hệ thống (VI/EN)" as UC9
+
+  usecase "UC10: Cập nhật đồng hồ 24h,\n4 Mùa, Thời tiết & Sinh trưởng" as UC10
+  usecase "UC11: Lưu trạng thái tự động\n(JSON + SHA-256)" as UC11
+}
+
+Player --> UC1
+Player --> UC2
+Player --> UC3
+Player --> UC4
+Player --> UC6
+Player --> UC7
+Player --> UC8
+Player --> UC5
+Player --> UC9
+
+UC1 ..> UC11 : <<include>>
+UC5 ..> UC11 : <<include>>
+UC5 ..> UC10 : <<include>>
+UC3 ..> UC10 : <<extend>>\n[Cây lớn theo phút]
+UC8 ..> UC11 : <<extend>>\n[Hồi phục khi HP = 0]
+
+UC10 <-- TimeSys
+
+@enduml

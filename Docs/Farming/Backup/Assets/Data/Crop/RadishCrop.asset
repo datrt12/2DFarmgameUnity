@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e748c3c27310bf64dbd1d71403852475, type: 3}
+  m_Name: RadishCrop
+  m_EditorClassIdentifier: Assembly-CSharp::CropData
+  cropName: "C\u1EE7 c\u1EA3i \u0111\u1ECF"
+  seedItem: {fileID: 11400000, guid: 575e143aaee041898c6a2203f0bcd395, type: 2}
+  growthSprites:
+  - {fileID: 7111096337340187436, guid: 0bcbb3c582dbf8744b1524a34a545910, type: 3}
+  - {fileID: -5953878577670561019, guid: 80b1889220032a749956fa1c16acf40b, type: 3}
+  - {fileID: -5085810312467645797, guid: 8cc91c5b6abf354469d5818349780901, type: 3}
+  - {fileID: 9063878576338712755, guid: d4c73d6fbff615047b4509ca751e11b9, type: 3}
+  - {fileID: -8339912874213387208, guid: dbcf74fb4370c2548802022ccabbc08c, type: 3}
+  - {fileID: 5721182865851055489, guid: f83183d6f9e54c54bb69387212130496, type: 3}
+  stageDuration: 3
+  harvestItem: {fileID: 11400000, guid: 3835cb3564953914990a78821c726e9f, type: 2}
+  harvestAmount: 1
+  matureDropDelay: 0

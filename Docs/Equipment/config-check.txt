@@ -1,0 +1,1 @@
+PASS: new weapon damage comes directly from ToolDefinition; legacy fields remain fallback.

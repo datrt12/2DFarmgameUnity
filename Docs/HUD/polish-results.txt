@@ -1,0 +1,26 @@
+Farm shows stamina only
+Stamina label follows actual consumption
+Horizontal stamina fill follows stats
+Legacy pickup collider unchanged by visual normalization
+Uniform readable world size: BeetrootSeed (Dropped)
+Same visible arrow size regardless of parent scale: BeetrootSeed (Dropped)
+Arrow clears item sprite: BeetrootSeed (Dropped)
+Uniform readable world size: Hoe (Dropped)
+Same visible arrow size regardless of parent scale: Hoe (Dropped)
+Arrow clears item sprite: Hoe (Dropped)
+Uniform readable world size: BeetrootSeedCollectable(Clone)
+Same visible arrow size regardless of parent scale: BeetrootSeedCollectable(Clone)
+Arrow clears item sprite: BeetrootSeedCollectable(Clone)
+Uniform readable world size: BeetrootSeed (Dropped)
+Same visible arrow size regardless of parent scale: BeetrootSeed (Dropped)
+Arrow clears item sprite: BeetrootSeed (Dropped)
+Seed hotbar icon uses full icon budget
+Larger item remains collectible
+Pickup removes its indicator together with the object
+Dungeon shows both health and stamina
+Entering dungeon preserves inventory
+Health label follows real damage
+Returning outdoors hides health and keeps stamina
+Only one HUD after dungeon roundtrip
+
+PASS: 24 checks

@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 95e3627bb61910146b1363fe850b9c1a, type: 3}
+  m_Name: snowhex_gold_dagger
+  m_EditorClassIdentifier: Assembly-CSharp::FarmDungeon.WeaponData
+  equipment: {fileID: 11400000, guid: 46043c09381067a48b19abc86cbabe3e, type: 2}
+  itemID: snowhex_gold_dagger
+  itemName: Dao gam - Vang
+  icon: {fileID: 21300000, guid: c746d9ee7ac007641a93a899ca424a69, type: 3}
+  description: Dam nhanh, tam ngan. Nhan tiep trong nhip danh de noi toi da 3 don.
+  maxStack: 1
+  collectablePrefab: {fileID: 213290750010363354, guid: ee4ba53b6c722b440916a1b108385a7d, type: 3}
+  itemCategory: 1
+  toolType: 7
+  buyPrice: 0
+  sellPrice: 800
+  damage: 20
+  criticalChance: 0.224
+  criticalMultiplier: 2.25
+  attackDuration: 0.244
+  range: 1.04
+  knockback: 1.5

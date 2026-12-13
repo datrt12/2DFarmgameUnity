@@ -1,0 +1,262 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efb37eaf661c0d1479bd3f2305ab4979, type: 3}
+  m_Name: FarmSeasonLibrary
+  m_EditorClassIdentifier: Assembly-CSharp::FarmSeasonLibrary
+  spriteStyles:
+  - key: tree_oak
+    sprites:
+    - {fileID: 21300000, guid: 5fa02476757f6d94fa56ee0b8e36beca, type: 3}
+    - {fileID: 21300000, guid: 23f50a3d019b2a2408e525ed770944c5, type: 3}
+    - {fileID: 21300000, guid: 78e17728279584c4dbc03113a57e22ef, type: 3}
+    - {fileID: 21300000, guid: ba04bbe5dd1659f45bb35bc04b501b77, type: 3}
+  - key: tree_maple
+    sprites:
+    - {fileID: 21300000, guid: b3f12de486961fb4b8a21f1b0f8cb73c, type: 3}
+    - {fileID: 21300000, guid: 4f7a0710dfadf7e4693f1da29463f972, type: 3}
+    - {fileID: 21300000, guid: 21896d26c16f83a41bb7127b2b55f642, type: 3}
+    - {fileID: 21300000, guid: fa27cdf7f6b6c044e807b26a342f1dab, type: 3}
+  - key: tree_broadleaf
+    sprites:
+    - {fileID: 21300000, guid: d03df5f91b6e8f54e81cc5c09b7da0c6, type: 3}
+    - {fileID: 21300000, guid: 97fb59ca895d75d409b391c315d7c25c, type: 3}
+    - {fileID: 21300000, guid: 5f24e3370fad91645a3014da725aec90, type: 3}
+    - {fileID: 21300000, guid: b2177cbad1850454f8c52f22775edccd, type: 3}
+  - key: tree_pine
+    sprites:
+    - {fileID: 21300000, guid: 57cbe93387518f84fbc1e7f1442a59fe, type: 3}
+    - {fileID: 21300000, guid: ae9f871fff303eb4593392e3c62ff9c9, type: 3}
+    - {fileID: 21300000, guid: a493b6c5686fdcf4ca9b8e16a45bce95, type: 3}
+    - {fileID: 21300000, guid: 8b1ec7a704010e742b74f5d9c30eb1e5, type: 3}
+  - key: tree_blossom_giant
+    sprites:
+    - {fileID: 21300000, guid: a232c8c6df4f4fb40b8fe502c05e136e, type: 3}
+    - {fileID: 21300000, guid: 22575635461f471498b9f67c405777a0, type: 3}
+    - {fileID: 21300000, guid: dbfabfde07a74004283beafbcec5e473, type: 3}
+    - {fileID: 21300000, guid: 23482b2bac963fb46857ebc2a6186dd0, type: 3}
+  - key: tf_oak
+    sprites:
+    - {fileID: 21300000, guid: 1d9c399ca20c66743b1ab515efd148c1, type: 3}
+    - {fileID: 21300000, guid: a77641daeae4c204baf6b3bc80e01335, type: 3}
+    - {fileID: 21300000, guid: e3ce291459e96ed43a52e1168ad34237, type: 3}
+    - {fileID: 21300000, guid: 5c82a87fec01c174e94d44ec3fb38663, type: 3}
+  - key: tf_maple
+    sprites:
+    - {fileID: 21300000, guid: be806a0b32261554fa31bcc01b5c5159, type: 3}
+    - {fileID: 21300000, guid: 52955e10cd8737243b09dada1893af6b, type: 3}
+    - {fileID: 21300000, guid: a0b98b8943b0ae8409f10f8aa43f6016, type: 3}
+    - {fileID: 21300000, guid: eb677e81d84f5474c98b928cf8f3c34e, type: 3}
+  - key: tf_pine
+    sprites:
+    - {fileID: 21300000, guid: 639c611ba0fd2534d8f58391e4c19380, type: 3}
+    - {fileID: 21300000, guid: c9f1249b88e7a9c46bb830d0cd1838d9, type: 3}
+    - {fileID: 21300000, guid: bcf7a9c77c06c71478e460caa91eed1c, type: 3}
+    - {fileID: 21300000, guid: 296ca7cc6de7fd041838cbbedb982b9d, type: 3}
+  - key: fruit_cherry
+    sprites:
+    - {fileID: 21300000, guid: 4c8afcbcc61fca243b80fc29c0662c00, type: 3}
+    - {fileID: 21300000, guid: c73b1bafe648bfc4dab883d134d97027, type: 3}
+    - {fileID: 21300000, guid: 391034112b065a742b94c80cc22131a1, type: 3}
+    - {fileID: 21300000, guid: 46bc55f971ef5e0418fb354266cf3d67, type: 3}
+  - key: fruit_apricot
+    sprites:
+    - {fileID: 21300000, guid: 062b055735946b54ca68f96893eca5a3, type: 3}
+    - {fileID: 21300000, guid: c84c6435d6d2c2641ada53ccc96b7acc, type: 3}
+    - {fileID: 21300000, guid: 88ae10773dca7d342b203713089864fa, type: 3}
+    - {fileID: 21300000, guid: bdcb3db4f03e4f646ad30acf8477c421, type: 3}
+  - key: fruit_orange
+    sprites:
+    - {fileID: 21300000, guid: d5276137e3268f449a0f202a0ff2c735, type: 3}
+    - {fileID: 21300000, guid: 14ffecc5c3712cd429ecbec45db315d8, type: 3}
+    - {fileID: 21300000, guid: 0467bc211b1b6974cad6227b98b6e276, type: 3}
+    - {fileID: 21300000, guid: 3ab40e670dfa2b149b518c36cbafd045, type: 3}
+  - key: fruit_peach
+    sprites:
+    - {fileID: 21300000, guid: 216611ac2de8d924fb06f530fa064b86, type: 3}
+    - {fileID: 21300000, guid: 9e67fb746b1dbc2429007877e6d3ad8b, type: 3}
+    - {fileID: 21300000, guid: fc3ac0bfa0edc624e87b2acc554f4c74, type: 3}
+    - {fileID: 21300000, guid: 42099392e0c3eb54696a635ad62d4ef4, type: 3}
+  - key: fruit_apple
+    sprites:
+    - {fileID: 21300000, guid: ca75bcd0e1c6bfd4ebba24aec51ff1f4, type: 3}
+    - {fileID: 21300000, guid: f0f663f8832d1ae4d961de0b06e31520, type: 3}
+    - {fileID: 21300000, guid: c05cd61b6929b154ab1d831ff18b2c4a, type: 3}
+    - {fileID: 21300000, guid: 0b94b5a4b835e034c8eeb916958348cf, type: 3}
+  - key: bush_flower
+    sprites:
+    - {fileID: 21300000, guid: 039182babff0d3e4d8b307a99176dbbe, type: 3}
+    - {fileID: 21300000, guid: 683cd06131e34604a91245a745be9e7e, type: 3}
+    - {fileID: 21300000, guid: 22a2adab610874b45b51b8ea44b2b330, type: 3}
+    - {fileID: 21300000, guid: c957136d0d0e78245a70fb6286b06971, type: 3}
+  - key: bush_medium
+    sprites:
+    - {fileID: 21300000, guid: 0ca69072e5c7895438208ecb2194a3ba, type: 3}
+    - {fileID: 21300000, guid: 96397fc31efbbac499fd567e9a450128, type: 3}
+    - {fileID: 21300000, guid: 7af41b0589c9b74429b27e5b5a09bb86, type: 3}
+    - {fileID: 21300000, guid: e41c5a69ae125de41b3ff96b007247f1, type: 3}
+  - key: bush_large
+    sprites:
+    - {fileID: 21300000, guid: 8e4c654500d8a9d4c9db0660e097dbe7, type: 3}
+    - {fileID: 21300000, guid: 9732eaabc2eb0bd44aafda3bc270a434, type: 3}
+    - {fileID: 21300000, guid: ea5ca359edcc6014a8ffd4f8a9b63b6e, type: 3}
+    - {fileID: 21300000, guid: 5b6f48b6cfe630e4e9e09680ec852886, type: 3}
+  - key: grass_flower_tuft
+    sprites:
+    - {fileID: 21300000, guid: 37c26b9edc713be439e1b367f1ab02c0, type: 3}
+    - {fileID: 21300000, guid: f6a4c73ccba7cb24c81dbd86c1655146, type: 3}
+    - {fileID: 21300000, guid: 62c7b84501055f74e9e34b9bbd9b3a45, type: 3}
+    - {fileID: 21300000, guid: 7297af554122e2d46badcb7e15d79c87, type: 3}
+  - key: grass_plain_tuft
+    sprites:
+    - {fileID: 21300000, guid: 44f3ac0d2a1f38b4a8813ae3a0c34c82, type: 3}
+    - {fileID: 21300000, guid: 8c4a22e2242ac274989b0077da1511ad, type: 3}
+    - {fileID: 21300000, guid: edd5604803998c04e987c8f4e09d8141, type: 3}
+    - {fileID: 21300000, guid: 99ec03572dad23b4d800ccd9721bd4da, type: 3}
+  - key: silo_seasonal
+    sprites:
+    - {fileID: 21300000, guid: b9e749a1571768c4b9c64eaf3d1bd98d, type: 3}
+    - {fileID: 21300000, guid: 92dab51e44907b54a921eec2845f457d, type: 3}
+    - {fileID: 21300000, guid: 634b8697a8fbc954ca7e75e4b622b22e, type: 3}
+    - {fileID: 21300000, guid: c280522a0d40ca74a878612b46494328, type: 3}
+  - key: shipping_bin
+    sprites:
+    - {fileID: 21300000, guid: 477a361cc949e6244affeb7bc9f4ac0e, type: 3}
+    - {fileID: 21300000, guid: 2ca45e186d9e14d4bb077cd4dd4f442f, type: 3}
+    - {fileID: 21300000, guid: 364eec05f85250748a1e507221299221, type: 3}
+    - {fileID: 21300000, guid: 0b5620f291b87614f8969af5b06e4e56, type: 3}
+  - key: flower_planter
+    sprites:
+    - {fileID: 21300000, guid: de63a19921b99e342b903b24e8a40ebf, type: 3}
+    - {fileID: 21300000, guid: dfd426a76b298fe46affc821ed376849, type: 3}
+    - {fileID: 21300000, guid: 4c1565264a51a9345b2b557854c08c7f, type: 3}
+    - {fileID: 21300000, guid: 530c14543ca466444810c5c64b0afe71, type: 3}
+  - key: wood_log_seat
+    sprites:
+    - {fileID: 21300000, guid: 2a8ff14e01256634287c80e6500b4597, type: 3}
+    - {fileID: 21300000, guid: db3d2f5c28a51494a8fc17ecdb5639e2, type: 3}
+    - {fileID: 21300000, guid: bafa7985bc1d30644ab96df00ffee3a6, type: 3}
+    - {fileID: 21300000, guid: fb3684720f1f9d747b5c52ed146d7be2, type: 3}
+  backgroundSwaps:
+  - key: grass_a
+    tiles:
+    - {fileID: 11400000, guid: dc965d10c3a73b04690953e4a305f5ad, type: 2}
+    - {fileID: 11400000, guid: 8524d7ff37e63514b9a34eb110b2c28e, type: 2}
+    - {fileID: 11400000, guid: a0cf7a02658e89c4fa184fcadefa5dd7, type: 2}
+    - {fileID: 11400000, guid: 235fb9261b148d34dba40ffb7abd9c24, type: 2}
+  - key: grass_b
+    tiles:
+    - {fileID: 11400000, guid: fa34531b1ace8ba45a24a5367e621b32, type: 2}
+    - {fileID: 11400000, guid: 7d4bdd58c6f7ded479349c7a2eaf3429, type: 2}
+    - {fileID: 11400000, guid: 7bd1948ca86675c43a8ad348fef1c118, type: 2}
+    - {fileID: 11400000, guid: 3e8438373735b8d499d7d13ae75b3d18, type: 2}
+  - key: grass_c
+    tiles:
+    - {fileID: 11400000, guid: 786d2ab907108aa4996b36384c48c2a9, type: 2}
+    - {fileID: 11400000, guid: 1adfa94d502384244a6f54b6e8ce2d30, type: 2}
+    - {fileID: 11400000, guid: a3f93034e18ce284fa74ea656966eeb7, type: 2}
+    - {fileID: 11400000, guid: 0040ac5341026354683a2809839afaa7, type: 2}
+  - key: grass_d
+    tiles:
+    - {fileID: 11400000, guid: 026a35440d5f35f45b4b1031c1560def, type: 2}
+    - {fileID: 11400000, guid: 414e1f4013b61c6498cf097dfd5166aa, type: 2}
+    - {fileID: 11400000, guid: 58a572e2a8f408d43b759af74529340b, type: 2}
+    - {fileID: 11400000, guid: f9ca7d59e0b9b2f4399e51830d41bbae, type: 2}
+  - key: grass_flower_a
+    tiles:
+    - {fileID: 11400000, guid: c7dc8e9052f297543bcfb7f1eddadcb9, type: 2}
+    - {fileID: 11400000, guid: 92107d5c74e02c747800dcdb8c3cbc33, type: 2}
+    - {fileID: 11400000, guid: 504fe401dc68ecf4b9ccff7e69414a4a, type: 2}
+    - {fileID: 11400000, guid: 457061f4eb7dd534b94d8e87545a8b9f, type: 2}
+  - key: grass_flower_b
+    tiles:
+    - {fileID: 11400000, guid: 9673bb7f77f5a9f448dacc29b6ce17a0, type: 2}
+    - {fileID: 11400000, guid: 003d836bc5f170c4ba722c99dfdc6c0f, type: 2}
+    - {fileID: 11400000, guid: a66cc91cb71cae54d95ceb0f3348131b, type: 2}
+    - {fileID: 11400000, guid: d446c1d38b3e7914a93a226c429be9fc, type: 2}
+  - key: grass_flower_c
+    tiles:
+    - {fileID: 11400000, guid: 6844dc26b37b3624e937d5c833643a5b, type: 2}
+    - {fileID: 11400000, guid: 45b63b570ff337c46b6db14bb8c224cf, type: 2}
+    - {fileID: 11400000, guid: 941fb313f6b844b43b4d7979a4222ef9, type: 2}
+    - {fileID: 11400000, guid: 1204790da90fb2a4ca08846ee85a214b, type: 2}
+  outdoorGroundSwaps:
+  - key: bed_dirt_a
+    tiles:
+    - {fileID: 11400000, guid: 816cf8899f70a8a4c8f8d1008e22871c, type: 2}
+    - {fileID: 11400000, guid: 8a96c9932c2ed1845aa67a11b45bf8dc, type: 2}
+    - {fileID: 11400000, guid: c95fb57a54c57194eb8a100f4aed9679, type: 2}
+    - {fileID: 11400000, guid: 92c379e6070be0544a25364537dd8f4e, type: 2}
+  - key: bed_dirt_b
+    tiles:
+    - {fileID: 11400000, guid: b1c8578f151099b4788f88bd43af48d8, type: 2}
+    - {fileID: 11400000, guid: ef21e6e2215065b4a9d37ff99010c4d6, type: 2}
+    - {fileID: 11400000, guid: 9bf353cc7d91afa4b9b508626e31f621, type: 2}
+    - {fileID: 11400000, guid: 3a160f4aedde7e94595361a58076ce1c, type: 2}
+  - key: bed_dirt_c
+    tiles:
+    - {fileID: 11400000, guid: 710ff213abed0c847b4e58478e1ce52e, type: 2}
+    - {fileID: 11400000, guid: ab905471d3f0d644d8910e441d0f473e, type: 2}
+    - {fileID: 11400000, guid: 4571111e851d73d4ea7c0ce29629ecf9, type: 2}
+    - {fileID: 11400000, guid: c20c118659ecb714c81a98ffa43e66a8, type: 2}
+  - key: bed_dirt_d
+    tiles:
+    - {fileID: 11400000, guid: d71fba6019cc3aa4bbe34cc180ff2ed5, type: 2}
+    - {fileID: 11400000, guid: 7e35eca58a6409a40a148ddec9bf7be8, type: 2}
+    - {fileID: 11400000, guid: 41edb0b66b25c9b459733a89bdf9f651, type: 2}
+    - {fileID: 11400000, guid: 0228a3c99faf05d4784d7dc1b2b229bb, type: 2}
+  detailSwaps:
+  - key: detail_tuft_a
+    tiles:
+    - {fileID: 11400000, guid: c0bff8b2fdfcce74d95322efe2dce0b0, type: 2}
+    - {fileID: 11400000, guid: 238dcf51b4012af4ebb4a38ff8cbfb6e, type: 2}
+    - {fileID: 11400000, guid: 45bfbd1cff5d0464e8b99f2b6187ab10, type: 2}
+    - {fileID: 11400000, guid: 7979581cd6df7a94a8c4f0b3cfc6a6d8, type: 2}
+  - key: detail_tuft_b
+    tiles:
+    - {fileID: 11400000, guid: 99a3082aad4c6ef46a4223042c452914, type: 2}
+    - {fileID: 11400000, guid: 8ed5a933967fd2845a5f3d2484b27993, type: 2}
+    - {fileID: 11400000, guid: fd3fd8cb4dda6914a9b71c5be7d2b2aa, type: 2}
+    - {fileID: 11400000, guid: c7d92aa1c02071a46b08edb2fa61b440, type: 2}
+  - key: detail_flower_a
+    tiles:
+    - {fileID: 11400000, guid: f7d4aec8aef14184490c3d9546d30950, type: 2}
+    - {fileID: 11400000, guid: f9392659fe01b094fa36600b0c16cb87, type: 2}
+    - {fileID: 11400000, guid: 0864523fd4d1a814cb0425087facff1f, type: 2}
+    - {fileID: 11400000, guid: 91f6f5426108fa84e8491ee26c1ddabb, type: 2}
+  - key: detail_flower_b
+    tiles:
+    - {fileID: 11400000, guid: 19f56afffc4f4a240aa9f47dd3a3396d, type: 2}
+    - {fileID: 11400000, guid: d4cf503ace80c4044965fd369f0f1cc4, type: 2}
+    - {fileID: 11400000, guid: fecdd594c623d574ab5a4fc1b453fe7f, type: 2}
+    - {fileID: 11400000, guid: cdec7a79d4027754b94aa140324711f4, type: 2}
+  - key: detail_pebble
+    tiles:
+    - {fileID: 11400000, guid: 55adb30d56ccfb749a1f9f0e629cbe42, type: 2}
+    - {fileID: 11400000, guid: add7f0e3c8f6cb84599f29c515a9e4d6, type: 2}
+    - {fileID: 11400000, guid: 58dc77d1d55109f4480a7755f8c2f926, type: 2}
+    - {fileID: 11400000, guid: 85047c1bbc5a0a84b9b49059a565331f, type: 2}
+  - key: detail_lilypad
+    tiles:
+    - {fileID: 11400000, guid: 7126f4ee969c14246b6542349b78d58b, type: 2}
+    - {fileID: 11400000, guid: ed81142dbb0ed3e439d7c56f6dfaf89e, type: 2}
+    - {fileID: 11400000, guid: 4d807bf69b8b2104284c981de1e9c323, type: 2}
+    - {fileID: 11400000, guid: f269cc477d4afbb4c9a4f9ee5092f85c, type: 2}
+  pathColors:
+  - {r: 1, g: 0.99, b: 0.95, a: 1}
+  - {r: 1, g: 0.98, b: 0.92, a: 1}
+  - {r: 0.96, g: 0.85, b: 0.72, a: 1}
+  - {r: 0.84, g: 0.91, b: 0.97, a: 1}
+  waterColors:
+  - {r: 0.86, g: 0.96, b: 1, a: 1}
+  - {r: 0.8, g: 0.95, b: 1, a: 1}
+  - {r: 0.8, g: 0.9, b: 0.96, a: 1}
+  - {r: 0.88, g: 0.95, b: 1, a: 1}

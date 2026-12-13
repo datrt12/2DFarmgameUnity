@@ -1,0 +1,123 @@
+﻿BÁO CÁO SỬA ĐỒ HỌA DUNGEON — FarmGame
+Ngày: 21/11/2026. Unity 6000.3.24f1. Kiểm tra và thực thi bằng Unity MCP trên FarmGame.
+
+1. NHỮNG LỖI ĐÃ PHÁT HIỆN
+
+- Sprite Slicing Error / Runtime Logic Error: DungeonBuilder dùng cùng bước cắt 16 pixel và giả định bốn hàng cho các nguồn khác nhau. Bat thực tế có canvas 16x28; hình Rock Crab/Lava Crab nằm thấp trong ô 16x32. Các crop 16x16 cũ lấy thiếu thân, tạo các mảng màu/chỏm nhỏ. Green Slime có các blob xám và hàng hiệu ứng; màu xám tự nó không chứng minh file bị gán nhầm, vì script dùng tint xanh. Bố cục cắt cố định cũ không phù hợp. Không kết luận sai tên nguồn chỉ từ màu ảnh.
+- Transform Scale Error / Runtime Logic Error: kiếm dùng nguyên icon 16px/16 PPU (1 world unit), tâm sprite cách tay 0,52 unit, trong khi Player dùng canvas 32px/32 PPU và thân thực nhỏ hơn canvas. Vệt chém còn lấy bán kính từ weapon.range. Không phát hiện scale keyframe của kiếm: hoạt ảnh cũ được dựng trực tiếp trong LateUpdate.
+- Prefab Configuration Error / Transform Scale Error: cổng nông trại dùng crop nguyên khối 48x48 ở 16 PPU, tương đương 3x3 unit. Không có hoạt ảnh mở; tương tác dùng khoảng cách và menu, không phải trigger dịch chuyển vật lý.
+- Prefab Configuration Error / lựa chọn hình không phù hợp: sprite elevator 16x32 ở 16 PPU tạo cấu trúc cao 2 unit cạnh nhân vật. Cần phân biệt cửa xuống, thang trở về và elevator thực tế.
+- Không tìm thấy Enemy Animator Controller đang điều khiển Dungeon. Năm loại quái dùng DungeonEnemy.Animate và state machine C#, tham chiếu qua Resources/DungeonContent.asset. Không có bằng chứng Missing Animator là nguyên nhân.
+- Không có bằng chứng lỗi shader, atlas hoặc sorting là nguyên nhân chính. Ground/walls nằm ở Default, actor ở NguoiChoi; giữ hệ thống này. Bộ ảnh audit nằm cạnh báo cáo.
+
+2. NHỮNG NỘI DUNG ĐÃ SỬA
+
+Kiếm:
+- Visual giữ tỷ lệ đồng nhất 0,55; đưa tâm kiếm về 0,22 unit từ pivot tay và giảm vệt chém xuống bán kính hiển thị 0,48 unit.
+- Tạo bốn clip Attack_Up, Attack_Down, Attack_Left, Attack_Right có chuẩn bị, vung, chạm và thu đòn. Runtime lấy mẫu clip theo tiến độ đòn đánh hiện có. Clip chỉ ghi rotation; không ghi Scale.
+- Giữ nguyên icon Inventory/Hotbar, 20 WeaponData, damage, crit, range, OverlapCircle và quy tắc một hit/target/swing. Đòn thường vẫn không tốn EP.
+
+Cổng:
+- Kết hợp mái đá/khung chống gỗ từ mine..png với hai cánh Door 12.png trong Assets/Titemap/Pixel Art Door Pack.
+- Pack cung cấp ảnh đóng tĩnh, không phải spritesheet mở cửa. Tạo và lưu 7 frame chiếu hai cánh mở theo bước pixel, giữ nguyên nguồn. Dọn phần đen ngoài đường bao mái để hòa với cỏ.
+- Cổng mới là Entrance.prefab, canvas 48x64 ở 32 PPU, scale đồng nhất 1. Có collider tĩnh ở hai trụ và thanh trên, chừa lối ở giữa.
+- Phát mở cửa trước khi gọi SceneTransition hiện có; khóa input trong lúc mở; giữ kiểm tra quyền truy cập tầng, vị trí cổng (-3; 2,5) và điểm trở về (-3; 1).
+
+Cầu thang/elevator:
+- Dùng hatch có bậc/thang sẵn trong mine..png cho cửa xuống và thang trở về, 16x16 ở 24 PPU.
+- Thu elevator 16x32 về 48 PPU. Không Scale phi đồng nhất.
+- Giữ marker runtime và vùng tương tác khoảng cách 1,4 unit. Không thêm collider đặc vào lối xuống. Hệ thống reserved cells và đường đi của generator được giữ nguyên.
+
+Quái vật — đủ cả 5 loại đang được Dungeon sử dụng:
+- Slime: nguồn Big Slime..png, 8 frame đầy đủ 32x32; tint xanh hiện có. Nguồn này không có bốn bộ hướng; phát chu kỳ 8 frame và lật theo chuyển động ngang.
+- Bat: 16 frame 16x28, đúng 4 hàng có chiều cao 28.
+- Insect/Bug: 16 frame 16x16.
+- Skeleton: 16 frame 16x32.
+- Shadow Brute: 16 frame 16x32.
+- Các sprite quái dùng 32 PPU tương ứng tỷ lệ nhân vật; cùng pivot trên một loại quái, không trim riêng từng frame.
+- Idle có nhịp animation chậm; Movement và Attack dùng frame của chính loại đó. Giữ nguyên AI, hướng, wind-up, thời điểm gây damage, knockback và stats.
+- Hit có phản hồi màu; khi HP về 0, ghi nhận hạ quái và xử lý thưởng theo luồng cũ. Death giữ nguyên sprite thân, thu nhỏ/fade trong 0,45 giây rồi về pool. Giữ việc ghi nhận kill tại HP=0 để tiến trình/loot vẫn được lưu nếu đổi tầng khi hiệu ứng đang chạy. Không dùng các hàng mảnh vỡ làm sprite thân hay tham chiếu frame rỗng.
+- Enemy.prefab có sprite mặc định đầy đủ; Spawn khôi phục enabled/color/flip/scale để tránh trạng thái cũ từ pool.
+
+Khoáng sản/vật thể:
+- Cắt trọn phần đá và vỏ quặng từ Rock Crab/Lava Crab ở vùng 16x18, 24 PPU; cập nhật icon CaveStone tương ứng. Có phản hồi màu khi bị đánh.
+- Giữ Collider 0,72 unit, health 5/15, số loot và đường Collectable/Inventory hiện có.
+- Dự án Dungeon hiện chỉ có brittle stone và biến thể ore, cùng rơi CaveStone. Không tạo thêm Copper/Iron/Gold hay hệ vật phẩm mới.
+- Fireball được giữ đúng một frame 8x8/16 PPU của sheet nguồn.
+
+Import và tính bền vững:
+- 84 PNG mới: 72 frame quái, 7 frame cổng, Rock/Ore/DownStairs/Elevator/Fireball. Point, Uncompressed, mipmap off, Clamp, FullRect, NPOT None, alpha đúng; PPU theo từng công dụng.
+- Không chỉnh hàng loạt PPU nguồn, không xóa ảnh cũ, không tải asset mạng, không đổi camera zoom hay độ phân giải gameplay.
+- DungeonBuilder gọi bước sửa sau khi integrate để lần Build sau không gán lại các crop lỗi.
+- Bản sao trước chỉnh sửa nằm trong Backup/. Không hoàn tác các thay đổi sẵn có của người dùng.
+
+3. FILE ĐƯỢC THAY ĐỔI
+
+Danh sách đầy đủ từng file, gồm cả PNG và .meta: changed-files.txt cạnh báo cáo.
+
+Script sửa:
+Assets/Script/Dungeon/DungeonContent.cs
+Assets/Script/Dungeon/PlayerCombatController.cs
+Assets/Script/Dungeon/DungeonEnemy.cs
+Assets/Script/Dungeon/DungeonEntrance.cs
+Assets/Script/Dungeon/DungeonPlayer.cs
+Assets/Script/Dungeon/DungeonRock.cs
+Assets/Script/Dungeon/DungeonRuntimeChecks.cs
+Assets/Editor/DungeonBuilder.cs
+Assets/Editor/DungeonChecks.cs
+
+Script mới:
+Assets/Editor/DungeonVisualRepair.cs
+Assets/Editor/DungeonVisualReview.cs
+
+Prefab/data/scene:
+Assets/Prefabs/Dungeon/Enemy.prefab — sửa
+Assets/Prefabs/Dungeon/Entrance.prefab — mới, kết nối với cổng hiện có
+Assets/Resources/DungeonContent.asset — sửa tham chiếu và trường animation
+Assets/Data/Dungeon/CaveStone.asset — sửa icon
+Assets/Vung1.unity — thay cổng bằng instance prefab và collider mới
+
+Texture/sprite/clip mới:
+Assets/Art/DungeonGenerated/Repaired/*.png — 84 file, tên cụ thể trong changed-files.txt
+Assets/Art/DungeonGenerated/Repaired/Animation/Attack_Up.anim
+Assets/Art/DungeonGenerated/Repaired/Animation/Attack_Down.anim
+Assets/Art/DungeonGenerated/Repaired/Animation/Attack_Left.anim
+Assets/Art/DungeonGenerated/Repaired/Animation/Attack_Right.anim
+
+Không sửa Scene Dungeon, cấu hình Difficulty, WeaponData, chest prefab, camera hoặc Animator Controller của Player. Không tạo Animator Controller giả cho hệ animation quái bằng script.
+
+4. KẾT QUẢ KIỂM THỬ
+
+Đã chạy trực tiếp trong Unity Editor, không chỉ biên dịch:
+- Edit Mode: PASS 379 kiểm tra, 3.000 bản đồ (30 seed x đủ 100 tầng). Kiểm tra đường đi, điểm sinh, tầng thưởng, độ khó, damage/crit, save roundtrip; thêm kiểm tra canvas/PPU/frame không rỗng và 4 clip không có scale curve.
+- Play Mode: PASS 317 kiểm tra tích hợp. Tấn công 4 hướng đúng damage và crit, AI gây sát thương của cả 5 loại, Idle/Hit/Death đủ thân và trả pool; khai thác và loot; modal input; HP/EP; Inventory; đại diện tầng 1/10/20/25/35/50/65/75/85/100; rương tầng 25/50/75/100; elevator; phục hồi khi chết; lưu/đọc và rollback giao dịch lỗi.
+- Restart test: PASS. Player.Start trong phiên Play Mode mới đọc lại save của phiên trước, giữ HP/EP, tiền, item và slot, lựa chọn Hotbar, seed, bốn rương, elevator và cây nông trại.
+- Farming regression: PASS OriginalHoePlantAndHarvestAnimationsStillWork (9,26 giây).
+- Visual review: PASS 17 kiểm tra. Chụp Game View cửa đóng/mở; xác minh thay frame trước chuyển Scene; đủ 5 loại quái qua 4 frame; kiếm 4 hướng giữ đúng scale; QueueStateEvent phím E thật trong Input System tại cửa xuống đưa tầng 1 sang 2; thoát bình thường về (-3; 1).
+- Ảnh Game View đã được mở và xem trực tiếp: gate-closed/opening/open, all-enemies-frame-0..3, attack-Up/Down/Left/Right, stairs-interaction và farm-final.
+- Prefab audit: Enemy, Entrance và TreasureChest đều 0 Missing Script. Các frame tham chiếu của content đã resolve; Console cuối 0 error.
+- Đã Force Import lại content, mở lại Vung1 từ disk và xác nhận scene sạch: 8/16/16/16/16 frame quái, 7 frame cửa và 4 clip vẫn tồn tại sau khi thoát Play Mode/domain reload.
+- Unity được để ở Edit Mode, Vung1 sạch. Cờ dùng save thử nghiệm đã tắt. Các phiên thử dùng Temp/DungeonTests, không dùng save thật.
+
+Bằng chứng:
+Docs/Dungeon/editmode-results.txt
+Docs/Dungeon/playmode-results.txt
+Docs/Dungeon/restart-results.txt
+Docs/DungeonVisualRepair/visual-results.txt
+Docs/DungeonVisualRepair/movement-results.txt — 5 loại đều di chuyển thực tế 0,581–1,124 unit, 5–8 frame riêng/loại
+Docs/DungeonVisualRepair/final-state.txt
+Docs/DungeonVisualRepair/slices.txt
+Các ảnh PNG trong thư mục này và Docs/Dungeon.
+
+Ghi chú kiểm thử:
+- Lượt Play Mode đầu dừng khi thử trả thưởng cuối fade, do assertion kiểm tra sớm hơn. Đã kiểm tra lại vòng đời chết; bản cuối giữ thời điểm ghi nhận kill/thưởng ngay khi HP=0 như hệ thống cũ và chỉ trì hoãn despawn, tránh mất tiến trình khi đổi tầng giữa hiệu ứng. Suite có chờ đầy đủ hiệu ứng trước khi xác minh vòng đời.
+- Khi trở về farm, có thể nhặt chiếc cuốc đã được đặt sẵn tại điểm trở về. Đã xác minh không mất vật phẩm. Phép kiểm tra cho phép pickup hợp lệ này, thay vì yêu cầu chuỗi JSON inventory phải giữ nguyên tuyệt đối sau khi nhặt thêm đồ.
+- Các ảnh floor trong suite tích hợp chủ động tắt quái để đo gameplay độc lập; ảnh all-enemies là bằng chứng hình ảnh riêng cho đủ 5 loại.
+
+5. GIỚI HẠN / NỘI DUNG CHƯA XÁC MINH
+
+- Không còn lỗi cắt thiếu frame đã tái hiện trên 5 loại quái đang dùng. Các loài có PNG trong thư viện nhưng không được DungeonContent spawn không bị thay đổi hoặc tuyên bố đã kiểm thử.
+- Không có sprite nguồn Attack/Hit/Death riêng hoàn chỉnh cho mọi loài. Giải pháp đã dùng là frame thân đúng loài + state machine, wind-up/movement/flash/fade. Không tuyên bố đã tạo bộ sprite vẽ mới cho các trạng thái đó.
+- Đã kiểm tra phiên Play Mode mới, domain reload, force reimport và mở lại scene. Chưa đóng toàn bộ tiến trình Unity rồi khởi động lại Editor; không tuyên bố đã thử bước này.
+- NPC/trading không được chơi lại toàn bộ trong lượt này; không chỉnh script hoặc asset NPC/trading. Không có benchmark FPS trước/sau để khẳng định mức tăng hiệu năng.
+- Còn warning CS0618 enableWordWrapping trong FarmInventoryUIDesigner có từ trước, ngoài phạm vi sửa Dungeon. Không có compile error mới.

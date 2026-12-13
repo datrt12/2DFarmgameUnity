@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 707c5d3807643ef448927b1966877d29, type: 3}
+  m_Name: snowhex_gold_pickaxe
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  equipment: {fileID: 11400000, guid: 5e552e2e4ce2f3344a494ce3ebfec5d7, type: 2}
+  itemID: snowhex_gold_pickaxe
+  itemName: Cuoc chim - Vang
+  icon: {fileID: 21300000, guid: 2a44a8b1cc2c6ad4cab963b0c574cdcb, type: 3}
+  description: Dap da va quang; quang sau can cuoc chim cap cao.
+  maxStack: 1
+  collectablePrefab: {fileID: 4182785858449297475, guid: 5242ab39e07d24840a5b9816ceed7e6c, type: 3}
+  itemCategory: 1
+  toolType: 4
+  buyPrice: 0
+  sellPrice: 800

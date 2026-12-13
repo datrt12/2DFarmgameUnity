@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 707c5d3807643ef448927b1966877d29, type: 3}
+  m_Name: snowhex_copper_scythe
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  equipment: {fileID: 11400000, guid: 875568a537e8bad4ebd79021ea6c23b6, type: 2}
+  itemID: snowhex_copper_scythe
+  itemName: Liem - Dong
+  icon: {fileID: 21300000, guid: ee4e6e2e5202ae0459197250104903db, type: 3}
+  description: Cat co va thu hoach cay da chin; bo qua cay chua chin.
+  maxStack: 1
+  collectablePrefab: {fileID: 2444766384695409646, guid: d03bdfb4c1ec36148be1b58671794f05, type: 3}
+  itemCategory: 1
+  toolType: 9
+  buyPrice: 0
+  sellPrice: 200

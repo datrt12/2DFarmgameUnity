@@ -1,0 +1,35 @@
+{
+    "scenes": [
+        "Assets/Vung1.unity: 1185 environment sprites inspected; 2 nonuniform transforms repaired",
+        "Assets/Vung2.unity: 1190 environment sprites inspected; 0 nonuniform transforms repaired",
+        "Assets/Scenes/Vung2.unity: 0 environment sprites inspected; 0 nonuniform transforms repaired"
+    ],
+    "changedTextures": [],
+    "inspectedTextures": [
+        "Assets/Titemap/TilesetFloor.png",
+        "Assets/Titemap/TilesetNature.png",
+        "Assets/Art/FarmDesign/FarmRelief.png",
+        "Assets/Titemap/TilesetHouse.png",
+        "Assets/Titemap/TilesetWater.png",
+        "Assets/Art/TownGenerated/Gate.png",
+        "Assets/Titemap/TilesetElement.png",
+        "Assets/Titemap/Tileset Grass Spring.png",
+        "Assets/Art/TownGenerated/SeasonGrass0.png",
+        "Assets/Art/TownGenerated/RoadTile.png",
+        "Assets/Art/TownGenerated/tree2_0.png",
+        "Assets/Art/TownGenerated/tree3_0.png",
+        "Assets/Art/TownGenerated/Season0.png",
+        "Assets/Art/TownGenerated/house2_season0.png",
+        "Assets/Art/TownGenerated/tree1_0.png",
+        "Assets/Art/TownGenerated/tree4_0.png",
+        "Assets/Art/TownGenerated/house5_season0.png",
+        "Assets/Art/TownGenerated/house0_season0.png",
+        "Assets/Art/TownGenerated/house1_season0.png",
+        "Assets/Art/TownGenerated/house6_season0.png",
+        "Assets/Art/TownGenerated/house3_season0.png",
+        "Assets/Art/TownGenerated/house4_season0.png",
+        "Assets/Art/TownGenerated/house9_season0.png",
+        "Assets/Art/TownGenerated/house8_season0.png",
+        "Assets/Art/TownGenerated/house7_season0.png"
+    ]
+}

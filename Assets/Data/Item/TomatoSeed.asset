@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 707c5d3807643ef448927b1966877d29, type: 3}
+  m_Name: TomatoSeed
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  equipment: {fileID: 0}
+  itemID: tomatoseed
+  itemName: "H\u1EA1t C\xE0 chua"
+  icon: {fileID: 21300000, guid: 40a9bdacae841aa48b06faae64afbb76, type: 3}
+  description: "Tr\u1ED3ng v\xE0o m\xF9a: H\xE8 (ho\u1EB7c quanh n\u0103m trong Nh\xE0
+    k\xEDnh). Ch\xEDn sau 9 ng\xE0y t\u01B0\u1EDBi n\u01B0\u1EDBc. Thu ho\u1EA1ch
+    nhi\u1EC1u l\u1EA7n (m\u1ECDc l\u1EA1i m\u1ED7i 3 ng\xE0y)."
+  maxStack: 99
+  collectablePrefab: {fileID: 5627750059778531548, guid: e98ad85250cfe7045a1479bec29a7d88, type: 3}
+  itemCategory: 2
+  toolType: 0
+  buyPrice: 60
+  sellPrice: 30

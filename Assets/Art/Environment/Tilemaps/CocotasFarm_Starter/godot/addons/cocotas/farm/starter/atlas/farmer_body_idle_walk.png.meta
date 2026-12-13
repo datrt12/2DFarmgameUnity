@@ -1,0 +1,1196 @@
+fileFormatVersion: 2
+guid: 5a5736516a5f7904092068afb18d4ec2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2105002583317170700
+    second: farmer_body_idle_walk_0
+  - first:
+      213: 7933393407251863710
+    second: farmer_body_idle_walk_1
+  - first:
+      213: -4979856473468620639
+    second: farmer_body_idle_walk_2
+  - first:
+      213: 830360664955136032
+    second: farmer_body_idle_walk_3
+  - first:
+      213: -3088228777721782606
+    second: farmer_body_idle_walk_4
+  - first:
+      213: -3368770065264460569
+    second: farmer_body_idle_walk_5
+  - first:
+      213: -8526842593503609366
+    second: farmer_body_idle_walk_6
+  - first:
+      213: -4685475450761433171
+    second: farmer_body_idle_walk_7
+  - first:
+      213: 5368183890742813044
+    second: farmer_body_idle_walk_8
+  - first:
+      213: -3114608782151402018
+    second: farmer_body_idle_walk_9
+  - first:
+      213: 1598221727895057825
+    second: farmer_body_idle_walk_10
+  - first:
+      213: 3001579342318332863
+    second: farmer_body_idle_walk_11
+  - first:
+      213: -3390245514145725788
+    second: farmer_body_idle_walk_12
+  - first:
+      213: -3225342939426970080
+    second: farmer_body_idle_walk_13
+  - first:
+      213: -3460140550404636785
+    second: farmer_body_idle_walk_14
+  - first:
+      213: -2559757152344761878
+    second: farmer_body_idle_walk_15
+  - first:
+      213: 173577771258935109
+    second: farmer_body_idle_walk_16
+  - first:
+      213: -6725414329568475820
+    second: farmer_body_idle_walk_17
+  - first:
+      213: -3091821031464550988
+    second: farmer_body_idle_walk_18
+  - first:
+      213: 2858004868303979402
+    second: farmer_body_idle_walk_19
+  - first:
+      213: -8818481976927259721
+    second: farmer_body_idle_walk_20
+  - first:
+      213: -660822664281333283
+    second: farmer_body_idle_walk_21
+  - first:
+      213: -5517335044995827992
+    second: farmer_body_idle_walk_22
+  - first:
+      213: -5377302772307869193
+    second: farmer_body_idle_walk_23
+  - first:
+      213: 254096758675395824
+    second: farmer_body_idle_walk_24
+  - first:
+      213: -951242218728420267
+    second: farmer_body_idle_walk_25
+  - first:
+      213: -7425218440682696331
+    second: farmer_body_idle_walk_26
+  - first:
+      213: -1329759758439768292
+    second: farmer_body_idle_walk_27
+  - first:
+      213: -3516621542172873129
+    second: farmer_body_idle_walk_28
+  - first:
+      213: -5032006717820283895
+    second: farmer_body_idle_walk_29
+  - first:
+      213: 741286546161811387
+    second: farmer_body_idle_walk_30
+  - first:
+      213: -5244584315293919981
+    second: farmer_body_idle_walk_31
+  - first:
+      213: 2566118267475651859
+    second: farmer_body_idle_walk_32
+  - first:
+      213: 5122794541705223735
+    second: farmer_body_idle_walk_33
+  - first:
+      213: 9208728308271954854
+    second: farmer_body_idle_walk_34
+  - first:
+      213: -3224558688118209588
+    second: farmer_body_idle_walk_35
+  - first:
+      213: -369835935054563987
+    second: farmer_body_idle_walk_36
+  - first:
+      213: -5028415256461793553
+    second: farmer_body_idle_walk_37
+  - first:
+      213: 6861660383841237552
+    second: farmer_body_idle_walk_38
+  - first:
+      213: -6682395886280539996
+    second: farmer_body_idle_walk_39
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: farmer_body_idle_walk_0
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 905
+        width: 64
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0a46ed52b8763d10800000000000000
+      internalID: 2105002583317170700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farmer_body_idle_walk_1
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 905
+        width: 64
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e985cae5543191e60800000000000000
+      internalID: 7933393407251863710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farmer_body_idle_walk_2
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 905
+        width: 64
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a0397afbeef3eab0800000000000000
+      internalID: -4979856473468620639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farmer_body_idle_walk_3
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 905
+        width: 64
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 028ab1610a8068b00800000000000000
+      internalID: 830360664955136032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farmer_body_idle_walk_4
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 777
+        width: 64
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2be11cee9486425d0800000000000000
+      internalID: -3088228777721782606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farmer_body_idle_walk_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 777
+        width: 64
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ec31f16979bf31d0800000000000000
+      internalID: -3368770065264460569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farmer_body_idle_walk_6
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 777
+        width: 64
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aedfb8e96d19aa980800000000000000
+      internalID: -8526842593503609366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farmer_body_idle_walk_7
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 777
+        width: 64
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daf2d89f6e8d9feb0800000000000000
+      internalID: -4685475450761433171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farmer_body_idle_walk_8
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 649
+        width: 65
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47123b88ece9f7a40800000000000000
+      internalID: 5368183890742813044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farmer_body_idle_walk_9
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 649
+        width: 65
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eddbd8580dfa6c4d0800000000000000
+      internalID: -3114608782151402018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farmer_body_idle_walk_10
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 649
+        width: 65
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a5fe7b91360e2610800000000000000
+      internalID: 1598221727895057825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farmer_body_idle_walk_11
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 649
+        width: 65
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbbe8004280c7a920800000000000000
+      internalID: 3001579342318332863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farmer_body_idle_walk_12
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 521
+        width: 65
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a28bfbcaad63f0d0800000000000000
+      internalID: -3390245514145725788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farmer_body_idle_walk_13
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 521
+        width: 65
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02624a86fa74d33d0800000000000000
+      internalID: -3225342939426970080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farmer_body_idle_walk_14
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 521
+        width: 65
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8ff434808c1bffc0800000000000000
+      internalID: -3460140550404636785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farmer_body_idle_walk_15
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 521
+        width: 65
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae9993f9e6ae97cd0800000000000000
+      internalID: -2559757152344761878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farmer_body_idle_walk_16
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 390
+        width: 65
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 547fac4301ca86200800000000000000
+      internalID: 173577771258935109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farmer_body_idle_walk_17
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 392
+        width: 65
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 455cfbecc478aa2a0800000000000000
+      internalID: -6725414329568475820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farmer_body_idle_walk_18
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 393
+        width: 64
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bd397e2725a715d0800000000000000
+      internalID: -3091821031464550988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farmer_body_idle_walk_19
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 390
+        width: 65
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a83889d094ca9a720800000000000000
+      internalID: 2858004868303979402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farmer_body_idle_walk_20
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 392
+        width: 65
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b3f0134d557e9580800000000000000
+      internalID: -8818481976927259721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farmer_body_idle_walk_21
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 393
+        width: 64
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd1ebfbb94944d6f0800000000000000
+      internalID: -660822664281333283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farmer_body_idle_walk_22
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 262
+        width: 66
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e6b538320d7e63b0800000000000000
+      internalID: -5517335044995827992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farmer_body_idle_walk_23
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 265
+        width: 65
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f1cdd66e9bff55b0800000000000000
+      internalID: -5377302772307869193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farmer_body_idle_walk_24
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 264
+        width: 64
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f4dc6fd7abb68300800000000000000
+      internalID: 254096758675395824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farmer_body_idle_walk_25
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 262
+        width: 66
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55c8651fd328cc2f0800000000000000
+      internalID: -951242218728420267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farmer_body_idle_walk_26
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 265
+        width: 65
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5719d6f2b2354f890800000000000000
+      internalID: -7425218440682696331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farmer_body_idle_walk_27
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 264
+        width: 64
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1f96998b8ebb8de0800000000000000
+      internalID: -1329759758439768292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farmer_body_idle_walk_28
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 137
+        width: 64
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75eac49d653723fc0800000000000000
+      internalID: -3516621542172873129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farmer_body_idle_walk_29
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 137
+        width: 64
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90451f40d88ba2ab0800000000000000
+      internalID: -5032006717820283895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farmer_body_idle_walk_30
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 137
+        width: 64
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbf30ccaf24994a00800000000000000
+      internalID: 741286546161811387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farmer_body_idle_walk_31
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 137
+        width: 64
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 315125c2a5e7737b0800000000000000
+      internalID: -5244584315293919981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farmer_body_idle_walk_32
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 137
+        width: 64
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31de688e7feac9320800000000000000
+      internalID: 2566118267475651859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farmer_body_idle_walk_33
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 137
+        width: 64
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73e56a37e72d71740800000000000000
+      internalID: 5122794541705223735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farmer_body_idle_walk_34
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 9
+        width: 64
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ab32af3b99fbcf70800000000000000
+      internalID: 9208728308271954854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farmer_body_idle_walk_35
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 9
+        width: 64
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc3805525f01043d0800000000000000
+      internalID: -3224558688118209588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farmer_body_idle_walk_36
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 9
+        width: 64
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d65f5e13d241edaf0800000000000000
+      internalID: -369835935054563987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farmer_body_idle_walk_37
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 9
+        width: 64
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe6a07747fa773ab0800000000000000
+      internalID: -5028415256461793553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farmer_body_idle_walk_38
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 9
+        width: 64
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03a3a34b3c3893f50800000000000000
+      internalID: 6861660383841237552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farmer_body_idle_walk_39
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 9
+        width: 64
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a087b5a85c5343a0800000000000000
+      internalID: -6682395886280539996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      farmer_body_idle_walk_0: 2105002583317170700
+      farmer_body_idle_walk_1: 7933393407251863710
+      farmer_body_idle_walk_10: 1598221727895057825
+      farmer_body_idle_walk_11: 3001579342318332863
+      farmer_body_idle_walk_12: -3390245514145725788
+      farmer_body_idle_walk_13: -3225342939426970080
+      farmer_body_idle_walk_14: -3460140550404636785
+      farmer_body_idle_walk_15: -2559757152344761878
+      farmer_body_idle_walk_16: 173577771258935109
+      farmer_body_idle_walk_17: -6725414329568475820
+      farmer_body_idle_walk_18: -3091821031464550988
+      farmer_body_idle_walk_19: 2858004868303979402
+      farmer_body_idle_walk_2: -4979856473468620639
+      farmer_body_idle_walk_20: -8818481976927259721
+      farmer_body_idle_walk_21: -660822664281333283
+      farmer_body_idle_walk_22: -5517335044995827992
+      farmer_body_idle_walk_23: -5377302772307869193
+      farmer_body_idle_walk_24: 254096758675395824
+      farmer_body_idle_walk_25: -951242218728420267
+      farmer_body_idle_walk_26: -7425218440682696331
+      farmer_body_idle_walk_27: -1329759758439768292
+      farmer_body_idle_walk_28: -3516621542172873129
+      farmer_body_idle_walk_29: -5032006717820283895
+      farmer_body_idle_walk_3: 830360664955136032
+      farmer_body_idle_walk_30: 741286546161811387
+      farmer_body_idle_walk_31: -5244584315293919981
+      farmer_body_idle_walk_32: 2566118267475651859
+      farmer_body_idle_walk_33: 5122794541705223735
+      farmer_body_idle_walk_34: 9208728308271954854
+      farmer_body_idle_walk_35: -3224558688118209588
+      farmer_body_idle_walk_36: -369835935054563987
+      farmer_body_idle_walk_37: -5028415256461793553
+      farmer_body_idle_walk_38: 6861660383841237552
+      farmer_body_idle_walk_39: -6682395886280539996
+      farmer_body_idle_walk_4: -3088228777721782606
+      farmer_body_idle_walk_5: -3368770065264460569
+      farmer_body_idle_walk_6: -8526842593503609366
+      farmer_body_idle_walk_7: -4685475450761433171
+      farmer_body_idle_walk_8: 5368183890742813044
+      farmer_body_idle_walk_9: -3114608782151402018
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

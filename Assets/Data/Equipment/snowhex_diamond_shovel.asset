@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 707c5d3807643ef448927b1966877d29, type: 3}
+  m_Name: snowhex_diamond_shovel
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  equipment: {fileID: 11400000, guid: e96fee236084eff4a8e82814e5a6c502, type: 2}
+  itemID: snowhex_diamond_shovel
+  itemName: Xeng - Kim cuong
+  icon: {fileID: 21300000, guid: 5c227c0dd887ecd428f2f4c7076d4c13, type: 3}
+  description: Dao cac u dat / cat duoc danh dau, khong thay cho cuoc dat.
+  maxStack: 1
+  collectablePrefab: {fileID: 503596112541426950, guid: c78c04cb748451e4b91ce8acdd093345, type: 3}
+  itemCategory: 1
+  toolType: 8
+  buyPrice: 0
+  sellPrice: 1250

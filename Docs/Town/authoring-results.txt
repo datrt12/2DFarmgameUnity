@@ -1,0 +1,4 @@
+PASS
+Locked manually edited building preserved
+Unmanaged scene object preserved
+Fixed seed reproduces all house positions and furniture configurations

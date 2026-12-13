@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e748c3c27310bf64dbd1d71403852475, type: 3}
+  m_Name: KaleCrop
+  m_EditorClassIdentifier: Assembly-CSharp::CropData
+  cropName: "C\u1EA3i xo\u0103n"
+  seedItem: {fileID: 11400000, guid: 512f8ae2201e46888989adf04bdd1e07, type: 2}
+  growthSprites:
+  - {fileID: 8135984154929505850, guid: 79575477e1c984f4f89b43737475fbaf, type: 3}
+  - {fileID: -1938571469537211903, guid: fe8a121a0b75805428c4832797242938, type: 3}
+  - {fileID: 7618781740889409531, guid: 8ac92f5d797f5f645b612164f13aa644, type: 3}
+  - {fileID: 7556203482665923309, guid: 8563e30b53c3c5f468ec84fcda17cb1b, type: 3}
+  - {fileID: -7336856635519166395, guid: fb8aa138057e338458f093e02573e118, type: 3}
+  - {fileID: -7001879971616947854, guid: 49508c173ed0af84d8df2b8c7f3bbca1, type: 3}
+  stageDuration: 1440
+  legacyStageSeconds: 3
+  harvestItem: {fileID: 11400000, guid: 1b07fa01ed371ff4ab71004502147398, type: 2}
+  harvestAmount: 1
+  matureDropDelay: 0

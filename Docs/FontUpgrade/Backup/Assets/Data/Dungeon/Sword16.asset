@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 95e3627bb61910146b1363fe850b9c1a, type: 3}
+  m_Name: Sword16
+  m_EditorClassIdentifier: Assembly-CSharp::FarmDungeon.WeaponData
+  itemID: dungeon_sword_16
+  itemName: Deep Mine Sword 16
+  icon: {fileID: 21300000, guid: 92e6cdef99e6520438f670765bd32d14, type: 3}
+  description: 'Physical | Short range
+
+    Damage: 50 | Critical: 17 % | x2
+
+    Attack:
+    0.42s | Knockback: 4.7
+
+    Left click / Space. Normal attacks cost no energy.'
+  maxStack: 1
+  collectablePrefab: {fileID: 0}
+  itemCategory: 1
+  toolType: 6
+  buyPrice: 0
+  sellPrice: 0
+  damage: 50
+  criticalChance: 0.168
+  criticalMultiplier: 2
+  attackDuration: 0.4168421
+  range: 1.5868421
+  knockback: 4.684211

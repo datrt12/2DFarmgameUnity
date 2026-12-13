@@ -1,0 +1,166 @@
+BÁO CÁO TÍCH HỢP TRANG BỊ SNOWHEX — Unity 6000.3.24f1
+Ngày thực hiện: 22/11/2026
+
+KẾT QUẢ ĐÃ LƯU TRONG PROJECT
+42 trang bị = 7 loại × 6 cấp Wood, Copper, Silver, Gold, Diamond, Crimson.
+Các loại: Sword, Dagger, Pickaxe, Axe, Hoe, Shovel, Scythe.
+44 công thức: 7 chế tạo Wood, 35 nâng cấp, 2 chuyển đổi cuốc/kiếm cũ sang Copper.
+9 nguyên liệu: gỗ, sợi cỏ, đất, cát và 5 loại quặng.
+137 ScriptableObject trong Assets/Data/Equipment; ToolUpgradeDatabase trong Resources.
+63 prefab trong Assets/Prefabs/Tools: 42 vật phẩm rơi, 20 điểm tài nguyên, 1 thợ rèn.
+
+Không thay Inventory bằng hệ thống mới. Project thực tế có 20 ô và Hotbar 7 ô;
+giữ nguyên kích thước này, hỗ trợ phím 1–7. Không thu nhỏ về 12/6 như mô tả cũ.
+Không tự động đổi item trong save cũ. Texture/ID cuốc và hạt giống cũ được giữ;
+bộ SnowHex dùng item ID riêng snowhex_<vật liệu>_<loại>.
+
+CÁCH SỬ DỤNG
+Mở Assets/Vung1.unity, Play. Thợ rèn ở phía đông nông trại, vị trí (24.5,-3.5).
+Đến gần và nhấn E; chọn công thức bên trái, xem thông số/nguyên liệu bên phải,
+nhấn Trao đổi để chế tạo/nâng cấp. Esc hoặc Đóng để thoát.
+Gần thợ rèn có 3 bó cành khởi đầu, cây/gốc/cỏ và điểm đào có cấu hình.
+Các bó cành chỉ nhận một lần trong save, không sinh lại khi chuyển scene.
+Chọn ô 1–7. Chuột trái dùng công cụ hoặc tấn công theo hướng nhìn/con trỏ.
+Hoe Silver trở lên: giữ chuột trái ít nhất 0.45 giây rồi thả để cuốc vùng rộng.
+Dagger có nhịp đâm nhanh và bộ đệm chuỗi 3 đòn. Mỗi đòn vẫn trừ thể lực.
+Tab mở túi; G/M giữ nguyên chức năng HUD hiện có.
+
+HÌNH ẢNH VÀ ASSET
+Nguồn: Assets/Titemap/All tools mini-pack by SnowHex/AllTools - SnowHex.png.
+Đã xem cả AllTools XL- SnowHex.png; không coi ảnh XL có chú thích là grid hợp lệ.
+Tách từ các sprite rect đã có của ảnh native, bỏ nền trong suốt/đen thuần.
+Sword/Dagger/Pickaxe/Axe/Hoe/Shovel Copper–Crimson lấy mẫu gốc SnowHex.
+Wood được bổ sung bảng màu gỗ; Scythe được bổ sung theo hình dáng/bảng màu bộ này.
+Đây là phần bổ sung, không tuyên bố tất cả 42 hình là sprite có sẵn trong pack.
+42 PNG trang bị nằm tại Assets/Art/Tools/<Tier>/; 9 PNG nguyên liệu nằm cùng gốc.
+Import Point, không mipmap, không compression, PPU 32 khớp Player Visual/Body.
+Cắt vùng alpha và đặt pivot tay cầm cho asset mới, không đổi PPU toàn project.
+Dùng Assets/UI/arrow_chevron_down.png cho chevron chọn ô; giữ highlight cũ.
+Tận dụng NPC, font TMP tiếng Việt, âm thanh hit và FarmActionFeedback hiện có.
+Ảnh kiểm tra: tools-preview.png, blacksmith.png, dungeon-equipment.png.
+
+GAMEPLAY VÀ TIẾN TRÌNH
+Sword/Dagger dùng PlayerCombatController và hitbox sát thương hiện có:
+4 hướng, hồi đòn, crit, knockback/hit feedback, khóa di chuyển khi thao tác.
+Pickaxe dùng DungeonRock.TryMine và yêu cầu cấp quặng.
+Axe chỉ phá Tree/Stump được khai báo; Shovel đào BuriedSoil/BuriedSand được khai báo.
+Scythe cắt cỏ và thu hoạch cây trưởng thành, bỏ qua cây chưa chín.
+Hoe dùng FarmInteractionTarget/FarmSoilManager, chỉ canh tác ô hợp lệ.
+Các công cụ dùng lại Animator/Hoe clips và animation event ApplyFarmAction;
+Scythe thêm cung quét trên toolPivot hiện có. Không scale nhân vật.
+Chiều dài hiển thị thiết lập riêng: sword .72, dagger .48, công cụ .68 world units.
+Sát thương kiếm: 5/9/15/23/32/44; dao: 3/6/9/14/20/27.
+Hiệu quả công cụ: 2/4/6/9/13/18. Thể lực 2–4 dao; 3–5 loại còn lại.
+Giá chế tạo/nâng cấp: 80/300/900/2200/5000/12000 xu.
+Wood cần 5 gỗ; nâng cấp cần công cụ trước đó + 2 gỗ + quặng tương ứng.
+Chi phí/cấp/quặng/thời gian/phạm vi nằm trong ScriptableObject để cân bằng tiếp.
+ToolDefinition là nguồn thông số dùng chung; WeaponData đọc cấu hình đó.
+
+Dungeon giữ generator 100 tầng hiện có, mở rộng loot và độ cứng quặng:
+1–20 Copper; 21–35 Silver; 36–65 Gold; 66–94 Diamond; 95–100 Crimson.
+Pickaxe tối thiểu theo các band: Wood/Copper/Copper/Silver/Gold/Diamond.
+Mốc 25/50/75/100 cho kiếm Silver/Gold/Diamond/Crimson và 10 nguyên liệu tương ứng,
+thông qua cơ chế rương thưởng/claim cũ. Crimson cần tiến trình sâu và nguyên liệu hiếm.
+Kiếm cũ và mới không thể bỏ qua điều kiện cuốc chim để phá quặng.
+
+CHẾ TẠO, UI VÀ LƯU TRỮ
+Dùng TradeOffer, TradingService, NPCMerchant và TradingUI hiện có.
+Giao dịch kiểm tra trước và commit inventory/tiền đồng bộ; thất bại không trừ một phần.
+Kiểm tra tiền, vật liệu, chỗ trống, tiến trình tầng trước khi nâng cấp.
+Tooltip có tên/cấp/loại/hiệu quả/thời gian/tầm/thể lực/mô tả/giá bán.
+So sánh nâng cấp có icon cũ/mới, thông số, nguyên liệu và tiền.
+Không tạo Inventory hoặc hệ thống tiền độc lập. Không thêm listener âm thanh thứ hai.
+Trading Canvas giữ tham chiếu hợp lệ sau đổi scene, không nhân đôi UI.
+Scene Vung2 bổ sung EventSystem Input System vì trước đó thiếu; kiểm tra một hệ thống/scene.
+Save giữ ID trang bị, thứ tự ô, lựa chọn, điểm tài nguyên đã cạn và vật phẩm rơi ngoài trời.
+Vật phẩm rơi Dungeon dùng DropRecord cũ. Trường save mới là tùy chọn, tương thích save cũ.
+Mọi lượt kiểm thử dùng đường dẫn save riêng trong Docs/Equipment hoặc Temp/DungeonTests.
+
+FILE SCRIPT MỚI
+Assets/Script/Equipment/ToolDefinition.cs
+Assets/Script/Equipment/ToolUpgradeDatabase.cs
+Assets/Script/Equipment/ToolActionController.cs
+Assets/Script/Equipment/ToolResourceNode.cs
+Assets/Script/Equipment/EquipmentWorldDrops.cs
+Assets/Script/Equipment/EquipmentSupply.cs
+Assets/Script/Equipment/BlacksmithStation.cs
+Assets/Script/Equipment/PersistentTradingCanvas.cs
+Assets/Script/Equipment/HotbarEquipmentMarker.cs
+Assets/Script/Equipment/EquipmentCheckHost.cs
+Assets/Script/Equipment/EquipmentIntegrationChecks.cs
+Assets/Editor/SnowHexEquipmentBuilder.cs
+Assets/Editor/EquipmentUIFinisher.cs
+Assets/Editor/EquipmentEditorChecks.cs
+
+FILE SCRIPT HIỆN CÓ ĐƯỢC MỞ RỘNG
+Trong Assets/Script:
+Items/ItemData.cs, Items/ToolType.cs, Items/DropItem.cs;
+Inventory/Inventory.cs, Inventory/UI/InventoryUI.cs,
+Inventory/UI/FarmInventoryPresentation.cs;
+Player/PlayerHeldItem.cs, Player/PlayerToolController.cs, Player/PlayerFarmActions.cs;
+Farming/FarmInteractionTarget.cs;
+Dungeon/WeaponData.cs, Dungeon/PlayerCombatController.cs, Dungeon/DungeonRock.cs,
+Dungeon/DungeonContent.cs, Dungeon/DungeonManager.cs, Dungeon/DungeonPlayer.cs,
+Dungeon/DungeonSaveData.cs, Dungeon/DungeonHUD.cs, Dungeon/DungeonRuntimeChecks.cs;
+Trading/TradeOffer.cs, Trading/TradingService.cs, Trading/TradingUI.cs;
+Dialogue/DialogueManager.cs, Dialogue/UI/DialogueUI.cs, NPC/NPCInteraction.cs;
+HUD/HUDSlotTooltip.cs, HUD/PlayerHUDController.cs, HUD/GuideContentData.cs.
+Assets/Editor/DungeonChecks.cs cập nhật kỳ vọng kiểm thử theo crit/stamina starter mới.
+
+PREFAB/SCENE/DỮ LIỆU
+Assets/Vung1.unity: SnowHex workshop/thợ rèn/điểm tài nguyên, kết nối công cụ và UI.
+Assets/Vung2.unity: EventSystem Input System còn thiếu.
+Assets/Scenes/Dungeon.unity không cần sửa scene; tích hợp qua runtime/catalog cũ.
+Assets/Prefabs/Tools/*.prefab, Assets/Data/Equipment/*.asset,
+Assets/Resources/ToolUpgradeDatabase.asset, Assets/Resources/DungeonContent.asset.
+Bản sao trước thay đổi: Docs/Equipment/Vung1.before-equipment.unity.
+Project đã có nhiều thay đổi từ công việc trước; danh sách này chỉ mô tả phần trang bị,
+không coi toàn bộ git status là thay đổi của lượt nâng cấp này.
+
+LỖI PHÁT HIỆN VÀ ĐÃ SỬA
+- Unity deserialize ô rỗng thành stack item=null, quantity=0: chuẩn hóa thành ô rỗng
+  khi tạo snapshot giao dịch; stack bất hợp lệ khác vẫn bị từ chối.
+- Animation clip ghi đè scale/pivot làm kiếm quá to: giới hạn kích thước sprite mới,
+  giữ scale pivot bằng 1 và cập nhật vị trí tay sau animation.
+- TradingUI/Dialogue/NPC giữ tham chiếu scene đã hủy: dùng instance chuẩn và canvas
+  bền qua scene, gắn lại tham chiếu khi scene nạp; tránh bản sao quản lý.
+- Phím E vào thợ rèn có thể kích hoạt tương tác phía sau: dùng cờ Consume sẵn có.
+- Prompt hội thoại chồng cửa sổ giao dịch: ẩn khi modal đang mở.
+- Thiếu EventSystem ở Vung2: thêm hệ thống Input System của scene.
+- Loot ngoài trời mất khi đi map: thêm record vào snapshot người chơi, phục hồi theo scene.
+- Bó gỗ khởi đầu có thể sinh lại qua scene: lưu ID đã thu thập.
+- Kiếm cũ có thể phá quặng bất chấp cấp: chỉ cho kiếm phá đá thường, quặng qua TryMine.
+- UI so sánh đè icon/nút: sắp lại vị trí, tăng vùng mô tả, giữ phong cách gỗ/giấy.
+
+KẾT QUẢ KIỂM THỬ THỰC TẾ
+- Windows Development Build: Succeeded, 0 errors, 1 warning, 226759249 bytes.
+  File: Docs/Equipment/Build/FarmGame.exe.
+- Chạy bản Windows bằng -equipment-smoke với save cô lập: PASS 259 kiểm tra.
+  Bằng chứng: native-results.txt, native-player.log. Tiến trình tự thoát sau kiểm tra.
+- Editor Play Mode: kết quả cuối được ghi trong editor-results.txt.
+- NUnit EditMode: 2/2 test đạt. Dungeon 379 kiểm tra, tạo 3000 tầng với nhiều seed;
+  Trading 23 kiểm tra transaction. Bằng chứng: unit-test-job.json.
+- NUnit PlayMode Inventory + farming cũ: 8/8 test đạt; farming 61 kiểm tra.
+  Bằng chứng: playmode-regression-job.json.
+- Kết quả hồi quy Dungeon đầy đủ: dungeon-playmode-job.json.
+- Đã xem trực tiếp contact sheet trang bị và ảnh UI thợ rèn/Dungeon trong Editor.
+- Kiểm tra 42 cấu hình/ID/sprite; 44 công thức; thiếu tiền/nguyên liệu/túi đầy;
+  7 loại sử dụng 4 hướng; frame/scale/grip; stamina; cây/cỏ/đào/đất/cây chưa chín;
+  quặng sâu, loot, rương, scene roundtrip Vung1/Vung2/Dungeon và Save/Load.
+- Native log không phát hiện Exception/FAIL/error CS. Console sau lượt NUnit túi đồ
+  không có error/warning. Build vẫn có warning; không tuyên bố project warning-free.
+
+GIỚI HẠN VÀ PHẦN CẦN CHƠI THỬ TIẾP
+- Axe/Shovel hoạt động trên điểm tài nguyên được đánh dấu và prefab đã cấu hình.
+  Chưa chuyển mọi cây trang trí hoặc mọi tile đất/cát của tất cả map thành tài nguyên.
+- Chưa có mô phỏng cây lớn đổ đầy đủ; hiện có rung/flash/feedback/vật phẩm rơi.
+- Effect tận dụng feedback pixel và âm thanh hiện có; chưa có bộ VFX riêng hoàn toàn
+  khác nhau cho từng vật liệu và từng thao tác.
+- Tooltip hiển thị giá bán; thợ rèn tập trung chế tạo/nâng cấp, không thêm một chợ bán
+  toàn bộ trang bị độc lập. Hệ thống giao dịch hiện có vẫn được giữ.
+- Đã thử 4 hướng cho 7 loại ở Crimson và kiểm tra dữ liệu cả 42; chưa kiểm từng frame
+  của mọi tổ hợp 42×4, mọi animation controller tùy chỉnh hoặc thiết bị gamepad.
+- Chưa chơi tay liên tục từ tầng 1 đến 100 để chốt cân bằng kinh tế/độ khó.
+- Native smoke chạy tự động batchmode; kiểm tra hình ảnh qua Editor, chưa có lượt
+  chơi tay dài trong standalone hoặc đo tải hàng nghìn drop cùng lúc.
+- Không thay nội dung save người chơi thật bằng dữ liệu kiểm thử.

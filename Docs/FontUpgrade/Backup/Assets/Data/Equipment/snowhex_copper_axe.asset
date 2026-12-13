@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 707c5d3807643ef448927b1966877d29, type: 3}
+  m_Name: snowhex_copper_axe
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  equipment: {fileID: 11400000, guid: a3ad2b2b2c4b2ea4bb3653a075647e27, type: 2}
+  itemID: snowhex_copper_axe
+  itemName: "R\xECu \xB7 Copper"
+  icon: {fileID: 21300000, guid: fc07779ded947e441a7f93d8c78bded0, type: 3}
+  description: "Ch\u1EB7t c\xE2y v\xE0 g\u1ED1c c\xE2y c\xF3 th\u1EC3 khai th\xE1c."
+  maxStack: 1
+  collectablePrefab: {fileID: 2911935142187927922, guid: e6274151cf3c9e44aad6a0b422062044, type: 3}
+  itemCategory: 1
+  toolType: 3
+  buyPrice: 0
+  sellPrice: 200

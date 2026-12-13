@@ -1,0 +1,1082 @@
+PASS
+Farm Player exists
+Trip 0 farm gate loads town
+One persistent Player in town
+Player and Canvas identities retained
+Inventory currency selected slot retained
+Town arrival safe spawn 
+Town exterior camera matches Vung1 4.6 zoom
+Scene arrival reflects persistent clock season on trip 0
+Town camera follows persistent Player
+Town confiner updated
+Single active audio listener in town
+100 houses and matching exterior doors
+Outdoor wildlife spawner still exists
+Wildlife still spawns outdoors before entering a house
+Enter V2-H001
+No existing or newly spawned wildlife indoors V2-H001
+Interior sprites render at native scale V2-H001
+Furniture uses true 16 PPU dimensions V2-H001
+Interior V2-H001 safe spawn 
+Correct house spawn V2-H001
+Interior camera target V2-H001
+Exit restores outdoor state and farm zoom V2-H001
+Exact return V2-H001
+Exterior V2-H001 safe spawn 
+Enter V2-H002
+No existing or newly spawned wildlife indoors V2-H002
+Interior sprites render at native scale V2-H002
+Furniture uses true 16 PPU dimensions V2-H002
+Interior V2-H002 safe spawn 
+Correct house spawn V2-H002
+Interior camera target V2-H002
+Exit restores outdoor state and farm zoom V2-H002
+Exact return V2-H002
+Exterior V2-H002 safe spawn 
+Enter V2-H003
+No existing or newly spawned wildlife indoors V2-H003
+Interior sprites render at native scale V2-H003
+Furniture uses true 16 PPU dimensions V2-H003
+Interior V2-H003 safe spawn 
+Correct house spawn V2-H003
+Interior camera target V2-H003
+Exit restores outdoor state and farm zoom V2-H003
+Exact return V2-H003
+Exterior V2-H003 safe spawn 
+Enter V2-H004
+No existing or newly spawned wildlife indoors V2-H004
+Interior sprites render at native scale V2-H004
+Furniture uses true 16 PPU dimensions V2-H004
+Interior V2-H004 safe spawn 
+Correct house spawn V2-H004
+Interior camera target V2-H004
+Exit restores outdoor state and farm zoom V2-H004
+Exact return V2-H004
+Exterior V2-H004 safe spawn 
+Enter V2-H005
+No existing or newly spawned wildlife indoors V2-H005
+Interior sprites render at native scale V2-H005
+Furniture uses true 16 PPU dimensions V2-H005
+Interior V2-H005 safe spawn 
+Correct house spawn V2-H005
+Interior camera target V2-H005
+Exit restores outdoor state and farm zoom V2-H005
+Exact return V2-H005
+Exterior V2-H005 safe spawn 
+Enter V2-H006
+No existing or newly spawned wildlife indoors V2-H006
+Interior sprites render at native scale V2-H006
+Furniture uses true 16 PPU dimensions V2-H006
+Interior V2-H006 safe spawn 
+Correct house spawn V2-H006
+Interior camera target V2-H006
+Exit restores outdoor state and farm zoom V2-H006
+Exact return V2-H006
+Exterior V2-H006 safe spawn 
+Enter V2-H007
+No existing or newly spawned wildlife indoors V2-H007
+Interior sprites render at native scale V2-H007
+Furniture uses true 16 PPU dimensions V2-H007
+Interior V2-H007 safe spawn 
+Correct house spawn V2-H007
+Interior camera target V2-H007
+Exit restores outdoor state and farm zoom V2-H007
+Exact return V2-H007
+Exterior V2-H007 safe spawn 
+Enter V2-H008
+No existing or newly spawned wildlife indoors V2-H008
+Interior sprites render at native scale V2-H008
+Furniture uses true 16 PPU dimensions V2-H008
+Interior V2-H008 safe spawn 
+Correct house spawn V2-H008
+Interior camera target V2-H008
+Exit restores outdoor state and farm zoom V2-H008
+Exact return V2-H008
+Exterior V2-H008 safe spawn 
+Enter V2-H009
+No existing or newly spawned wildlife indoors V2-H009
+Interior sprites render at native scale V2-H009
+Furniture uses true 16 PPU dimensions V2-H009
+Interior V2-H009 safe spawn 
+Correct house spawn V2-H009
+Interior camera target V2-H009
+Exit restores outdoor state and farm zoom V2-H009
+Exact return V2-H009
+Exterior V2-H009 safe spawn 
+Enter V2-H010
+No existing or newly spawned wildlife indoors V2-H010
+Interior sprites render at native scale V2-H010
+Furniture uses true 16 PPU dimensions V2-H010
+Interior V2-H010 safe spawn 
+Correct house spawn V2-H010
+Interior camera target V2-H010
+Exit restores outdoor state and farm zoom V2-H010
+Exact return V2-H010
+Exterior V2-H010 safe spawn 
+Enter V2-H011
+No existing or newly spawned wildlife indoors V2-H011
+Interior sprites render at native scale V2-H011
+Furniture uses true 16 PPU dimensions V2-H011
+Interior V2-H011 safe spawn 
+Correct house spawn V2-H011
+Interior camera target V2-H011
+Exit restores outdoor state and farm zoom V2-H011
+Exact return V2-H011
+Exterior V2-H011 safe spawn 
+Enter V2-H012
+No existing or newly spawned wildlife indoors V2-H012
+Interior sprites render at native scale V2-H012
+Furniture uses true 16 PPU dimensions V2-H012
+Interior V2-H012 safe spawn 
+Correct house spawn V2-H012
+Interior camera target V2-H012
+Exit restores outdoor state and farm zoom V2-H012
+Exact return V2-H012
+Exterior V2-H012 safe spawn 
+Enter V2-H013
+No existing or newly spawned wildlife indoors V2-H013
+Interior sprites render at native scale V2-H013
+Furniture uses true 16 PPU dimensions V2-H013
+Interior V2-H013 safe spawn 
+Correct house spawn V2-H013
+Interior camera target V2-H013
+Exit restores outdoor state and farm zoom V2-H013
+Exact return V2-H013
+Exterior V2-H013 safe spawn 
+Enter V2-H014
+No existing or newly spawned wildlife indoors V2-H014
+Interior sprites render at native scale V2-H014
+Furniture uses true 16 PPU dimensions V2-H014
+Interior V2-H014 safe spawn 
+Correct house spawn V2-H014
+Interior camera target V2-H014
+Exit restores outdoor state and farm zoom V2-H014
+Exact return V2-H014
+Exterior V2-H014 safe spawn 
+Enter V2-H015
+No existing or newly spawned wildlife indoors V2-H015
+Interior sprites render at native scale V2-H015
+Furniture uses true 16 PPU dimensions V2-H015
+Interior V2-H015 safe spawn 
+Correct house spawn V2-H015
+Interior camera target V2-H015
+Exit restores outdoor state and farm zoom V2-H015
+Exact return V2-H015
+Exterior V2-H015 safe spawn 
+Enter V2-H016
+No existing or newly spawned wildlife indoors V2-H016
+Interior sprites render at native scale V2-H016
+Furniture uses true 16 PPU dimensions V2-H016
+Interior V2-H016 safe spawn 
+Correct house spawn V2-H016
+Interior camera target V2-H016
+Exit restores outdoor state and farm zoom V2-H016
+Exact return V2-H016
+Exterior V2-H016 safe spawn 
+Enter V2-H017
+No existing or newly spawned wildlife indoors V2-H017
+Interior sprites render at native scale V2-H017
+Furniture uses true 16 PPU dimensions V2-H017
+Interior V2-H017 safe spawn 
+Correct house spawn V2-H017
+Interior camera target V2-H017
+Exit restores outdoor state and farm zoom V2-H017
+Exact return V2-H017
+Exterior V2-H017 safe spawn 
+Enter V2-H018
+No existing or newly spawned wildlife indoors V2-H018
+Interior sprites render at native scale V2-H018
+Furniture uses true 16 PPU dimensions V2-H018
+Interior V2-H018 safe spawn 
+Correct house spawn V2-H018
+Interior camera target V2-H018
+Exit restores outdoor state and farm zoom V2-H018
+Exact return V2-H018
+Exterior V2-H018 safe spawn 
+Enter V2-H019
+No existing or newly spawned wildlife indoors V2-H019
+Interior sprites render at native scale V2-H019
+Furniture uses true 16 PPU dimensions V2-H019
+Interior V2-H019 safe spawn 
+Correct house spawn V2-H019
+Interior camera target V2-H019
+Exit restores outdoor state and farm zoom V2-H019
+Exact return V2-H019
+Exterior V2-H019 safe spawn 
+Enter V2-H020
+No existing or newly spawned wildlife indoors V2-H020
+Interior sprites render at native scale V2-H020
+Furniture uses true 16 PPU dimensions V2-H020
+Interior V2-H020 safe spawn 
+Correct house spawn V2-H020
+Interior camera target V2-H020
+Exit restores outdoor state and farm zoom V2-H020
+Exact return V2-H020
+Exterior V2-H020 safe spawn 
+Enter V2-H021
+No existing or newly spawned wildlife indoors V2-H021
+Interior sprites render at native scale V2-H021
+Furniture uses true 16 PPU dimensions V2-H021
+Interior V2-H021 safe spawn 
+Correct house spawn V2-H021
+Interior camera target V2-H021
+Exit restores outdoor state and farm zoom V2-H021
+Exact return V2-H021
+Exterior V2-H021 safe spawn 
+Enter V2-H022
+No existing or newly spawned wildlife indoors V2-H022
+Interior sprites render at native scale V2-H022
+Furniture uses true 16 PPU dimensions V2-H022
+Interior V2-H022 safe spawn 
+Correct house spawn V2-H022
+Interior camera target V2-H022
+Exit restores outdoor state and farm zoom V2-H022
+Exact return V2-H022
+Exterior V2-H022 safe spawn 
+Enter V2-H023
+No existing or newly spawned wildlife indoors V2-H023
+Interior sprites render at native scale V2-H023
+Furniture uses true 16 PPU dimensions V2-H023
+Interior V2-H023 safe spawn 
+Correct house spawn V2-H023
+Interior camera target V2-H023
+Exit restores outdoor state and farm zoom V2-H023
+Exact return V2-H023
+Exterior V2-H023 safe spawn 
+Enter V2-H024
+No existing or newly spawned wildlife indoors V2-H024
+Interior sprites render at native scale V2-H024
+Furniture uses true 16 PPU dimensions V2-H024
+Interior V2-H024 safe spawn 
+Correct house spawn V2-H024
+Interior camera target V2-H024
+Exit restores outdoor state and farm zoom V2-H024
+Exact return V2-H024
+Exterior V2-H024 safe spawn 
+Enter V2-H025
+No existing or newly spawned wildlife indoors V2-H025
+Interior sprites render at native scale V2-H025
+Furniture uses true 16 PPU dimensions V2-H025
+Interior V2-H025 safe spawn 
+Correct house spawn V2-H025
+Interior camera target V2-H025
+Exit restores outdoor state and farm zoom V2-H025
+Exact return V2-H025
+Exterior V2-H025 safe spawn 
+Enter V2-H026
+No existing or newly spawned wildlife indoors V2-H026
+Interior sprites render at native scale V2-H026
+Furniture uses true 16 PPU dimensions V2-H026
+Interior V2-H026 safe spawn 
+Correct house spawn V2-H026
+Interior camera target V2-H026
+Exit restores outdoor state and farm zoom V2-H026
+Exact return V2-H026
+Exterior V2-H026 safe spawn 
+Enter V2-H027
+No existing or newly spawned wildlife indoors V2-H027
+Interior sprites render at native scale V2-H027
+Furniture uses true 16 PPU dimensions V2-H027
+Interior V2-H027 safe spawn 
+Correct house spawn V2-H027
+Interior camera target V2-H027
+Exit restores outdoor state and farm zoom V2-H027
+Exact return V2-H027
+Exterior V2-H027 safe spawn 
+Enter V2-H028
+No existing or newly spawned wildlife indoors V2-H028
+Interior sprites render at native scale V2-H028
+Furniture uses true 16 PPU dimensions V2-H028
+Interior V2-H028 safe spawn 
+Correct house spawn V2-H028
+Interior camera target V2-H028
+Exit restores outdoor state and farm zoom V2-H028
+Exact return V2-H028
+Exterior V2-H028 safe spawn 
+Enter V2-H029
+No existing or newly spawned wildlife indoors V2-H029
+Interior sprites render at native scale V2-H029
+Furniture uses true 16 PPU dimensions V2-H029
+Interior V2-H029 safe spawn 
+Correct house spawn V2-H029
+Interior camera target V2-H029
+Exit restores outdoor state and farm zoom V2-H029
+Exact return V2-H029
+Exterior V2-H029 safe spawn 
+Enter V2-H030
+No existing or newly spawned wildlife indoors V2-H030
+Interior sprites render at native scale V2-H030
+Furniture uses true 16 PPU dimensions V2-H030
+Interior V2-H030 safe spawn 
+Correct house spawn V2-H030
+Interior camera target V2-H030
+Exit restores outdoor state and farm zoom V2-H030
+Exact return V2-H030
+Exterior V2-H030 safe spawn 
+Enter V2-H031
+No existing or newly spawned wildlife indoors V2-H031
+Interior sprites render at native scale V2-H031
+Furniture uses true 16 PPU dimensions V2-H031
+Interior V2-H031 safe spawn 
+Correct house spawn V2-H031
+Interior camera target V2-H031
+Exit restores outdoor state and farm zoom V2-H031
+Exact return V2-H031
+Exterior V2-H031 safe spawn 
+Enter V2-H032
+No existing or newly spawned wildlife indoors V2-H032
+Interior sprites render at native scale V2-H032
+Furniture uses true 16 PPU dimensions V2-H032
+Interior V2-H032 safe spawn 
+Correct house spawn V2-H032
+Interior camera target V2-H032
+Exit restores outdoor state and farm zoom V2-H032
+Exact return V2-H032
+Exterior V2-H032 safe spawn 
+Enter V2-H033
+No existing or newly spawned wildlife indoors V2-H033
+Interior sprites render at native scale V2-H033
+Furniture uses true 16 PPU dimensions V2-H033
+Interior V2-H033 safe spawn 
+Correct house spawn V2-H033
+Interior camera target V2-H033
+Exit restores outdoor state and farm zoom V2-H033
+Exact return V2-H033
+Exterior V2-H033 safe spawn 
+Enter V2-H034
+No existing or newly spawned wildlife indoors V2-H034
+Interior sprites render at native scale V2-H034
+Furniture uses true 16 PPU dimensions V2-H034
+Interior V2-H034 safe spawn 
+Correct house spawn V2-H034
+Interior camera target V2-H034
+Exit restores outdoor state and farm zoom V2-H034
+Exact return V2-H034
+Exterior V2-H034 safe spawn 
+Enter V2-H035
+No existing or newly spawned wildlife indoors V2-H035
+Interior sprites render at native scale V2-H035
+Furniture uses true 16 PPU dimensions V2-H035
+Interior V2-H035 safe spawn 
+Correct house spawn V2-H035
+Interior camera target V2-H035
+Exit restores outdoor state and farm zoom V2-H035
+Exact return V2-H035
+Exterior V2-H035 safe spawn 
+Enter V2-H036
+No existing or newly spawned wildlife indoors V2-H036
+Interior sprites render at native scale V2-H036
+Furniture uses true 16 PPU dimensions V2-H036
+Interior V2-H036 safe spawn 
+Correct house spawn V2-H036
+Interior camera target V2-H036
+Exit restores outdoor state and farm zoom V2-H036
+Exact return V2-H036
+Exterior V2-H036 safe spawn 
+Enter V2-H037
+No existing or newly spawned wildlife indoors V2-H037
+Interior sprites render at native scale V2-H037
+Furniture uses true 16 PPU dimensions V2-H037
+Interior V2-H037 safe spawn 
+Correct house spawn V2-H037
+Interior camera target V2-H037
+Exit restores outdoor state and farm zoom V2-H037
+Exact return V2-H037
+Exterior V2-H037 safe spawn 
+Enter V2-H038
+No existing or newly spawned wildlife indoors V2-H038
+Interior sprites render at native scale V2-H038
+Furniture uses true 16 PPU dimensions V2-H038
+Interior V2-H038 safe spawn 
+Correct house spawn V2-H038
+Interior camera target V2-H038
+Exit restores outdoor state and farm zoom V2-H038
+Exact return V2-H038
+Exterior V2-H038 safe spawn 
+Enter V2-H039
+No existing or newly spawned wildlife indoors V2-H039
+Interior sprites render at native scale V2-H039
+Furniture uses true 16 PPU dimensions V2-H039
+Interior V2-H039 safe spawn 
+Correct house spawn V2-H039
+Interior camera target V2-H039
+Exit restores outdoor state and farm zoom V2-H039
+Exact return V2-H039
+Exterior V2-H039 safe spawn 
+Enter V2-H040
+No existing or newly spawned wildlife indoors V2-H040
+Interior sprites render at native scale V2-H040
+Furniture uses true 16 PPU dimensions V2-H040
+Interior V2-H040 safe spawn 
+Correct house spawn V2-H040
+Interior camera target V2-H040
+Exit restores outdoor state and farm zoom V2-H040
+Exact return V2-H040
+Exterior V2-H040 safe spawn 
+Enter V2-H041
+No existing or newly spawned wildlife indoors V2-H041
+Interior sprites render at native scale V2-H041
+Furniture uses true 16 PPU dimensions V2-H041
+Interior V2-H041 safe spawn 
+Correct house spawn V2-H041
+Interior camera target V2-H041
+Exit restores outdoor state and farm zoom V2-H041
+Exact return V2-H041
+Exterior V2-H041 safe spawn 
+Enter V2-H042
+No existing or newly spawned wildlife indoors V2-H042
+Interior sprites render at native scale V2-H042
+Furniture uses true 16 PPU dimensions V2-H042
+Interior V2-H042 safe spawn 
+Correct house spawn V2-H042
+Interior camera target V2-H042
+Exit restores outdoor state and farm zoom V2-H042
+Exact return V2-H042
+Exterior V2-H042 safe spawn 
+Enter V2-H043
+No existing or newly spawned wildlife indoors V2-H043
+Interior sprites render at native scale V2-H043
+Furniture uses true 16 PPU dimensions V2-H043
+Interior V2-H043 safe spawn 
+Correct house spawn V2-H043
+Interior camera target V2-H043
+Exit restores outdoor state and farm zoom V2-H043
+Exact return V2-H043
+Exterior V2-H043 safe spawn 
+Enter V2-H044
+No existing or newly spawned wildlife indoors V2-H044
+Interior sprites render at native scale V2-H044
+Furniture uses true 16 PPU dimensions V2-H044
+Interior V2-H044 safe spawn 
+Correct house spawn V2-H044
+Interior camera target V2-H044
+Exit restores outdoor state and farm zoom V2-H044
+Exact return V2-H044
+Exterior V2-H044 safe spawn 
+Enter V2-H045
+No existing or newly spawned wildlife indoors V2-H045
+Interior sprites render at native scale V2-H045
+Furniture uses true 16 PPU dimensions V2-H045
+Interior V2-H045 safe spawn 
+Correct house spawn V2-H045
+Interior camera target V2-H045
+Exit restores outdoor state and farm zoom V2-H045
+Exact return V2-H045
+Exterior V2-H045 safe spawn 
+Enter V2-H046
+No existing or newly spawned wildlife indoors V2-H046
+Interior sprites render at native scale V2-H046
+Furniture uses true 16 PPU dimensions V2-H046
+Interior V2-H046 safe spawn 
+Correct house spawn V2-H046
+Interior camera target V2-H046
+Exit restores outdoor state and farm zoom V2-H046
+Exact return V2-H046
+Exterior V2-H046 safe spawn 
+Enter V2-H047
+No existing or newly spawned wildlife indoors V2-H047
+Interior sprites render at native scale V2-H047
+Furniture uses true 16 PPU dimensions V2-H047
+Interior V2-H047 safe spawn 
+Correct house spawn V2-H047
+Interior camera target V2-H047
+Exit restores outdoor state and farm zoom V2-H047
+Exact return V2-H047
+Exterior V2-H047 safe spawn 
+Enter V2-H048
+No existing or newly spawned wildlife indoors V2-H048
+Interior sprites render at native scale V2-H048
+Furniture uses true 16 PPU dimensions V2-H048
+Interior V2-H048 safe spawn 
+Correct house spawn V2-H048
+Interior camera target V2-H048
+Exit restores outdoor state and farm zoom V2-H048
+Exact return V2-H048
+Exterior V2-H048 safe spawn 
+Enter V2-H049
+No existing or newly spawned wildlife indoors V2-H049
+Interior sprites render at native scale V2-H049
+Furniture uses true 16 PPU dimensions V2-H049
+Interior V2-H049 safe spawn 
+Correct house spawn V2-H049
+Interior camera target V2-H049
+Exit restores outdoor state and farm zoom V2-H049
+Exact return V2-H049
+Exterior V2-H049 safe spawn 
+Enter V2-H050
+No existing or newly spawned wildlife indoors V2-H050
+Interior sprites render at native scale V2-H050
+Furniture uses true 16 PPU dimensions V2-H050
+Interior V2-H050 safe spawn 
+Correct house spawn V2-H050
+Interior camera target V2-H050
+Exit restores outdoor state and farm zoom V2-H050
+Exact return V2-H050
+Exterior V2-H050 safe spawn 
+Enter V2-H051
+No existing or newly spawned wildlife indoors V2-H051
+Interior sprites render at native scale V2-H051
+Furniture uses true 16 PPU dimensions V2-H051
+Interior V2-H051 safe spawn 
+Correct house spawn V2-H051
+Interior camera target V2-H051
+Exit restores outdoor state and farm zoom V2-H051
+Exact return V2-H051
+Exterior V2-H051 safe spawn 
+Enter V2-H052
+No existing or newly spawned wildlife indoors V2-H052
+Interior sprites render at native scale V2-H052
+Furniture uses true 16 PPU dimensions V2-H052
+Interior V2-H052 safe spawn 
+Correct house spawn V2-H052
+Interior camera target V2-H052
+Exit restores outdoor state and farm zoom V2-H052
+Exact return V2-H052
+Exterior V2-H052 safe spawn 
+Enter V2-H053
+No existing or newly spawned wildlife indoors V2-H053
+Interior sprites render at native scale V2-H053
+Furniture uses true 16 PPU dimensions V2-H053
+Interior V2-H053 safe spawn 
+Correct house spawn V2-H053
+Interior camera target V2-H053
+Exit restores outdoor state and farm zoom V2-H053
+Exact return V2-H053
+Exterior V2-H053 safe spawn 
+Enter V2-H054
+No existing or newly spawned wildlife indoors V2-H054
+Interior sprites render at native scale V2-H054
+Furniture uses true 16 PPU dimensions V2-H054
+Interior V2-H054 safe spawn 
+Correct house spawn V2-H054
+Interior camera target V2-H054
+Exit restores outdoor state and farm zoom V2-H054
+Exact return V2-H054
+Exterior V2-H054 safe spawn 
+Enter V2-H055
+No existing or newly spawned wildlife indoors V2-H055
+Interior sprites render at native scale V2-H055
+Furniture uses true 16 PPU dimensions V2-H055
+Interior V2-H055 safe spawn 
+Correct house spawn V2-H055
+Interior camera target V2-H055
+Exit restores outdoor state and farm zoom V2-H055
+Exact return V2-H055
+Exterior V2-H055 safe spawn 
+Enter V2-H056
+No existing or newly spawned wildlife indoors V2-H056
+Interior sprites render at native scale V2-H056
+Furniture uses true 16 PPU dimensions V2-H056
+Interior V2-H056 safe spawn 
+Correct house spawn V2-H056
+Interior camera target V2-H056
+Exit restores outdoor state and farm zoom V2-H056
+Exact return V2-H056
+Exterior V2-H056 safe spawn 
+Enter V2-H057
+No existing or newly spawned wildlife indoors V2-H057
+Interior sprites render at native scale V2-H057
+Furniture uses true 16 PPU dimensions V2-H057
+Interior V2-H057 safe spawn 
+Correct house spawn V2-H057
+Interior camera target V2-H057
+Exit restores outdoor state and farm zoom V2-H057
+Exact return V2-H057
+Exterior V2-H057 safe spawn 
+Enter V2-H058
+No existing or newly spawned wildlife indoors V2-H058
+Interior sprites render at native scale V2-H058
+Furniture uses true 16 PPU dimensions V2-H058
+Interior V2-H058 safe spawn 
+Correct house spawn V2-H058
+Interior camera target V2-H058
+Exit restores outdoor state and farm zoom V2-H058
+Exact return V2-H058
+Exterior V2-H058 safe spawn 
+Enter V2-H059
+No existing or newly spawned wildlife indoors V2-H059
+Interior sprites render at native scale V2-H059
+Furniture uses true 16 PPU dimensions V2-H059
+Interior V2-H059 safe spawn 
+Correct house spawn V2-H059
+Interior camera target V2-H059
+Exit restores outdoor state and farm zoom V2-H059
+Exact return V2-H059
+Exterior V2-H059 safe spawn 
+Enter V2-H060
+No existing or newly spawned wildlife indoors V2-H060
+Interior sprites render at native scale V2-H060
+Furniture uses true 16 PPU dimensions V2-H060
+Interior V2-H060 safe spawn 
+Correct house spawn V2-H060
+Interior camera target V2-H060
+Exit restores outdoor state and farm zoom V2-H060
+Exact return V2-H060
+Exterior V2-H060 safe spawn 
+Enter V2-H061
+No existing or newly spawned wildlife indoors V2-H061
+Interior sprites render at native scale V2-H061
+Furniture uses true 16 PPU dimensions V2-H061
+Interior V2-H061 safe spawn 
+Correct house spawn V2-H061
+Interior camera target V2-H061
+Exit restores outdoor state and farm zoom V2-H061
+Exact return V2-H061
+Exterior V2-H061 safe spawn 
+Enter V2-H062
+No existing or newly spawned wildlife indoors V2-H062
+Interior sprites render at native scale V2-H062
+Furniture uses true 16 PPU dimensions V2-H062
+Interior V2-H062 safe spawn 
+Correct house spawn V2-H062
+Interior camera target V2-H062
+Exit restores outdoor state and farm zoom V2-H062
+Exact return V2-H062
+Exterior V2-H062 safe spawn 
+Enter V2-H063
+No existing or newly spawned wildlife indoors V2-H063
+Interior sprites render at native scale V2-H063
+Furniture uses true 16 PPU dimensions V2-H063
+Interior V2-H063 safe spawn 
+Correct house spawn V2-H063
+Interior camera target V2-H063
+Exit restores outdoor state and farm zoom V2-H063
+Exact return V2-H063
+Exterior V2-H063 safe spawn 
+Enter V2-H064
+No existing or newly spawned wildlife indoors V2-H064
+Interior sprites render at native scale V2-H064
+Furniture uses true 16 PPU dimensions V2-H064
+Interior V2-H064 safe spawn 
+Correct house spawn V2-H064
+Interior camera target V2-H064
+Exit restores outdoor state and farm zoom V2-H064
+Exact return V2-H064
+Exterior V2-H064 safe spawn 
+Enter V2-H065
+No existing or newly spawned wildlife indoors V2-H065
+Interior sprites render at native scale V2-H065
+Furniture uses true 16 PPU dimensions V2-H065
+Interior V2-H065 safe spawn 
+Correct house spawn V2-H065
+Interior camera target V2-H065
+Exit restores outdoor state and farm zoom V2-H065
+Exact return V2-H065
+Exterior V2-H065 safe spawn 
+Enter V2-H066
+No existing or newly spawned wildlife indoors V2-H066
+Interior sprites render at native scale V2-H066
+Furniture uses true 16 PPU dimensions V2-H066
+Interior V2-H066 safe spawn 
+Correct house spawn V2-H066
+Interior camera target V2-H066
+Exit restores outdoor state and farm zoom V2-H066
+Exact return V2-H066
+Exterior V2-H066 safe spawn 
+Enter V2-H067
+No existing or newly spawned wildlife indoors V2-H067
+Interior sprites render at native scale V2-H067
+Furniture uses true 16 PPU dimensions V2-H067
+Interior V2-H067 safe spawn 
+Correct house spawn V2-H067
+Interior camera target V2-H067
+Exit restores outdoor state and farm zoom V2-H067
+Exact return V2-H067
+Exterior V2-H067 safe spawn 
+Enter V2-H068
+No existing or newly spawned wildlife indoors V2-H068
+Interior sprites render at native scale V2-H068
+Furniture uses true 16 PPU dimensions V2-H068
+Interior V2-H068 safe spawn 
+Correct house spawn V2-H068
+Interior camera target V2-H068
+Exit restores outdoor state and farm zoom V2-H068
+Exact return V2-H068
+Exterior V2-H068 safe spawn 
+Enter V2-H069
+No existing or newly spawned wildlife indoors V2-H069
+Interior sprites render at native scale V2-H069
+Furniture uses true 16 PPU dimensions V2-H069
+Interior V2-H069 safe spawn 
+Correct house spawn V2-H069
+Interior camera target V2-H069
+Exit restores outdoor state and farm zoom V2-H069
+Exact return V2-H069
+Exterior V2-H069 safe spawn 
+Enter V2-H070
+No existing or newly spawned wildlife indoors V2-H070
+Interior sprites render at native scale V2-H070
+Furniture uses true 16 PPU dimensions V2-H070
+Interior V2-H070 safe spawn 
+Correct house spawn V2-H070
+Interior camera target V2-H070
+Exit restores outdoor state and farm zoom V2-H070
+Exact return V2-H070
+Exterior V2-H070 safe spawn 
+Enter V2-H071
+No existing or newly spawned wildlife indoors V2-H071
+Interior sprites render at native scale V2-H071
+Furniture uses true 16 PPU dimensions V2-H071
+Interior V2-H071 safe spawn 
+Correct house spawn V2-H071
+Interior camera target V2-H071
+Exit restores outdoor state and farm zoom V2-H071
+Exact return V2-H071
+Exterior V2-H071 safe spawn 
+Enter V2-H072
+No existing or newly spawned wildlife indoors V2-H072
+Interior sprites render at native scale V2-H072
+Furniture uses true 16 PPU dimensions V2-H072
+Interior V2-H072 safe spawn 
+Correct house spawn V2-H072
+Interior camera target V2-H072
+Exit restores outdoor state and farm zoom V2-H072
+Exact return V2-H072
+Exterior V2-H072 safe spawn 
+Enter V2-H073
+No existing or newly spawned wildlife indoors V2-H073
+Interior sprites render at native scale V2-H073
+Furniture uses true 16 PPU dimensions V2-H073
+Interior V2-H073 safe spawn 
+Correct house spawn V2-H073
+Interior camera target V2-H073
+Exit restores outdoor state and farm zoom V2-H073
+Exact return V2-H073
+Exterior V2-H073 safe spawn 
+Enter V2-H074
+No existing or newly spawned wildlife indoors V2-H074
+Interior sprites render at native scale V2-H074
+Furniture uses true 16 PPU dimensions V2-H074
+Interior V2-H074 safe spawn 
+Correct house spawn V2-H074
+Interior camera target V2-H074
+Exit restores outdoor state and farm zoom V2-H074
+Exact return V2-H074
+Exterior V2-H074 safe spawn 
+Enter V2-H075
+No existing or newly spawned wildlife indoors V2-H075
+Interior sprites render at native scale V2-H075
+Furniture uses true 16 PPU dimensions V2-H075
+Interior V2-H075 safe spawn 
+Correct house spawn V2-H075
+Interior camera target V2-H075
+Exit restores outdoor state and farm zoom V2-H075
+Exact return V2-H075
+Exterior V2-H075 safe spawn 
+Enter V2-H076
+No existing or newly spawned wildlife indoors V2-H076
+Interior sprites render at native scale V2-H076
+Furniture uses true 16 PPU dimensions V2-H076
+Interior V2-H076 safe spawn 
+Correct house spawn V2-H076
+Interior camera target V2-H076
+Exit restores outdoor state and farm zoom V2-H076
+Exact return V2-H076
+Exterior V2-H076 safe spawn 
+Enter V2-H077
+No existing or newly spawned wildlife indoors V2-H077
+Interior sprites render at native scale V2-H077
+Furniture uses true 16 PPU dimensions V2-H077
+Interior V2-H077 safe spawn 
+Correct house spawn V2-H077
+Interior camera target V2-H077
+Exit restores outdoor state and farm zoom V2-H077
+Exact return V2-H077
+Exterior V2-H077 safe spawn 
+Enter V2-H078
+No existing or newly spawned wildlife indoors V2-H078
+Interior sprites render at native scale V2-H078
+Furniture uses true 16 PPU dimensions V2-H078
+Interior V2-H078 safe spawn 
+Correct house spawn V2-H078
+Interior camera target V2-H078
+Exit restores outdoor state and farm zoom V2-H078
+Exact return V2-H078
+Exterior V2-H078 safe spawn 
+Enter V2-H079
+No existing or newly spawned wildlife indoors V2-H079
+Interior sprites render at native scale V2-H079
+Furniture uses true 16 PPU dimensions V2-H079
+Interior V2-H079 safe spawn 
+Correct house spawn V2-H079
+Interior camera target V2-H079
+Exit restores outdoor state and farm zoom V2-H079
+Exact return V2-H079
+Exterior V2-H079 safe spawn 
+Enter V2-H080
+No existing or newly spawned wildlife indoors V2-H080
+Interior sprites render at native scale V2-H080
+Furniture uses true 16 PPU dimensions V2-H080
+Interior V2-H080 safe spawn 
+Correct house spawn V2-H080
+Interior camera target V2-H080
+Exit restores outdoor state and farm zoom V2-H080
+Exact return V2-H080
+Exterior V2-H080 safe spawn 
+Enter V2-H081
+No existing or newly spawned wildlife indoors V2-H081
+Interior sprites render at native scale V2-H081
+Furniture uses true 16 PPU dimensions V2-H081
+Interior V2-H081 safe spawn 
+Correct house spawn V2-H081
+Interior camera target V2-H081
+Exit restores outdoor state and farm zoom V2-H081
+Exact return V2-H081
+Exterior V2-H081 safe spawn 
+Enter V2-H082
+No existing or newly spawned wildlife indoors V2-H082
+Interior sprites render at native scale V2-H082
+Furniture uses true 16 PPU dimensions V2-H082
+Interior V2-H082 safe spawn 
+Correct house spawn V2-H082
+Interior camera target V2-H082
+Exit restores outdoor state and farm zoom V2-H082
+Exact return V2-H082
+Exterior V2-H082 safe spawn 
+Enter V2-H083
+No existing or newly spawned wildlife indoors V2-H083
+Interior sprites render at native scale V2-H083
+Furniture uses true 16 PPU dimensions V2-H083
+Interior V2-H083 safe spawn 
+Correct house spawn V2-H083
+Interior camera target V2-H083
+Exit restores outdoor state and farm zoom V2-H083
+Exact return V2-H083
+Exterior V2-H083 safe spawn 
+Enter V2-H084
+No existing or newly spawned wildlife indoors V2-H084
+Interior sprites render at native scale V2-H084
+Furniture uses true 16 PPU dimensions V2-H084
+Interior V2-H084 safe spawn 
+Correct house spawn V2-H084
+Interior camera target V2-H084
+Exit restores outdoor state and farm zoom V2-H084
+Exact return V2-H084
+Exterior V2-H084 safe spawn 
+Enter V2-H085
+No existing or newly spawned wildlife indoors V2-H085
+Interior sprites render at native scale V2-H085
+Furniture uses true 16 PPU dimensions V2-H085
+Interior V2-H085 safe spawn 
+Correct house spawn V2-H085
+Interior camera target V2-H085
+Exit restores outdoor state and farm zoom V2-H085
+Exact return V2-H085
+Exterior V2-H085 safe spawn 
+Enter V2-H086
+No existing or newly spawned wildlife indoors V2-H086
+Interior sprites render at native scale V2-H086
+Furniture uses true 16 PPU dimensions V2-H086
+Interior V2-H086 safe spawn 
+Correct house spawn V2-H086
+Interior camera target V2-H086
+Exit restores outdoor state and farm zoom V2-H086
+Exact return V2-H086
+Exterior V2-H086 safe spawn 
+Enter V2-H087
+No existing or newly spawned wildlife indoors V2-H087
+Interior sprites render at native scale V2-H087
+Furniture uses true 16 PPU dimensions V2-H087
+Interior V2-H087 safe spawn 
+Correct house spawn V2-H087
+Interior camera target V2-H087
+Exit restores outdoor state and farm zoom V2-H087
+Exact return V2-H087
+Exterior V2-H087 safe spawn 
+Enter V2-H088
+No existing or newly spawned wildlife indoors V2-H088
+Interior sprites render at native scale V2-H088
+Furniture uses true 16 PPU dimensions V2-H088
+Interior V2-H088 safe spawn 
+Correct house spawn V2-H088
+Interior camera target V2-H088
+Exit restores outdoor state and farm zoom V2-H088
+Exact return V2-H088
+Exterior V2-H088 safe spawn 
+Enter V2-H089
+No existing or newly spawned wildlife indoors V2-H089
+Interior sprites render at native scale V2-H089
+Furniture uses true 16 PPU dimensions V2-H089
+Interior V2-H089 safe spawn 
+Correct house spawn V2-H089
+Interior camera target V2-H089
+Exit restores outdoor state and farm zoom V2-H089
+Exact return V2-H089
+Exterior V2-H089 safe spawn 
+Enter V2-H090
+No existing or newly spawned wildlife indoors V2-H090
+Interior sprites render at native scale V2-H090
+Furniture uses true 16 PPU dimensions V2-H090
+Interior V2-H090 safe spawn 
+Correct house spawn V2-H090
+Interior camera target V2-H090
+Exit restores outdoor state and farm zoom V2-H090
+Exact return V2-H090
+Exterior V2-H090 safe spawn 
+Enter V2-H091
+No existing or newly spawned wildlife indoors V2-H091
+Interior sprites render at native scale V2-H091
+Furniture uses true 16 PPU dimensions V2-H091
+Interior V2-H091 safe spawn 
+Correct house spawn V2-H091
+Interior camera target V2-H091
+Exit restores outdoor state and farm zoom V2-H091
+Exact return V2-H091
+Exterior V2-H091 safe spawn 
+Enter V2-H092
+No existing or newly spawned wildlife indoors V2-H092
+Interior sprites render at native scale V2-H092
+Furniture uses true 16 PPU dimensions V2-H092
+Interior V2-H092 safe spawn 
+Correct house spawn V2-H092
+Interior camera target V2-H092
+Exit restores outdoor state and farm zoom V2-H092
+Exact return V2-H092
+Exterior V2-H092 safe spawn 
+Enter V2-H093
+No existing or newly spawned wildlife indoors V2-H093
+Interior sprites render at native scale V2-H093
+Furniture uses true 16 PPU dimensions V2-H093
+Interior V2-H093 safe spawn 
+Correct house spawn V2-H093
+Interior camera target V2-H093
+Exit restores outdoor state and farm zoom V2-H093
+Exact return V2-H093
+Exterior V2-H093 safe spawn 
+Enter V2-H094
+No existing or newly spawned wildlife indoors V2-H094
+Interior sprites render at native scale V2-H094
+Furniture uses true 16 PPU dimensions V2-H094
+Interior V2-H094 safe spawn 
+Correct house spawn V2-H094
+Interior camera target V2-H094
+Exit restores outdoor state and farm zoom V2-H094
+Exact return V2-H094
+Exterior V2-H094 safe spawn 
+Enter V2-H095
+No existing or newly spawned wildlife indoors V2-H095
+Interior sprites render at native scale V2-H095
+Furniture uses true 16 PPU dimensions V2-H095
+Interior V2-H095 safe spawn 
+Correct house spawn V2-H095
+Interior camera target V2-H095
+Exit restores outdoor state and farm zoom V2-H095
+Exact return V2-H095
+Exterior V2-H095 safe spawn 
+Enter V2-H096
+No existing or newly spawned wildlife indoors V2-H096
+Interior sprites render at native scale V2-H096
+Furniture uses true 16 PPU dimensions V2-H096
+Interior V2-H096 safe spawn 
+Correct house spawn V2-H096
+Interior camera target V2-H096
+Exit restores outdoor state and farm zoom V2-H096
+Exact return V2-H096
+Exterior V2-H096 safe spawn 
+Enter V2-H097
+No existing or newly spawned wildlife indoors V2-H097
+Interior sprites render at native scale V2-H097
+Furniture uses true 16 PPU dimensions V2-H097
+Interior V2-H097 safe spawn 
+Correct house spawn V2-H097
+Interior camera target V2-H097
+Exit restores outdoor state and farm zoom V2-H097
+Exact return V2-H097
+Exterior V2-H097 safe spawn 
+Enter V2-H098
+No existing or newly spawned wildlife indoors V2-H098
+Interior sprites render at native scale V2-H098
+Furniture uses true 16 PPU dimensions V2-H098
+Interior V2-H098 safe spawn 
+Correct house spawn V2-H098
+Interior camera target V2-H098
+Exit restores outdoor state and farm zoom V2-H098
+Exact return V2-H098
+Exterior V2-H098 safe spawn 
+Enter V2-H099
+No existing or newly spawned wildlife indoors V2-H099
+Interior sprites render at native scale V2-H099
+Furniture uses true 16 PPU dimensions V2-H099
+Interior V2-H099 safe spawn 
+Correct house spawn V2-H099
+Interior camera target V2-H099
+Exit restores outdoor state and farm zoom V2-H099
+Exact return V2-H099
+Exterior V2-H099 safe spawn 
+Enter V2-H100
+No existing or newly spawned wildlife indoors V2-H100
+Interior sprites render at native scale V2-H100
+Furniture uses true 16 PPU dimensions V2-H100
+Interior V2-H100 safe spawn 
+Correct house spawn V2-H100
+Interior camera target V2-H100
+Exit restores outdoor state and farm zoom V2-H100
+Exact return V2-H100
+Exterior V2-H100 safe spawn 
+All 100 interior configurations unchanged after visits
+Use existing persistent farm clock
+Natural March to April midnight updates village season
+Clock season synced Spring
+All facades and vegetation use correct seasonal sprites 0
+All seasonal outdoor sprites preserve source aspect 0
+Ground changes with season 0
+Winter hides summer meadow tufts 0
+Season preserves house positions 0
+Clock season synced Summer
+All facades and vegetation use correct seasonal sprites 1
+All seasonal outdoor sprites preserve source aspect 1
+Ground changes with season 1
+Winter hides summer meadow tufts 1
+Season preserves house positions 1
+Clock season synced Autumn
+All facades and vegetation use correct seasonal sprites 2
+All seasonal outdoor sprites preserve source aspect 2
+Ground changes with season 2
+Winter hides summer meadow tufts 2
+Season preserves house positions 2
+Clock season synced Winter
+All facades and vegetation use correct seasonal sprites 3
+All seasonal outdoor sprites preserve source aspect 3
+Ground changes with season 3
+Winter hides summer meadow tufts 3
+Season preserves house positions 3
+Re-enabled scenery reapplies the current game season
+Season changes retain inventory
+Trip 0 town gate returns to farm
+Farm named return point
+Movement restored
+Farm return safe spawn 
+One Player after farm return
+Return retains player data
+Trip 1 farm gate loads town
+One persistent Player in town
+Player and Canvas identities retained
+Inventory currency selected slot retained
+Town arrival safe spawn 
+Town exterior camera matches Vung1 4.6 zoom
+Scene arrival reflects persistent clock season on trip 1
+Town camera follows persistent Player
+Town confiner updated
+Single active audio listener in town
+Trip 1 town gate returns to farm
+Farm named return point
+Movement restored
+Farm return safe spawn 
+One Player after farm return
+Return retains player data
+Trip 2 farm gate loads town
+One persistent Player in town
+Player and Canvas identities retained
+Inventory currency selected slot retained
+Town arrival safe spawn 
+Town exterior camera matches Vung1 4.6 zoom
+Scene arrival reflects persistent clock season on trip 2
+Town camera follows persistent Player
+Town confiner updated
+Single active audio listener in town
+Trip 2 town gate returns to farm
+Farm named return point
+Movement restored
+Farm return safe spawn 
+One Player after farm return
+Return retains player data

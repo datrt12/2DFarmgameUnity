@@ -1,0 +1,65 @@
+Passed
+Hoe target valid Down
+Hoe action starts Down
+Repeated click rejected Down
+No till before animation impact Down
+Directional Animator clip Down
+Movement locked Down
+Animation event tills correct cell Down
+Action releases lock Down
+Hoe target valid Left
+Hoe action starts Left
+Repeated click rejected Left
+No till before animation impact Left
+Directional Animator clip Left
+Movement locked Left
+Animation event tills correct cell Left
+Action releases lock Left
+Hoe target valid Right
+Hoe action starts Right
+Repeated click rejected Right
+No till before animation impact Right
+Directional Animator clip Right
+Movement locked Right
+Animation event tills correct cell Right
+Action releases lock Right
+Hoe target valid Up
+Hoe action starts Up
+Repeated click rejected Up
+No till before animation impact Up
+Directional Animator clip Up
+Movement locked Up
+Animation event tills correct cell Up
+Action releases lock Up
+Wet soil required before seed regression
+Plant animation starts
+Seed retained before planting contact
+Plant created and exactly one seed consumed at impact
+Growing plant cannot be hoed
+Crop stays on soil when mature
+No automatic harvest drop
+Mature crop can be harvested empty-handed
+Harvest animation starts
+Harvest waits for contact
+Harvest grants produce and removes crop once
+Duplicate impact cannot duplicate produce
+Plant for full-bag check
+Full bag rejects harvest before animation
+Full bag cannot remove mature crop
+Insufficient stack space never partially adds produce
+Water beetroot seed bed
+Beetroot seed resolves to beetroot data
+Beetroot planting starts
+Beetroot planting produces the correct crop
+Out-of-range action rejected without changing soil
+Solid obstacle blocks farming reach
+Inventory overlay blocks world interaction
+Action works again after closing inventory
+Cancelled action never commits after its animation event
+Prepare last-seed check
+Water last-seed bed
+Last seed can start planting
+Changing hotbar cancels old tool without consuming the last seed
+Hotbar selection restored after action
+Directional tool rig remains present
+Non-farm path does not show a workable tile

@@ -1,0 +1,11 @@
+BeetrootSeed | Assets/nong-pham/beetroot_00.png | beetroot_00_0
+CabbageSeed | Assets/nong-pham/cabbage_00.png | cabbage_00_0
+CarrotSeed | Assets/nong-pham/carrot_00.png | carrot_00_0
+CauliflowerSeed | Assets/nong-pham/cauliflower_00.png | cauliflower_00_0
+KaleSeed | Assets/nong-pham/kale_00.png | kale_00_0
+ParsnipSeed | Assets/nong-pham/parsnip_00.png | parsnip_00_0
+PotatoSeed | Assets/nong-pham/potato_00.png | potato_00_0
+PumpkinSeed | Assets/nong-pham/pumpkin_00.png | pumpkin_00_0
+RadishSeed | Assets/nong-pham/radish_00.png | radish_00_0
+SunflowerSeed | Assets/nong-pham/sunflower_00.png | sunflower_00_0
+WheatSeed | Assets/nong-pham/wheat_00.png | wheat_00_0

@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f88bae5dbbee7db46a3c01dc988b41b5, type: 3}
+  m_Name: snowhex_wood_shovel_recipe
+  m_EditorClassIdentifier: Assembly-CSharp::TradeOffer
+  minimumDungeonFloor: 0
+  id: snowhex_wood_shovel_recipe
+  displayName: Che tao Xeng - Go
+  description: 'Go - Xeng
+
+    Hieu qua / sat thuong: 2
+
+    Thao tac: 0.72s - Tam:
+    1.5
+
+    The luc: 3 / lan'
+  active: 1
+  inputs:
+  - item: {fileID: 11400000, guid: eb648f7c1bc77184e978c230f622d285, type: 2}
+    quantity: 5
+  outputs:
+  - item: {fileID: 11400000, guid: de44ac271450394469673617c2bba007, type: 2}
+    quantity: 1
+  moneyCost: 80
+  moneyReward: 0
+  useLimit: 0

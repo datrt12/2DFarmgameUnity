@@ -1,0 +1,57 @@
+@startuml
+!include _style.iuml
+left to right direction
+skinparam nodesep 14
+skinparam ranksep 62
+
+title BIỂU ĐỒ USE CASE PHÂN RÃ: CANH TÁC, CHĂN NUÔI, CÂU CÁ VÀ GIAO THƯƠNG NPC
+
+actor "Người chơi\n(Player)" as Player
+actor "Hệ thống Thời gian\n& Thời tiết" as TimeSys
+
+rectangle "Phân hệ Nông nghiệp, Chăn nuôi, Câu cá & Cửa hàng NPC" {
+  package "Canh tác nông nghiệp (Farming)" {
+    usecase "Cuốc đất\n(Đơn / Gồng AOE)" as UC_Hoe
+    usecase "Tưới nước /\nNạp bình tưới" as UC_Water
+    usecase "Gieo hạt theo mùa\nhoặc trong Nhà kính" as UC_Plant
+    usecase "Thu hoạch nông sản\n(1 lần / Tái thu hoạch)" as UC_Harvest
+    usecase "Kiểm tra ô lưới\n& Tầm với mục tiêu" as UC_Target
+    usecase "Cập nhật sinh trưởng\ntheo phút & Mưa tự tưới" as UC_Grow
+  }
+
+  package "Chăn nuôi (9 loài) & Câu cá (24 loài)" {
+    usecase "Cho vật nuôi ăn cỏ\n(Tay / Máng cỏ)" as UC_Feed
+    usecase "Vuốt ve tăng thân mật\n& Thu sữa/lông/trứng" as UC_Animal
+    usecase "Quăng phao câu cá\ntại nguồn nước" as UC_Cast
+    usecase "Chơi minigame nhịp điệu\n4 làn phím (4K Mania)" as UC_Mania
+  }
+
+  rectangle "Cửa hàng NPC Sigma (NPCShop)" {
+    usecase "Mua hạt giống theo mùa,\nvật phẩm & vật nuôi" as UC_Buy
+    usecase "Bán nông sản, cá,\nkhoáng sản & vật nuôi" as UC_Sell
+    usecase "Giao dịch nguyên tử\n(Snapshot / Rollback)" as UC_Atomic
+  }
+}
+
+Player --> UC_Hoe
+Player --> UC_Water
+Player --> UC_Plant
+Player --> UC_Harvest
+Player --> UC_Feed
+Player --> UC_Animal
+Player --> UC_Cast
+Player --> UC_Buy
+Player --> UC_Sell
+
+UC_Hoe ..> UC_Target : <<include>>
+UC_Water ..> UC_Target : <<include>>
+UC_Plant ..> UC_Target : <<include>>
+UC_Harvest ..> UC_Target : <<include>>
+UC_Plant ..> UC_Grow : <<extend>>
+UC_Cast ..> UC_Mania : <<include>>\n[Cá cắn câu]
+UC_Buy ..> UC_Atomic : <<include>>
+UC_Sell ..> UC_Atomic : <<include>>
+
+UC_Grow <-- TimeSys
+
+@enduml

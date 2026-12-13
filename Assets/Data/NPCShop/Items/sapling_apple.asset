@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 707c5d3807643ef448927b1966877d29, type: 3}
+  m_Name: sapling_apple
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  equipment: {fileID: 0}
+  itemID: sapling_apple
+  itemName: "C\xE2y gi\u1ED1ng T\xE1o"
+  icon: {fileID: 21300000, guid: 61abd879d86484c4d9ea2e0df0c7b37d, type: 3}
+  description: "C\xE2y \u0103n qu\u1EA3 m\xF9a Thu, cho t\xE1o \u0111\u1ECF gi\xF2n
+    ng\u1ECDt."
+  maxStack: 99
+  collectablePrefab: {fileID: 0}
+  itemCategory: 0
+  toolType: 0
+  buyPrice: 4000
+  sellPrice: 1000
+  cannotSell: 0
+  isQuestItem: 0
+  isUnique: 0
+  shopGroup: 2

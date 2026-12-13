@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f88bae5dbbee7db46a3c01dc988b41b5, type: 3}
+  m_Name: snowhex_diamond_axe_recipe
+  m_EditorClassIdentifier: Assembly-CSharp::TradeOffer
+  minimumDungeonFloor: 51
+  id: snowhex_diamond_axe_recipe
+  displayName: "N\xE2ng c\u1EA5p R\xECu \xB7 Diamond"
+  description: "Gold \u2192 Diamond\nHi\u1EC7u qu\u1EA3: 9 \u2192 13\nTh\u1EC3 l\u1EF1c:
+    4 \u2192 5\nTh\u1EDDi gian: 0.62s \u2192 0.58s\nT\u1EA7m: 2.0 \u2192 2.1"
+  active: 1
+  inputs:
+  - item: {fileID: 11400000, guid: 4f26697c0650a2d41acfb0313fa168a8, type: 2}
+    quantity: 1
+  - item: {fileID: 11400000, guid: a3603ac8df423754694c26a54a5ad55d, type: 2}
+    quantity: 12
+  - item: {fileID: 11400000, guid: eb648f7c1bc77184e978c230f622d285, type: 2}
+    quantity: 2
+  outputs:
+  - item: {fileID: 11400000, guid: e86d7d81f1e0c0648b744ed88348951b, type: 2}
+    quantity: 1
+  moneyCost: 5000
+  moneyReward: 0
+  useLimit: 0

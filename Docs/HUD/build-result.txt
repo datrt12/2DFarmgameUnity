@@ -1,0 +1,1 @@
+PASS: HUD prefab authored; scene hotbar migrated to 7 slots.

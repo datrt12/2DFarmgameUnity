@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7108edbd8fd0e4441a06c34ac3028d15, type: 3}
+  m_Name: snowhex_copper_hoe_definition
+  m_EditorClassIdentifier: Assembly-CSharp::ToolDefinition
+  item: {fileID: 11400000, guid: e80eedad860812a4786e80521fb41dad, type: 2}
+  kind: 4
+  tier: 1
+  power: 4
+  stamina: 3
+  duration: 0.685
+  reach: 1.66
+  areaRadius: 0
+  visualLength: 0.68
+  grip: {x: 0.15, y: 0.15}
+  rarity: {r: 0.51788235, g: 0.30392158, b: 0.17992158, a: 1}
+  impact: {fileID: 8300000, guid: 1f8af4b9d21285146a0ae8d053229dd0, type: 3}

@@ -1,0 +1,6 @@
+PASS: real movement and full own-species frames for five enemy families
+Cave Slime: moved 0.581 units, 8 distinct own frames
+Cave Bat: moved 1.124 units, 5 distinct own frames
+Cave Insect: moved 0.853 units, 5 distinct own frames
+Skeleton: moved 0.595 units, 5 distinct own frames
+Shadow Brute: moved 0.915 units, 5 distinct own frames

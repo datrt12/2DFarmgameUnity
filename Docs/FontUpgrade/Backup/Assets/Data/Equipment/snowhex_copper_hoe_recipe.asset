@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f88bae5dbbee7db46a3c01dc988b41b5, type: 3}
+  m_Name: snowhex_copper_hoe_recipe
+  m_EditorClassIdentifier: Assembly-CSharp::TradeOffer
+  minimumDungeonFloor: 0
+  id: snowhex_copper_hoe_recipe
+  displayName: "N\xE2ng c\u1EA5p Cu\u1ED1c \u0111\u1EA5t \xB7 Copper"
+  description: "Wood \u2192 Copper\nHi\u1EC7u qu\u1EA3: 2 \u2192 4\nTh\u1EC3 l\u1EF1c:
+    3 \u2192 3\nTh\u1EDDi gian: 0.72s \u2192 0.69s\nT\u1EA7m: 1.5 \u2192 1.7"
+  active: 1
+  inputs:
+  - item: {fileID: 11400000, guid: 4ab0efdc25009c14d8c64d4045d8e965, type: 2}
+    quantity: 1
+  - item: {fileID: 11400000, guid: 261f7ea668b9400439aa26a52d46335a, type: 2}
+    quantity: 6
+  - item: {fileID: 11400000, guid: eb648f7c1bc77184e978c230f622d285, type: 2}
+    quantity: 2
+  outputs:
+  - item: {fileID: 11400000, guid: e80eedad860812a4786e80521fb41dad, type: 2}
+    quantity: 1
+  moneyCost: 300
+  moneyReward: 0
+  useLimit: 0

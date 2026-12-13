@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93f69ce0a9eafb047ac811278acf2cd5, type: 3}
+  m_Name: BGMAudioLibrary
+  m_EditorClassIdentifier: Assembly-CSharp::FarmGame.Audio.BGMAudioLibrary
+  mainMenu: {fileID: 8300000, guid: 0b9a1c9b770330c45bd11218ebd586b8, type: 3}
+  tutorialIntro: {fileID: 8300000, guid: 3e3efd534137c844ca1783ffc8b6b8f8, type: 3}
+  farmSpring: {fileID: 8300000, guid: c31f98064a693bf4289d728a37ff5ad7, type: 3}
+  farmSummer: {fileID: 8300000, guid: 8585dac5419e87d48880754285484e52, type: 3}
+  farmFall: {fileID: 8300000, guid: 765a04bb47fdc4746905af7d931c316a, type: 3}
+  farmWinter: {fileID: 8300000, guid: c7bff0173c85ce24c9b345f7706cfcd6, type: 3}
+  farmNight: {fileID: 8300000, guid: 19ea42c47cdfe2d4daf4a5c6d8747dd1, type: 3}
+  indoor: {fileID: 8300000, guid: d943d8a3ab13bf94c976ba76cc77e0a2, type: 3}
+  town: {fileID: 8300000, guid: 10691b6531784dc4fb4564bd62653a56, type: 3}
+  dungeon: {fileID: 8300000, guid: 3ebeec3d80407b24fa62f41ffc386451, type: 3}
+  dayBirds: {fileID: 8300000, guid: 68fadd58879556b4f8d4a083e3fb833a, type: 3}
+  nightCrickets: {fileID: 8300000, guid: 6ffa9dd94b73ff340aea43c0ed7aad42, type: 3}
+  rainOutdoor: {fileID: 8300000, guid: bed48d2ab2b80504abccbd65ff87adbd, type: 3}
+  rainIndoor: {fileID: 8300000, guid: 2474b4f349f8b85428a832137669b3d1, type: 3}
+  dungeonCave: {fileID: 8300000, guid: 9255533c670561446a22eba03c81b328, type: 3}
+  bgmCrossfadeDuration: 1.8
+  ambientCrossfadeDuration: 1.6
+  fishingDuckFadeDuration: 0.45
+  fishingRestoreFadeDuration: 1
+  bgmMasterScale: 0.7
+  mainMenuVolume: 0.72
+  tutorialIntroVolume: 0.66
+  farmDayVolume: 0.68
+  farmNightVolume: 0.6
+  indoorVolume: 0.56
+  indoorFallbackScale: 0.78
+  townVolume: 0.68
+  dungeonVolume: 0.7
+  outdoorRainBgmDuckMultiplier: 0.85
+  ambientMasterScale: 0.62
+  dayBirdsVolume: 0.5
+  nightCricketsVolume: 0.48
+  rainOutdoorVolume: 0.75
+  rainIndoorVolume: 0.42
+  dungeonCaveVolume: 0.58
+  menuDayBirdsVolume: 0.14
+  tutorialDayBirdsVolume: 0.22
+  rainOutdoorWildlifeDuckMultiplier: 0.08
+  nightStartHour: 18
+  nightEndHour: 6

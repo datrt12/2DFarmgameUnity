@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 707c5d3807643ef448927b1966877d29, type: 3}
+  m_Name: bar_copper
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  equipment: {fileID: 0}
+  itemID: bar_copper
+  itemName: "Th\u1ECFi \u0110\u1ED3ng"
+  icon: {fileID: 21300000, guid: 1c1246528459a4642bd5c8f76f4bf70e, type: 3}
+  description: "Th\u1ECFi \u0111\u1ED3ng tinh luy\u1EC7n d\xF9ng \u0111\u1EC3 n\xE2ng
+    c\u1EA5p c\xF4ng c\u1EE5 b\u1EADc \u0110\u1ED3ng."
+  maxStack: 99
+  collectablePrefab: {fileID: 0}
+  itemCategory: 0
+  toolType: 0
+  buyPrice: 300
+  sellPrice: 60
+  cannotSell: 0
+  isQuestItem: 0
+  isUnique: 0
+  shopGroup: 7

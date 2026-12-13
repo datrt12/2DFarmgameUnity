@@ -1,0 +1,259 @@
+42 equipment definitions loaded
+42 unique stable save IDs
+Sprite, item, definition and save catalog: snowhex_wood_sword
+Sprite, item, definition and save catalog: snowhex_wood_dagger
+Sprite, item, definition and save catalog: snowhex_wood_pickaxe
+Sprite, item, definition and save catalog: snowhex_wood_axe
+Sprite, item, definition and save catalog: snowhex_wood_hoe
+Sprite, item, definition and save catalog: snowhex_wood_shovel
+Sprite, item, definition and save catalog: snowhex_wood_scythe
+Sprite, item, definition and save catalog: snowhex_copper_sword
+Sprite, item, definition and save catalog: snowhex_copper_dagger
+Sprite, item, definition and save catalog: snowhex_copper_pickaxe
+Sprite, item, definition and save catalog: snowhex_copper_axe
+Sprite, item, definition and save catalog: snowhex_copper_hoe
+Sprite, item, definition and save catalog: snowhex_copper_shovel
+Sprite, item, definition and save catalog: snowhex_copper_scythe
+Sprite, item, definition and save catalog: snowhex_silver_sword
+Sprite, item, definition and save catalog: snowhex_silver_dagger
+Sprite, item, definition and save catalog: snowhex_silver_pickaxe
+Sprite, item, definition and save catalog: snowhex_silver_axe
+Sprite, item, definition and save catalog: snowhex_silver_hoe
+Sprite, item, definition and save catalog: snowhex_silver_shovel
+Sprite, item, definition and save catalog: snowhex_silver_scythe
+Sprite, item, definition and save catalog: snowhex_gold_sword
+Sprite, item, definition and save catalog: snowhex_gold_dagger
+Sprite, item, definition and save catalog: snowhex_gold_pickaxe
+Sprite, item, definition and save catalog: snowhex_gold_axe
+Sprite, item, definition and save catalog: snowhex_gold_hoe
+Sprite, item, definition and save catalog: snowhex_gold_shovel
+Sprite, item, definition and save catalog: snowhex_gold_scythe
+Sprite, item, definition and save catalog: snowhex_diamond_sword
+Sprite, item, definition and save catalog: snowhex_diamond_dagger
+Sprite, item, definition and save catalog: snowhex_diamond_pickaxe
+Sprite, item, definition and save catalog: snowhex_diamond_axe
+Sprite, item, definition and save catalog: snowhex_diamond_hoe
+Sprite, item, definition and save catalog: snowhex_diamond_shovel
+Sprite, item, definition and save catalog: snowhex_diamond_scythe
+Sprite, item, definition and save catalog: snowhex_crimson_sword
+Sprite, item, definition and save catalog: snowhex_crimson_dagger
+Sprite, item, definition and save catalog: snowhex_crimson_pickaxe
+Sprite, item, definition and save catalog: snowhex_crimson_axe
+Sprite, item, definition and save catalog: snowhex_crimson_hoe
+Sprite, item, definition and save catalog: snowhex_crimson_shovel
+Sprite, item, definition and save catalog: snowhex_crimson_scythe
+Weapon behavior reads the single ToolDefinition configuration
+Existing 20-slot inventory and 7-slot hotbar preserved
+Insufficient money leaves inventory unchanged
+Silver upgrade requires dungeon progress
+Full inventory rejects crafting without losing materials or money
+Craft/upgrade Wood Sword 
+Craft/upgrade Wood Dagger 
+Craft/upgrade Wood Pickaxe 
+Craft/upgrade Wood Axe 
+Craft/upgrade Wood Hoe 
+Craft/upgrade Wood Shovel 
+Craft/upgrade Wood Scythe 
+Craft/upgrade Copper Sword 
+Craft/upgrade Copper Dagger 
+Craft/upgrade Copper Pickaxe 
+Craft/upgrade Copper Axe 
+Craft/upgrade Copper Hoe 
+Craft/upgrade Copper Shovel 
+Craft/upgrade Copper Scythe 
+Craft/upgrade Silver Sword 
+Craft/upgrade Silver Dagger 
+Craft/upgrade Silver Pickaxe 
+Craft/upgrade Silver Axe 
+Craft/upgrade Silver Hoe 
+Craft/upgrade Silver Shovel 
+Craft/upgrade Silver Scythe 
+Craft/upgrade Gold Sword 
+Craft/upgrade Gold Dagger 
+Craft/upgrade Gold Pickaxe 
+Craft/upgrade Gold Axe 
+Craft/upgrade Gold Hoe 
+Craft/upgrade Gold Shovel 
+Craft/upgrade Gold Scythe 
+Craft/upgrade Diamond Sword 
+Craft/upgrade Diamond Dagger 
+Craft/upgrade Diamond Pickaxe 
+Craft/upgrade Diamond Axe 
+Craft/upgrade Diamond Hoe 
+Craft/upgrade Diamond Shovel 
+Craft/upgrade Diamond Scythe 
+Craft/upgrade Crimson Sword 
+Craft/upgrade Crimson Dagger 
+Craft/upgrade Crimson Pickaxe 
+Craft/upgrade Crimson Axe 
+Craft/upgrade Crimson Hoe 
+Craft/upgrade Crimson Shovel 
+Craft/upgrade Crimson Scythe 
+One final Crimson Sword, no duplicate input tool
+One final Crimson Dagger, no duplicate input tool
+One final Crimson Pickaxe, no duplicate input tool
+One final Crimson Axe, no duplicate input tool
+One final Crimson Hoe, no duplicate input tool
+One final Crimson Shovel, no duplicate input tool
+One final Crimson Scythe, no duplicate input tool
+Existing trading UI opens blacksmith recipe with inputs/output icons
+Legacy hoe upgrades only through explicit Copper recipe
+Legacy upgrade consumes one old hoe and returns correct new tier
+Weapon cannot attack without stamina
+Tool cannot act without stamina
+Found real farmable tile with existing soil rules
+Charged Gold hoe action starts
+Charged hoe tills multiple valid cells at impact
+Hoe rejects invalid land and out-of-range targets
+Start Axe on Tree
+Tree exhausted once, resource saved
+Start Axe on Stump
+Stump exhausted once, resource saved
+Start Shovel on BuriedSoil
+BuriedSoil exhausted once, resource saved
+Start Shovel on BuriedSand
+BuriedSand exhausted once, resource saved
+Start Scythe on Grass
+Grass exhausted once, resource saved
+Crop planted using existing farming system
+Scythe action on young crop starts
+Scythe preserves immature crops
+Scythe action on mature crop starts
+Scythe harvests mature crop through existing crop logic
+Four-way Sword (0.00, 1.00)
+Constant weapon/player scale Sword (0.00, 1.00) frame 0
+Constant weapon/player scale Sword (0.00, 1.00) frame 1
+Constant weapon/player scale Sword (0.00, 1.00) frame 2
+Constant weapon/player scale Sword (0.00, 1.00) frame 3
+Constant weapon/player scale Sword (0.00, 1.00) frame 4
+Constant weapon/player scale Sword (0.00, 1.00) frame 5
+Constant weapon/player scale Sword (0.00, 1.00) frame 6
+Constant weapon/player scale Sword (0.00, 1.00) frame 7
+Four-way Sword (0.00, -1.00)
+Constant weapon/player scale Sword (0.00, -1.00) frame 0
+Constant weapon/player scale Sword (0.00, -1.00) frame 1
+Constant weapon/player scale Sword (0.00, -1.00) frame 2
+Constant weapon/player scale Sword (0.00, -1.00) frame 3
+Constant weapon/player scale Sword (0.00, -1.00) frame 4
+Constant weapon/player scale Sword (0.00, -1.00) frame 5
+Constant weapon/player scale Sword (0.00, -1.00) frame 6
+Constant weapon/player scale Sword (0.00, -1.00) frame 7
+Four-way Sword (-1.00, 0.00)
+Constant weapon/player scale Sword (-1.00, 0.00) frame 0
+Constant weapon/player scale Sword (-1.00, 0.00) frame 1
+Constant weapon/player scale Sword (-1.00, 0.00) frame 2
+Constant weapon/player scale Sword (-1.00, 0.00) frame 3
+Constant weapon/player scale Sword (-1.00, 0.00) frame 4
+Constant weapon/player scale Sword (-1.00, 0.00) frame 5
+Constant weapon/player scale Sword (-1.00, 0.00) frame 6
+Constant weapon/player scale Sword (-1.00, 0.00) frame 7
+Four-way Sword (1.00, 0.00)
+Constant weapon/player scale Sword (1.00, 0.00) frame 0
+Constant weapon/player scale Sword (1.00, 0.00) frame 1
+Constant weapon/player scale Sword (1.00, 0.00) frame 2
+Constant weapon/player scale Sword (1.00, 0.00) frame 3
+Constant weapon/player scale Sword (1.00, 0.00) frame 4
+Constant weapon/player scale Sword (1.00, 0.00) frame 5
+Constant weapon/player scale Sword (1.00, 0.00) frame 6
+Constant weapon/player scale Sword (1.00, 0.00) frame 7
+Four-way Dagger (0.00, 1.00)
+Constant weapon/player scale Dagger (0.00, 1.00) frame 0
+Constant weapon/player scale Dagger (0.00, 1.00) frame 1
+Constant weapon/player scale Dagger (0.00, 1.00) frame 2
+Constant weapon/player scale Dagger (0.00, 1.00) frame 3
+Constant weapon/player scale Dagger (0.00, 1.00) frame 4
+Constant weapon/player scale Dagger (0.00, 1.00) frame 5
+Constant weapon/player scale Dagger (0.00, 1.00) frame 6
+Constant weapon/player scale Dagger (0.00, 1.00) frame 7
+Four-way Dagger (0.00, -1.00)
+Constant weapon/player scale Dagger (0.00, -1.00) frame 0
+Constant weapon/player scale Dagger (0.00, -1.00) frame 1
+Constant weapon/player scale Dagger (0.00, -1.00) frame 2
+Constant weapon/player scale Dagger (0.00, -1.00) frame 3
+Constant weapon/player scale Dagger (0.00, -1.00) frame 4
+Constant weapon/player scale Dagger (0.00, -1.00) frame 5
+Constant weapon/player scale Dagger (0.00, -1.00) frame 6
+Constant weapon/player scale Dagger (0.00, -1.00) frame 7
+Four-way Dagger (-1.00, 0.00)
+Constant weapon/player scale Dagger (-1.00, 0.00) frame 0
+Constant weapon/player scale Dagger (-1.00, 0.00) frame 1
+Constant weapon/player scale Dagger (-1.00, 0.00) frame 2
+Constant weapon/player scale Dagger (-1.00, 0.00) frame 3
+Constant weapon/player scale Dagger (-1.00, 0.00) frame 4
+Constant weapon/player scale Dagger (-1.00, 0.00) frame 5
+Constant weapon/player scale Dagger (-1.00, 0.00) frame 6
+Constant weapon/player scale Dagger (-1.00, 0.00) frame 7
+Four-way Dagger (1.00, 0.00)
+Constant weapon/player scale Dagger (1.00, 0.00) frame 0
+Constant weapon/player scale Dagger (1.00, 0.00) frame 1
+Constant weapon/player scale Dagger (1.00, 0.00) frame 2
+Constant weapon/player scale Dagger (1.00, 0.00) frame 3
+Constant weapon/player scale Dagger (1.00, 0.00) frame 4
+Constant weapon/player scale Dagger (1.00, 0.00) frame 5
+Constant weapon/player scale Dagger (1.00, 0.00) frame 6
+Constant weapon/player scale Dagger (1.00, 0.00) frame 7
+Four-way tool animation Pickaxe (0.00, 1.00)
+Fixed grip scale and correct sprite Pickaxe (0.00, 1.00)
+Four-way tool animation Pickaxe (0.00, -1.00)
+Fixed grip scale and correct sprite Pickaxe (0.00, -1.00)
+Four-way tool animation Pickaxe (-1.00, 0.00)
+Fixed grip scale and correct sprite Pickaxe (-1.00, 0.00)
+Four-way tool animation Pickaxe (1.00, 0.00)
+Fixed grip scale and correct sprite Pickaxe (1.00, 0.00)
+Four-way tool animation Axe (0.00, 1.00)
+Fixed grip scale and correct sprite Axe (0.00, 1.00)
+Four-way tool animation Axe (0.00, -1.00)
+Fixed grip scale and correct sprite Axe (0.00, -1.00)
+Four-way tool animation Axe (-1.00, 0.00)
+Fixed grip scale and correct sprite Axe (-1.00, 0.00)
+Four-way tool animation Axe (1.00, 0.00)
+Fixed grip scale and correct sprite Axe (1.00, 0.00)
+Four-way tool animation Hoe (0.00, 1.00)
+Fixed grip scale and correct sprite Hoe (0.00, 1.00)
+Four-way tool animation Hoe (0.00, -1.00)
+Fixed grip scale and correct sprite Hoe (0.00, -1.00)
+Four-way tool animation Hoe (-1.00, 0.00)
+Fixed grip scale and correct sprite Hoe (-1.00, 0.00)
+Four-way tool animation Hoe (1.00, 0.00)
+Fixed grip scale and correct sprite Hoe (1.00, 0.00)
+Four-way tool animation Shovel (0.00, 1.00)
+Fixed grip scale and correct sprite Shovel (0.00, 1.00)
+Four-way tool animation Shovel (0.00, -1.00)
+Fixed grip scale and correct sprite Shovel (0.00, -1.00)
+Four-way tool animation Shovel (-1.00, 0.00)
+Fixed grip scale and correct sprite Shovel (-1.00, 0.00)
+Four-way tool animation Shovel (1.00, 0.00)
+Fixed grip scale and correct sprite Shovel (1.00, 0.00)
+Four-way tool animation Scythe (0.00, 1.00)
+Fixed grip scale and correct sprite Scythe (0.00, 1.00)
+Four-way tool animation Scythe (0.00, -1.00)
+Fixed grip scale and correct sprite Scythe (0.00, -1.00)
+Four-way tool animation Scythe (-1.00, 0.00)
+Fixed grip scale and correct sprite Scythe (-1.00, 0.00)
+Four-way tool animation Scythe (1.00, 0.00)
+Fixed grip scale and correct sprite Scythe (1.00, 0.00)
+Exactly one active UI EventSystem in Dungeon
+Sword real hitbox attack
+Sword damage committed exactly once
+Dagger real hitbox attack
+Dagger short-range damage committed exactly once
+Dagger combo first thrust
+Dagger accepts buffered follow-up
+Dagger buffered thrust starts exactly one next attack
+Wood pickaxe cannot mine deep hard ore
+Crimson pickaxe mines deep hard ore
+Deep mining drops Crimson material with existing persistent dungeon loot
+Material distribution follows dungeon depth bands
+New equipment saves atomically
+Save/read retains all seven equipped kinds and selected slot
+Vung2 has one active UI EventSystem
+Vung2 travel retains equipment
+One HUD after scene roundtrip
+Blacksmith remains usable after all scene transitions
+Collected workshop supplies do not respawn across scenes
+Blacksmith close button receives UI raycasts after scene roundtrip
+Real pointer click closes blacksmith window
+Actual Save/Load resolves new tool IDs
+Load restores equipment tiers and kinds
+
+PASS: 257 equipment integration checks

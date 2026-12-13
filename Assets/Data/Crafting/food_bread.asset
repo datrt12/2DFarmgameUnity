@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 707c5d3807643ef448927b1966877d29, type: 3}
+  m_Name: food_bread
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  equipment: {fileID: 0}
+  itemID: food_bread
+  itemName: "B\xE1nh m\xEC n\u01B0\u1EDBng"
+  icon: {fileID: 21300000, guid: 6112f6124afd3a8498853302cc330765, type: 3}
+  description: "\u1ED4 b\xE1nh m\xEC v\xE0ng r\u1EE5m th\u01A1m m\xF9i l\xFAa m\xEC
+    m\u1EDBi n\u01B0\u1EDBng. D\u1EC5 l\xE0m v\xE0 r\u1EA5t ti\u1EC7n mang v\xE0o
+    h\u1EA7m ng\u1EE5c."
+  maxStack: 99
+  collectablePrefab: {fileID: 0}
+  itemCategory: 0
+  toolType: 0
+  buyPrice: 230
+  sellPrice: 115
+  cannotSell: 0
+  isQuestItem: 0
+  isUnique: 0
+  shopGroup: 9
+  isEdible: 1
+  restoreHealth: 25
+  restoreEnergy: 55

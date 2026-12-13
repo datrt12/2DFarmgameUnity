@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e748c3c27310bf64dbd1d71403852475, type: 3}
+  m_Name: WheatCrop
+  m_EditorClassIdentifier: Assembly-CSharp::CropData
+  cropName: "L\xFAa m\xEC"
+  seedItem: {fileID: 11400000, guid: 97fb57ea9c354f0d9e5f6bdee77f93b7, type: 2}
+  growthSprites:
+  - {fileID: 2278089367008173814, guid: 847930bc94ffc9a4896e965c8d20430f, type: 3}
+  - {fileID: -2495102797091314606, guid: 5e161d5157cf12a4bb7e70ac86fd04f6, type: 3}
+  - {fileID: 6748928525920526408, guid: ea6b43af09d63c940a377c567b9a8f7c, type: 3}
+  - {fileID: -2082926400210208391, guid: 15c5005e3c7cbd24595311ff71c6f662, type: 3}
+  - {fileID: -999495800006411920, guid: d8e39afaade57674b874ae7b8b1e93ad, type: 3}
+  - {fileID: -666870068449178133, guid: 56d19faef3af59c478976c28325eee79, type: 3}
+  stageDuration: 3
+  harvestItem: {fileID: 11400000, guid: a369302dc2b893642b75a31a7a90049d, type: 2}
+  harvestAmount: 1
+  matureDropDelay: 0

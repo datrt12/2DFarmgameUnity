@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e748c3c27310bf64dbd1d71403852475, type: 3}
+  m_Name: BlueberryCrop
+  m_EditorClassIdentifier: Assembly-CSharp::CropData
+  cropID: crop_blueberry
+  cropName: "Vi\u1EC7t qu\u1EA5t"
+  englishName: Blueberry
+  seedItem: {fileID: 11400000, guid: 80c2867e67828ee4a8b0aeee98e9ed6d, type: 2}
+  growthSprites:
+  - {fileID: 21300000, guid: c1486b86989599048837f9f114f60989, type: 3}
+  - {fileID: 21300000, guid: 5f36cda1a933a564fb0d8bb20cd5b057, type: 3}
+  - {fileID: 21300000, guid: be0348ab27c8238419bc6cdc5440a94c, type: 3}
+  - {fileID: 21300000, guid: 6205e49381ea2a54eb467cb978843b2a, type: 3}
+  - {fileID: 21300000, guid: 5e54ac9703db812479e1540bee3e5e4e, type: 3}
+  - {fileID: 21300000, guid: 6a218272b49725442b0a232a6779cf25, type: 3}
+  stageDuration: 2880
+  legacyStageSeconds: 10
+  requireWaterToGrow: 1
+  regrowsAfterHarvest: 1
+  regrowDurationMinutes: 5760
+  regrowSprite: {fileID: 21300000, guid: d6ddf69ce4a919947930eb3c7b29e1bb, type: 3}
+  growInSpring: 0
+  growInSummer: 1
+  growInAutumn: 0
+  growInWinter: 0
+  allowInGreenhouse: 1
+  harvestItem: {fileID: 11400000, guid: fb82d4611d54f6349a58c73c5ddbf626, type: 2}
+  harvestAmount: 3
+  matureDropDelay: 0

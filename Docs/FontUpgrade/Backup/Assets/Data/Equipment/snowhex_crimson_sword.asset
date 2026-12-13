@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 95e3627bb61910146b1363fe850b9c1a, type: 3}
+  m_Name: snowhex_crimson_sword
+  m_EditorClassIdentifier: Assembly-CSharp::FarmDungeon.WeaponData
+  equipment: {fileID: 11400000, guid: 43565361bad2b1c4ca7460dc0051f423, type: 2}
+  itemID: snowhex_crimson_sword
+  itemName: "Ki\u1EBFm \xB7 Crimson"
+  icon: {fileID: 21300000, guid: e04f560520c7f734894da03d7e1f0e5e, type: 3}
+  description: "Ch\xE9m theo b\u1ED1n h\u01B0\u1EDBng. Chu\u1ED9t tr\xE1i / Space."
+  maxStack: 1
+  collectablePrefab: {fileID: 9216073592664998252, guid: ef255bf8d9ecf8a4997cbf8bd40698c2, type: 3}
+  itemCategory: 1
+  toolType: 6
+  buyPrice: 0
+  sellPrice: 0
+  damage: 44
+  criticalChance: 0.14999999
+  criticalMultiplier: 2
+  attackDuration: 0.42999998
+  range: 1.35
+  knockback: 3

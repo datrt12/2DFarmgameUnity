@@ -1,0 +1,33 @@
+@startuml
+!include _style.iuml
+autonumber "<b>[00]</b> "
+
+title BIỂU ĐỒ TUẦN TỰ — QUY TRÌNH NGỦ QUA NGÀY VÀ CHUYỂN NGÀY NGUYÊN TỬ
+
+actor "Người chơi" as P
+participant "Giường ngủ\n(BedInteractable)" as Bed
+participant "Điều phối chuyển ngày\n(DayAdvanceController)" as DAC
+participant "Thời gian & Thế giới\n(Clock / Farm / Animal)" as World
+participant "Nhân vật & Lưu trữ\n(Stats / SaveStore)" as Save
+
+P -> Bed : Tương tác giường ngủ & xác nhận đi ngủ
+Bed -> DAC : Kích hoạt chuyển ngày (Sleep)
+activate DAC
+
+DAC -> DAC : Khóa điều khiển, đóng Menu/UI & làm tối màn hình
+
+DAC -> World : Chuyển đồng hồ tới 06:00 sáng hôm sau
+activate World
+World -> World : Tăng trưởng cây trồng theo số phút qua đêm\n(tính lợi thế đất ướt ngày hôm trước)
+World -> World : Phát sự kiện ngày mới: làm khô đất, xét mưa/mùa,\nvật nuôi ăn máng cỏ & sinh sản phẩm
+World --> DAC : Hoàn tất cập nhật trạng thái ngày mới
+deactivate World
+
+DAC -> Save : Hồi 100% Máu (HP), 100% Thể lực (Energy)\nvà đặt nhân vật dậy tại phòng ngủ
+DAC -> Save : Lưu tự động tiến trình (JSON + SHA-256)
+Save --> DAC : Xác nhận đã lưu an toàn
+
+DAC --> P : Làm sáng màn hình, mở khóa điều khiển & bắt đầu ngày mới
+deactivate DAC
+
+@enduml

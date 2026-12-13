@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 95e3627bb61910146b1363fe850b9c1a, type: 3}
+  m_Name: Sword07
+  m_EditorClassIdentifier: Assembly-CSharp::FarmDungeon.WeaponData
+  equipment: {fileID: 0}
+  itemID: dungeon_sword_07
+  itemName: Kiem ham mo 7
+  icon: {fileID: 21300000, guid: a86b92461aa46a041990e73b177b68ad, type: 3}
+  description: 'Vat ly | Tam ngan
+
+    Sat thuong: 16 | Chi mang: 13 % | x2
+
+    Tan
+    cong: 0.45s | Day lui: 4.0
+
+    Chuot trai / Phim cach. Don danh thuong khong
+    ton the luc.'
+  maxStack: 1
+  collectablePrefab: {fileID: 0}
+  itemCategory: 1
+  toolType: 6
+  buyPrice: 1400
+  sellPrice: 525
+  damage: 16
+  criticalChance: 0.128
+  criticalMultiplier: 2
+  attackDuration: 0.45473683
+  range: 1.4447368
+  knockback: 3.9736843

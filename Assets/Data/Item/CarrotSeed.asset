@@ -12,14 +12,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 707c5d3807643ef448927b1966877d29, type: 3}
   m_Name: CarrotSeed
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  equipment: {fileID: 0}
   itemID: carrotseed
-  itemName: "H\u1EA1t gi\u1ED1ng c\xE0 r\u1ED1t"
-  icon: {fileID: -110202509705018397, guid: a15116f60eb98264c9bc1b7dca1a8e8f, type: 3}
-  description: "H\u1EA1t gi\u1ED1ng c\xE0 r\u1ED1t. Gieo xu\u1ED1ng \u0111\u1EA5t
-    \u0111\xE3 cu\u1ED1c \u0111\u1EC3 thu ho\u1EA1ch c\xE0 r\u1ED1t t\u01B0\u01A1i."
+  itemName: "H\u1EA1t C\xE0 r\u1ED1t"
+  icon: {fileID: 21300000, guid: c238f90fc547d6e4c8da4682ed5aac55, type: 3}
+  description: "Tr\u1ED3ng v\xE0o m\xF9a: Xu\xE2n, Thu (ho\u1EB7c quanh n\u0103m
+    trong Nh\xE0 k\xEDnh). Ch\xEDn sau 4 ng\xE0y t\u01B0\u1EDBi n\u01B0\u1EDBc."
   maxStack: 99
   collectablePrefab: {fileID: 4649558939160839572, guid: dfd5f99e7d8187a4381e9c1bdaefab67, type: 3}
   itemCategory: 2
   toolType: 0
-  buyPrice: 300
-  sellPrice: 50
+  buyPrice: 25
+  sellPrice: 12

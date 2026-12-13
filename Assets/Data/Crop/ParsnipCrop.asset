@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e748c3c27310bf64dbd1d71403852475, type: 3}
+  m_Name: ParsnipCrop
+  m_EditorClassIdentifier: Assembly-CSharp::CropData
+  cropID: crop_parsnip
+  cropName: "C\u1EE7 c\u1EA3i v\xE0ng"
+  englishName: Parsnip
+  seedItem: {fileID: 11400000, guid: 5cf3b573bc184f35a5ca3148edf40413, type: 2}
+  growthSprites:
+  - {fileID: 21300000, guid: 2f7674686f0a27945b3409cf9e4660fd, type: 3}
+  - {fileID: 21300000, guid: b3a6972e67609fa42b7c1e492be35893, type: 3}
+  - {fileID: 21300000, guid: c6863c329f171b3448483f879f72e385, type: 3}
+  - {fileID: 21300000, guid: a89ab2581689d5548b860dd6c4a5a06e, type: 3}
+  - {fileID: 21300000, guid: 990ba6f0e5ee84b44bb3c7ced18cac4f, type: 3}
+  stageDuration: 1440
+  legacyStageSeconds: 3
+  requireWaterToGrow: 1
+  regrowsAfterHarvest: 0
+  regrowDurationMinutes: 4320
+  regrowSprite: {fileID: 0}
+  growInSpring: 1
+  growInSummer: 0
+  growInAutumn: 0
+  growInWinter: 0
+  allowInGreenhouse: 1
+  harvestItem: {fileID: 11400000, guid: 0291f463787f4b34c91411879da8bc64, type: 2}
+  harvestAmount: 1
+  matureDropDelay: 0

@@ -1,0 +1,1390 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.3/staging' branch; Version is '6000.3.24f1 (4e7b9b5b6244) revision 5143451'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26300) Professional' Language: 'en' Physical Memory: 16021 MB
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-ADMIN" at "2026-11-04T04:05:17.1338238Z"
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-11-04T04:05:17Z
+
+COMMAND LINE ARGUMENTS:
+D:\Unity\6000.3.24f1\Editor\Unity.exe
+-batchmode
+-projectPath
+D:/Game Nong Trai/FarmGame/Temp/TownValidationProject
+-runTests
+-testPlatform
+PlayMode
+-testFilter
+AmbientWildlifeTests
+-testResults
+D:/Game Nong Trai/FarmGame/Docs/Town/pixel-wildlife-results.xml
+-logFile
+D:/Game Nong Trai/FarmGame/Docs/Town/pixel-wildlife.log
+-screen-width
+1280
+-screen-height
+720
+Successfully changed project path to: D:/Game Nong Trai/FarmGame/Temp/TownValidationProject
+D:/Game Nong Trai/FarmGame/Temp/TownValidationProject
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+Player connection [15224]  Target information:
+
+Player connection [15224]  * "[IP] 172.18.128.1 [Port] 55505 [Flags] 2 [Guid] 3758092958 [EditorId] 3758092958 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-1KR16CI) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [15224]  * "[IP] 192.168.1.6 [Port] 55505 [Flags] 2 [Guid] 3758092958 [EditorId] 3758092958 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-1KR16CI) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [15224] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [15224] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 11484, path: "D:/Unity/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.3+d7ffd15
+  Session Id:              7409db98d0e64e66bb394ac4ba5f5b45
+  Correlation Id:          dda815fe5e646d23313d81b43dcab12f
+  External correlation Id: 8738445504200680902
+  Machine Id:              w/aLMFtfGnCvQn3IodHTNR36rkk=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-ADMIN" (connect: 0.00s, validation: 0.00s, handshake: 0.04s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-ADMIN-notifications" at "2026-11-04T04:05:17.174504Z"
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 18968348017174-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Module] Licensing Background thread has ended after 0.04s
+[Package Manager] Connected to IPC stream "Upm-18292" after 0.2 seconds.
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 0.29 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.3.24f1 (4e7b9b5b6244)
+[Subsystems] Discovering subsystems at path D:/Unity/6000.3.24f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path D:/Game Nong Trai/FarmGame/Temp/TownValidationProject/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        NVIDIA GeForce RTX 3060 Laptop GPU (ID=0x2520)
+    Vendor:          NVIDIA
+    VRAM:            5994 MB
+    App VRAM Budget: 5226 MB
+    Driver:          32.0.16.2101
+Initialize mono
+Mono path[0] = 'D:/Unity/6000.3.24f1/Editor/Data/Managed'
+Mono path[1] = 'D:/Unity/6000.3.24f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'D:/Unity/6000.3.24f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56292
+Using cacheserver namespaces - metadata:defaultmetadata, artifacts:defaultartifacts
+Using cacheserver namespaces - metadata:defaultmetadata, artifacts:defaultartifacts
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: D:/Unity/6000.3.24f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: D:/Unity/6000.3.24f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+[Licensing::Client] Successfully resolved entitlement details
+Register platform support module: D:/Unity/6000.3.24f1/Editor/Data/PlaybackEngines/MetroSupport/UnityEditor.UWP.Extensions.dll
+Registered in 0.003317 seconds.
+- Loaded All Assemblies, in  0.365 seconds
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.355 seconds
+Domain Reload Profiling: 720ms
+	BeginReloadAssembly (126ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (5ms)
+	RebuildCommonClasses (33ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (39ms)
+	LoadAllAssembliesAndSetupDomain (156ms)
+		LoadAssemblies (121ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (152ms)
+			TypeCache.Refresh (150ms)
+				TypeCache.ScanAssembly (138ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (0ms)
+	FinalizeReload (355ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (320ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (73ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (72ms)
+			ProcessInitializeOnLoadAttributes (119ms)
+			ProcessInitializeOnLoadMethodAttributes (53ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 71 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.cinemachine@3.1.7 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.cinemachine@f3f96bcb59af)
+    com.unity.collab-proxy@2.13.6 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4)
+    com.unity.ide.rider@3.0.40 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.ide.rider@e4950c6d131b)
+    com.unity.ide.visualstudio@2.0.26 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.ide.visualstudio@a99d56dec63f)
+    com.unity.inputsystem@1.20.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194)
+    com.unity.pipeline@0.7.0-exp.1 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.pipeline@ab05e9cd7f74)
+    com.unity.services.economy@3.5.4 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.services.economy@43c493a856ff)
+    com.unity.timeline@1.8.13 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.timeline@3a22918286f5)
+    com.unity.visualscripting@1.9.12 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.visualscripting@4edfcc09512f)
+    com.unity.services.core@1.18.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.services.core@3464cb68d709)
+    com.unity.services.authentication@3.7.4 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.services.authentication@39eab783227c)
+    com.unity.nuget.mono-cecil@1.11.6 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff)
+    com.unity.nuget.newtonsoft-json@3.2.2 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.nuget.newtonsoft-json@4dfd81071c64)
+    com.unity.2d.animation@13.0.6 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.2d.animation@cd6c3841e39a)
+    com.unity.2d.pixel-perfect@5.1.1 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.2d.pixel-perfect@09d99455b901)
+    com.unity.2d.psdimporter@12.0.2 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.2d.psdimporter@f207d91d598d)
+    com.unity.2d.spriteshape@13.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.2d.spriteshape@0738bab11647)
+    com.unity.2d.tilemap.extras@6.0.3 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.2d.tilemap.extras@58739e072909)
+    com.unity.2d.aseprite@3.0.2 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.2d.aseprite@20edb5643ab5)
+    com.unity.2d.tooling@1.0.4 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.2d.tooling@04422e023209)
+    com.unity.splines@2.9.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.splines@e6e1d5900acc)
+    com.unity.2d.common@12.0.4 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.2d.common@3e42aeccb30d)
+    com.unity.mathematics@1.3.3 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.mathematics@19a9377c4ffa)
+    com.unity.collections@2.6.8 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.collections@84e8eb3fc12e)
+    com.unity.settings-manager@2.1.1 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.settings-manager@0b8638c5ce86)
+    com.unity.burst@1.8.30 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.burst@2f3d916873ea)
+    com.unity.test-framework.performance@3.5.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.test-framework.performance@8b56083ec0f0)
+  Built-in packages:
+    com.unity.feature.2d@2.0.2 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.feature.2d@0309d34ea7f2)
+    com.unity.multiplayer.center@1.0.1 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.multiplayer.center@f01f4ba8d00a)
+    com.unity.test-framework@1.6.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.test-framework@bd7f943e9647)
+    com.unity.ugui@2.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.ugui@b996e7548785)
+    com.unity.modules.accessibility@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.particlesystem@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.screencapture@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.terrain@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tilemap@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.ui@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.vr@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.vr)
+    com.unity.modules.wind@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.ext.nunit@2.0.5 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.ext.nunit@d8c07649098d)
+    com.unity.2d.sprite@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.2d.sprite@5b922524bd83)
+    com.unity.2d.tilemap@1.0.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.unity.2d.tilemap@f666889fd587)
+  Git packages:
+    com.coplaydev.unity-mcp@https://github.com/CoplayDev/unity-mcp.git?path=/MCPForUnity#v10.3.0 (location: D:\Game Nong Trai\FarmGame\Temp\TownValidationProject\Library\PackageCache\com.coplaydev.unity-mcp@da7b9ae4aeeb)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.02 seconds
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+[ScriptCompilation] Requested script compilation because: Assetdatabase observed changes in script compilation related files
+Starting: D:\Unity\6000.3.24f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: D:/Game Nong Trai/FarmGame/Temp/TownValidationProject
+DisplayProgressbar: Compiling Scripts
+ExitCode: 0 Duration: 1s185ms
+[ 970/1261  0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[1253/1261  0s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
+Assets\Script\Items\Collectable.cs(69,21): warning CS0618: 'Collider2D.OverlapCollider(ContactFilter2D, Collider2D[])' is obsolete: 'OverlapCollider has been deprecated. Please use Overlap. (UnityUpgradable) -> Overlap(*)'
+[1255/1261  0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll, with 137 defines and 360 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, Unity.Pipeline.CodeGen.CodeReloadInPlaceILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running Unity.Pipeline.CodeGen.CodeReloadInPlaceILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[1256/1261  0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll, with 139 defines and 336 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, Unity.Pipeline.CodeGen.CodeReloadInPlaceILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running Unity.Pipeline.CodeGen.CodeReloadInPlaceILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[1258/1261  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[1259/1261  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+*** Tundra build success (1.15 seconds), 6 items updated, 1261 evaluated
+[ApiUpdater] Total time: 867ms, Parse response file: 44ms, Collect updater configs: 124ms, Update: 697ms, Save: 2ms Files: 1 modified / 1 visited / 103 total (Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll).
+[API Updater] Updated Files:
+Skipping ScriptUpdater consent dialog. Consent declined based on command line parameters.
+Finished running ScriptUpdaters
+Assets\Script\Items\Collectable.cs(69,21): warning CS0618: 'Collider2D.OverlapCollider(ContactFilter2D, Collider2D[])' is obsolete: 'OverlapCollider has been deprecated. Please use Overlap. (UnityUpgradable) -> Overlap(*)'
+AssetDatabase: script compilation time: 1.940598s
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  1.077 seconds
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 3.09 ms, found 5 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Refreshing native plugins compatible for Editor in 3.17 ms, found 5 plugins.
+Start HTTP server: port:7801
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  3.308 seconds
+Domain Reload Profiling: 4385ms
+	BeginReloadAssembly (318ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (33ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (147ms)
+	RebuildCommonClasses (33ms)
+	RebuildNativeTypeToScriptingClass (11ms)
+	initialDomainReloadingComplete (46ms)
+	LoadAllAssembliesAndSetupDomain (667ms)
+		LoadAssemblies (437ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (329ms)
+			TypeCache.Refresh (241ms)
+				TypeCache.ScanAssembly (225ms)
+			BuildScriptInfoCaches (74ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (3309ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (3173ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (32ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (150ms)
+			ProcessInitializeOnLoadAttributes (2909ms)
+			ProcessInitializeOnLoadMethodAttributes (75ms)
+			AfterProcessingInitializeOnLoad (2ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (17ms)
+Refreshing native plugins compatible for Editor in 2.99 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=07bfc3c99092f3e48968f97d72e6d7b3): Total: 7.313 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=3848 ms
+		Asset DB Callback time: managed=150 ms, native=241 ms
+		Scripting: domain reloads=1, domain reload time=1078 ms, compile time=1943 ms, other=51 ms
+		Project Asset Count: scripts=1663, non-scripts=4708
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokeCustomDependenciesCallbacks: 0.001ms
+	InvokePackagesCallback: 26.255ms
+	ApplyChangesToAssetFolders: 0.932ms
+	Scan: 186.308ms
+	OnSourceAssetsModified: 0.883ms
+	CategorizeAssetsWithTransientArtifact: 58.383ms
+	ProcessAssetsWithTransientArtifactChanges: 80.686ms
+	CategorizeAssets: 52.828ms
+	ImportOutOfDateAssets: 3321.103ms (1376.695ms without children)
+		CompileScripts: 1942.631ms
+		ReloadNativeAssets: 0.009ms
+		UnloadImportedAssets: 0.116ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.831ms
+		InitializingProgressBar: 0.001ms
+		PostProcessAllAssetNotificationsAddChangedAssets: 0.000ms
+		OnDemandSchedulerStart: 0.821ms
+	PostProcessAllAssets: 359.494ms
+	Hotreload: 8.141ms
+	GatherAllCurrentPrimaryArtifactRevisions: 0.002ms
+	UnloadStreamsBegin: 1.508ms
+	PersistCurrentRevisions: 0.241ms
+	UnloadStreamsEnd: 0.001ms
+	GenerateScriptTypeHashes: 9.783ms
+	Untracked: 3216.485ms
+
+Application.AssetDatabase Initial Refresh End
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Scanning for USB devices : 1.501ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-FarmGame
+Unloading 27 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7637 unused Assets / (4.5 MB). Loaded Objects now: 8233.
+Memory consumption went from 187.8 MB to 183.3 MB.
+Total: 11.857000 ms (FindLiveObjects: 0.666900 ms CreateObjectMapping: 0.716600 ms MarkObjects: 7.682200 ms  DeleteObjects: 2.790500 ms)
+
+[Project] Loading completed in 9.465 seconds
+	Project init time: 				9.003 seconds
+		Template init time: 		0.000 seconds
+		Package Manager init time: 		0.212 seconds
+		Asset Database init time: 		0.125 seconds
+		Global illumination init time: 	0.002 seconds
+		Assemblies load time: 			0.734 seconds
+		Unity extensions init time: 	0.009 seconds
+		Asset Database refresh time: 	7.313 seconds
+	Scene opening time: 			0.322 seconds
+##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1793765126504,"processId":18292,"projectLoad":9.4652529,"projectInit":9.0028183,"templateInit":0.0,"packageManagerInit":0.2118927,"assetDatabaseInit":0.1245389,"globalIlluminationInit":0.0020771,"assembliesLoad":0.7339486,"unityExtensionsInit":0.0089424,"assetDatabaseRefresh":7.3133598,"sceneOpening":0.3220053}
+##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1793765126504,"processId":18292,"editorVersion":"6000.3.24f1 (4e7b9b5b6244)","branch":"6000.3/staging","buildType":"Release","platform":"Windows"}
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Running tests for ExecutionSettings with details:
+targetPlatform = 
+playerHeartbeatTimeout = 600
+filters[0] = 
+   Filter with settings:
+   testMode = PlayMode
+   targetPlatform = 
+   testNames = null
+   groupNames = AmbientWildlifeTests
+   categoryNames = null
+   assemblyNames = null
+ignoreTests = {}
+featureFlags = null
+
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UnityEditor.TestTools.TestRunner.CommandLineTest.Executer:InitializeAndExecuteRun (string[]) (at ./Library/PackageCache/com.unity.test-framework@bd7f943e9647/UnityEditor.TestRunner/CommandLineTest/Executer.cs:53)
+UnityEditor.TestTools.TestRunner.CommandLineTest.TestStarter:InitializeAndExecuteRun () (at ./Library/PackageCache/com.unity.test-framework@bd7f943e9647/UnityEditor.TestRunner/CommandLineTest/TestStarter.cs:64)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+(Filename: ./Library/PackageCache/com.unity.test-framework@bd7f943e9647/UnityEditor.TestRunner/CommandLineTest/Executer.cs Line: 53)
+
+Start Indexing on Editor startup
+[Indexing] Starting Initial Indexing for Assets
+[UnityConnectServicesConfig] config is NOT valid, switching to default
+Created GICache directory at C:/Users/ADMIN/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.018s, timestamps: [9.469 - 9.487]
+Unloading 3 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 1 unused Assets / (44.3 KB). Loaded Objects now: 8253.
+Memory consumption went from 173.4 MB to 173.3 MB.
+Total: 9.169500 ms (FindLiveObjects: 0.253100 ms CreateObjectMapping: 0.158000 ms MarkObjects: 8.727500 ms  DeleteObjects: 0.030100 ms)
+
+Start importing Assets/InitTestScene1957b52f-d49f-45c5-a2d8-a59fa187b2da.unity using Guid(60c070e3db8f3cd47a4b6498ce17884c) (DefaultImporter) -> (artifact id: '693acbfbc2f16b159bb682e36b525002') in 0.0173364 seconds
+Refreshing native plugins compatible for Editor in 3.46 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=400f8ced90c99bd44bfb78153f76875e): Total: 0.078 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Executing IPrebuildSetup for: Unity.PerformanceTesting.Editor.TestRunBuilder.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UnityEditor.TestTools.TestRunner.TestRun.Tasks.BuildActionTaskBase`1/<ExecuteMethods>d__8<UnityEngine.TestTools.IPrebuildSetup>:MoveNext () (at ./Library/PackageCache/com.unity.test-framework@bd7f943e9647/UnityEditor.TestRunner/TestRun/Tasks/BuildActionTaskBase.cs:48)
+UnityEditor.TestTools.TestRunner.TestRun.Tasks.BuildActionTaskBase`1/<Execute>d__7<UnityEngine.TestTools.IPrebuildSetup>:MoveNext () (at ./Library/PackageCache/com.unity.test-framework@bd7f943e9647/UnityEditor.TestRunner/TestRun/Tasks/BuildActionTaskBase.cs:34)
+UnityEditor.TestTools.TestRunner.TestRun.TestJobRunner:ExecuteStep () (at ./Library/PackageCache/com.unity.test-framework@bd7f943e9647/UnityEditor.TestRunner/TestRun/TestJobRunner.cs:173)
+UnityEditor.TestTools.TestRunner.TestRun.TestJobRunner:ExecuteCallback () (at ./Library/PackageCache/com.unity.test-framework@bd7f943e9647/UnityEditor.TestRunner/TestRun/TestJobRunner.cs:108)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+(Filename: ./Library/PackageCache/com.unity.test-framework@bd7f943e9647/UnityEditor.TestRunner/TestRun/Tasks/BuildActionTaskBase.cs Line: 48)
+
+[Licensing::Client] Successfully resolved entitlement details
+SpriteAtlasPacking completed in 0.014045 sec
+Reloading assemblies for play mode.
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  1.267 seconds
+Refreshing native plugins compatible for Editor in 2.97 ms, found 5 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Start HTTP server: port:7801
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.247 seconds
+Domain Reload Profiling: 2519ms
+	BeginReloadAssembly (874ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (48ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (303ms)
+	RebuildCommonClasses (33ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (47ms)
+	LoadAllAssembliesAndSetupDomain (305ms)
+		LoadAssemblies (159ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (241ms)
+			TypeCache.Refresh (9ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (218ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (1248ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (860ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (30ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (157ms)
+			ProcessInitializeOnLoadAttributes (497ms)
+			ProcessInitializeOnLoadMethodAttributes (169ms)
+			AfterProcessingInitializeOnLoad (2ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (89ms)
+Asset Pipeline Refresh (id=07d206d9000477c4caeee713ec7d2eff): Total: 2.626 seconds - Initiated by StopAssetImportingV2(ForceSynchronousImport | ForceDomainReload)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=1323 ms
+		Asset DB Callback time: managed=12 ms, native=0 ms
+		Scripting: domain reloads=1, domain reload time=1288 ms, compile time=1 ms, other=0 ms
+		Project Asset Count: scripts=1663, non-scripts=4709
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokeCustomDependenciesCallbacks: 0.001ms
+	InvokePackagesCallback: 2.145ms
+	ApplyChangesToAssetFolders: 0.399ms
+	Scan: 0.000ms
+	OnSourceAssetsModified: 0.002ms
+	CategorizeAssetsWithTransientArtifact: 0.004ms
+	ProcessAssetsWithTransientArtifactChanges: 3.739ms
+	CategorizeAssets: 36.112ms
+	ImportOutOfDateAssets: 1256.355ms (1253.811ms without children)
+		CompileScripts: 1.279ms
+		CollectScriptTypesHashes: 0.001ms
+		ReloadNativeAssets: 0.007ms
+		UnloadImportedAssets: 0.022ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.799ms
+		InitializingProgressBar: 0.000ms
+		PostProcessAllAssetNotificationsAddChangedAssets: 0.000ms
+		OnDemandSchedulerStart: 0.435ms
+	PostProcessAllAssets: 12.045ms
+	GatherAllCurrentPrimaryArtifactRevisions: 0.288ms
+	UnloadStreamsBegin: 0.002ms
+	PersistCurrentRevisions: 0.216ms
+	UnloadStreamsEnd: 0.001ms
+	GenerateScriptTypeHashes: 2.604ms
+	Untracked: 1314.328ms
+
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            0.828 ms
+	Integration:            1710.599 ms
+	Integration of assets:  0.001 ms
+	Thread Wait Time:       0.009 ms
+	Total Operation Time:   1711.437 ms
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+<b><color=#2EA3FF>MCP-FOR-UNITY</color></b>: [TestRunnerNoThrottle] Applied No Throttling for test run.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MCPForUnity.Editor.Helpers.McpLog:Info (string,bool) (at ./Library/PackageCache/com.coplaydev.unity-mcp@da7b9ae4aeeb/Editor/Helpers/McpLog.cs:40)
+MCPForUnity.Editor.Services.TestRunnerNoThrottle:ApplyNoThrottling () (at ./Library/PackageCache/com.coplaydev.unity-mcp@da7b9ae4aeeb/Editor/Services/TestRunnerNoThrottle.cs:101)
+MCPForUnity.Editor.Services.TestRunnerNoThrottle/TestCallbacks:RunStarted (UnityEditor.TestTools.TestRunner.Api.ITestAdaptor) (at ./Library/PackageCache/com.coplaydev.unity-mcp@da7b9ae4aeeb/Editor/Services/TestRunnerNoThrottle.cs:138)
+UnityEditor.TestTools.TestRunner.Api.CallbacksDelegator/<>c__DisplayClass7_0:<RunStarted>b__0 (UnityEditor.TestTools.TestRunner.Api.ICallbacks) (at ./Library/PackageCache/com.unity.test-framework@bd7f943e9647/UnityEditor.TestRunner/Api/CallbacksDelegator.cs:42)
+UnityEditor.TestTools.TestRunner.Api.CallbacksDelegator:TryInvokeAllCallbacks (System.Action`1<UnityEditor.TestTools.TestRunner.Api.ICallbacks>) (at ./Library/PackageCache/com.unity.test-framework@bd7f943e9647/UnityEditor.TestRunner/Api/CallbacksDelegator.cs:135)
+UnityEditor.TestTools.TestRunner.Api.CallbacksDelegator:RunStarted (NUnit.Framework.Interfaces.ITest) (at ./Library/PackageCache/com.unity.test-framework@bd7f943e9647/UnityEditor.TestRunner/Api/CallbacksDelegator.cs:42)
+UnityEngine.Events.InvokableCall`1<NUnit.Framework.Interfaces.ITest>:Invoke (NUnit.Framework.Interfaces.ITest)
+UnityEngine.Events.UnityEvent`1<NUnit.Framework.Interfaces.ITest>:Invoke (NUnit.Framework.Interfaces.ITest)
+UnityEngine.Events.InvokableCall`1<NUnit.Framework.Interfaces.ITest>:Invoke (NUnit.Framework.Interfaces.ITest)
+UnityEngine.Events.UnityEvent`1<NUnit.Framework.Interfaces.ITest>:Invoke (NUnit.Framework.Interfaces.ITest)
+UnityEngine.TestTools.TestRunner.PlaymodeTestsController/<Run>d__25:MoveNext () (at ./Library/PackageCache/com.unity.test-framework@bd7f943e9647/UnityEngine.TestRunner/TestRunner/PlaymodeTestsController.cs:140)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: ./Library/PackageCache/com.coplaydev.unity-mcp@da7b9ae4aeeb/Editor/Helpers/McpLog.cs Line: 40)
+
+Unloading 184 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 2.011000 ms
+Loaded scene 'Assets/Vung1.unity'
+	Deserialize:            174.667 ms
+	Integration:            550.498 ms
+	Integration of assets:  9.685 ms
+	Thread Wait Time:       0.924 ms
+	Total Operation Time:   735.774 ms
+Cinemachine Vùng 2 đã Follow Player!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CinemachineTargetSetup:Start () (at Assets/Script/World/Camera/CinemachineTargetSetup.cs:42)
+
+(Filename: Assets/Script/World/Camera/CinemachineTargetSetup.cs Line: 42)
+
+Cinemachine Vùng 2 đã Follow Player!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CinemachineTargetSetup:Start () (at Assets/Script/World/Camera/CinemachineTargetSetup.cs:42)
+
+(Filename: Assets/Script/World/Camera/CinemachineTargetSetup.cs Line: 42)
+
+Cinemachine Vùng 2 đã Follow Player!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CinemachineTargetSetup:Start () (at Assets/Script/World/Camera/CinemachineTargetSetup.cs:42)
+
+(Filename: Assets/Script/World/Camera/CinemachineTargetSetup.cs Line: 42)
+
+Item: Beetroot
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ItemPriceTest:Start () (at Assets/Script/Tests/ItemPriceTest.cs:19)
+
+(Filename: Assets/Script/Tests/ItemPriceTest.cs Line: 19)
+
+Giá mua: 600 Xu
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ItemPriceTest:Start () (at Assets/Script/Tests/ItemPriceTest.cs:23)
+
+(Filename: Assets/Script/Tests/ItemPriceTest.cs Line: 23)
+
+Giá bán: 700 Xu
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ItemPriceTest:Start () (at Assets/Script/Tests/ItemPriceTest.cs:27)
+
+(Filename: Assets/Script/Tests/ItemPriceTest.cs Line: 27)
+
+Đã cuốc đất tại (-11, -7, 0)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FarmSoilManager:TryHoe (UnityEngine.Vector3Int) (at Assets/Script/Farming/FarmSoilManager.cs:94)
+FarmStartingCrops:Start () (at Assets/Script/Farming/FarmStartingCrops.cs:27)
+
+(Filename: Assets/Script/Farming/FarmSoilManager.cs Line: 94)
+
+Đã trồng Cà rốt tại (-11, -7, 0)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FarmCropManager:TryPlant (UnityEngine.Vector3Int,CropData) (at Assets/Script/Farming/FarmCropManager.cs:120)
+FarmStartingCrops:Start () (at Assets/Script/Farming/FarmStartingCrops.cs:28)
+
+(Filename: Assets/Script/Farming/FarmCropManager.cs Line: 120)
+
+Đã cuốc đất tại (-11, -6, 0)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FarmSoilManager:TryHoe (UnityEngine.Vector3Int) (at Assets/Script/Farming/FarmSoilManager.cs:94)
+FarmStartingCrops:Start () (at Assets/Script/Farming/FarmStartingCrops.cs:27)
+
+(Filename: Assets/Script/Farming/FarmSoilManager.cs Line: 94)
+
+Đã trồng Cà rốt tại (-11, -6, 0)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FarmCropManager:TryPlant (UnityEngine.Vector3Int,CropData) (at Assets/Script/Farming/FarmCropManager.cs:120)
+FarmStartingCrops:Start () (at Assets/Script/Farming/FarmStartingCrops.cs:28)
+
+(Filename: Assets/Script/Farming/FarmCropManager.cs Line: 120)
+
+Đã cuốc đất tại (-9, -7, 0)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FarmSoilManager:TryHoe (UnityEngine.Vector3Int) (at Assets/Script/Farming/FarmSoilManager.cs:94)
+FarmStartingCrops:Start () (at Assets/Script/Farming/FarmStartingCrops.cs:27)
+
+(Filename: Assets/Script/Farming/FarmSoilManager.cs Line: 94)
+
+Đã trồng Cà rốt tại (-9, -7, 0)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FarmCropManager:TryPlant (UnityEngine.Vector3Int,CropData) (at Assets/Script/Farming/FarmCropManager.cs:120)
+FarmStartingCrops:Start () (at Assets/Script/Farming/FarmStartingCrops.cs:28)
+
+(Filename: Assets/Script/Farming/FarmCropManager.cs Line: 120)
+
+Đã cuốc đất tại (-9, -6, 0)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FarmSoilManager:TryHoe (UnityEngine.Vector3Int) (at Assets/Script/Farming/FarmSoilManager.cs:94)
+FarmStartingCrops:Start () (at Assets/Script/Farming/FarmStartingCrops.cs:27)
+
+(Filename: Assets/Script/Farming/FarmSoilManager.cs Line: 94)
+
+Đã trồng Cà rốt tại (-9, -6, 0)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FarmCropManager:TryPlant (UnityEngine.Vector3Int,CropData) (at Assets/Script/Farming/FarmCropManager.cs:120)
+FarmStartingCrops:Start () (at Assets/Script/Farming/FarmStartingCrops.cs:28)
+
+(Filename: Assets/Script/Farming/FarmCropManager.cs Line: 120)
+
+Đã cuốc đất tại (-7, -7, 0)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FarmSoilManager:TryHoe (UnityEngine.Vector3Int) (at Assets/Script/Farming/FarmSoilManager.cs:94)
+FarmStartingCrops:Start () (at Assets/Script/Farming/FarmStartingCrops.cs:27)
+
+(Filename: Assets/Script/Farming/FarmSoilManager.cs Line: 94)
+
+Đã trồng Cà rốt tại (-7, -7, 0)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FarmCropManager:TryPlant (UnityEngine.Vector3Int,CropData) (at Assets/Script/Farming/FarmCropManager.cs:120)
+FarmStartingCrops:Start () (at Assets/Script/Farming/FarmStartingCrops.cs:28)
+
+(Filename: Assets/Script/Farming/FarmCropManager.cs Line: 120)
+
+Đã cuốc đất tại (-7, -6, 0)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FarmSoilManager:TryHoe (UnityEngine.Vector3Int) (at Assets/Script/Farming/FarmSoilManager.cs:94)
+FarmStartingCrops:Start () (at Assets/Script/Farming/FarmStartingCrops.cs:27)
+
+(Filename: Assets/Script/Farming/FarmSoilManager.cs Line: 94)
+
+Đã trồng Cà rốt tại (-7, -6, 0)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FarmCropManager:TryPlant (UnityEngine.Vector3Int,CropData) (at Assets/Script/Farming/FarmCropManager.cs:120)
+FarmStartingCrops:Start () (at Assets/Script/Farming/FarmStartingCrops.cs:28)
+
+(Filename: Assets/Script/Farming/FarmCropManager.cs Line: 120)
+
+Unloading 557 unused Assets / (88.1 KB). Loaded Objects now: 16062.
+Memory consumption went from 218.2 MB to 218.1 MB.
+Total: 19.844100 ms (FindLiveObjects: 0.910500 ms CreateObjectMapping: 0.315200 ms MarkObjects: 17.958300 ms  DeleteObjects: 0.659300 ms)
+
+Unloading 5 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 9.080200 ms
+Loaded scene 'Assets/Vung1.unity'
+	Deserialize:            104.805 ms
+	Integration:            279.086 ms
+	Integration of assets:  0.246 ms
+	Thread Wait Time:       0.509 ms
+	Total Operation Time:   384.646 ms
+Cinemachine Vùng 2 đã Follow Player!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CinemachineTargetSetup:Start () (at Assets/Script/World/Camera/CinemachineTargetSetup.cs:42)
+
+(Filename: Assets/Script/World/Camera/CinemachineTargetSetup.cs Line: 42)
+
+Cinemachine Vùng 2 đã Follow Player!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CinemachineTargetSetup:Start () (at Assets/Script/World/Camera/CinemachineTargetSetup.cs:42)
+
+(Filename: Assets/Script/World/Camera/CinemachineTargetSetup.cs Line: 42)
+
+Cinemachine Vùng 2 đã Follow Player!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CinemachineTargetSetup:Start () (at Assets/Script/World/Camera/CinemachineTargetSetup.cs:42)
+
+(Filename: Assets/Script/World/Camera/CinemachineTargetSetup.cs Line: 42)
+
+Item: Beetroot
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ItemPriceTest:Start () (at Assets/Script/Tests/ItemPriceTest.cs:19)
+
+(Filename: Assets/Script/Tests/ItemPriceTest.cs Line: 19)
+
+Giá mua: 600 Xu
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ItemPriceTest:Start () (at Assets/Script/Tests/ItemPriceTest.cs:23)
+
+(Filename: Assets/Script/Tests/ItemPriceTest.cs Line: 23)
+
+Giá bán: 700 Xu
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ItemPriceTest:Start () (at Assets/Script/Tests/ItemPriceTest.cs:27)
+
+(Filename: Assets/Script/Tests/ItemPriceTest.cs Line: 27)
+
+Đã cuốc đất tại (-11, -7, 0)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FarmSoilManager:TryHoe (UnityEngine.Vector3Int) (at Assets/Script/Farming/FarmSoilManager.cs:94)
+FarmStartingCrops:Start () (at Assets/Script/Farming/FarmStartingCrops.cs:27)
+
+(Filename: Assets/Script/Farming/FarmSoilManager.cs Line: 94)
+
+Đã trồng Cà rốt tại (-11, -7, 0)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FarmCropManager:TryPlant (UnityEngine.Vector3Int,CropData) (at Assets/Script/Farming/FarmCropManager.cs:120)
+FarmStartingCrops:Start () (at Assets/Script/Farming/FarmStartingCrops.cs:28)
+
+(Filename: Assets/Script/Farming/FarmCropManager.cs Line: 120)
+
+Đã cuốc đất tại (-11, -6, 0)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FarmSoilManager:TryHoe (UnityEngine.Vector3Int) (at Assets/Script/Farming/FarmSoilManager.cs:94)
+FarmStartingCrops:Start () (at Assets/Script/Farming/FarmStartingCrops.cs:27)
+
+(Filename: Assets/Script/Farming/FarmSoilManager.cs Line: 94)
+
+Đã trồng Cà rốt tại (-11, -6, 0)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FarmCropManager:TryPlant (UnityEngine.Vector3Int,CropData) (at Assets/Script/Farming/FarmCropManager.cs:120)
+FarmStartingCrops:Start () (at Assets/Script/Farming/FarmStartingCrops.cs:28)
+
+(Filename: Assets/Script/Farming/FarmCropManager.cs Line: 120)
+
+Đã cuốc đất tại (-9, -7, 0)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FarmSoilManager:TryHoe (UnityEngine.Vector3Int) (at Assets/Script/Farming/FarmSoilManager.cs:94)
+FarmStartingCrops:Start () (at Assets/Script/Farming/FarmStartingCrops.cs:27)
+
+(Filename: Assets/Script/Farming/FarmSoilManager.cs Line: 94)
+
+Đã trồng Cà rốt tại (-9, -7, 0)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FarmCropManager:TryPlant (UnityEngine.Vector3Int,CropData) (at Assets/Script/Farming/FarmCropManager.cs:120)
+FarmStartingCrops:Start () (at Assets/Script/Farming/FarmStartingCrops.cs:28)
+
+(Filename: Assets/Script/Farming/FarmCropManager.cs Line: 120)
+
+Đã cuốc đất tại (-9, -6, 0)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FarmSoilManager:TryHoe (UnityEngine.Vector3Int) (at Assets/Script/Farming/FarmSoilManager.cs:94)
+FarmStartingCrops:Start () (at Assets/Script/Farming/FarmStartingCrops.cs:27)
+
+(Filename: Assets/Script/Farming/FarmSoilManager.cs Line: 94)
+
+Đã trồng Cà rốt tại (-9, -6, 0)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FarmCropManager:TryPlant (UnityEngine.Vector3Int,CropData) (at Assets/Script/Farming/FarmCropManager.cs:120)
+FarmStartingCrops:Start () (at Assets/Script/Farming/FarmStartingCrops.cs:28)
+
+(Filename: Assets/Script/Farming/FarmCropManager.cs Line: 120)
+
+Đã cuốc đất tại (-7, -7, 0)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FarmSoilManager:TryHoe (UnityEngine.Vector3Int) (at Assets/Script/Farming/FarmSoilManager.cs:94)
+FarmStartingCrops:Start () (at Assets/Script/Farming/FarmStartingCrops.cs:27)
+
+(Filename: Assets/Script/Farming/FarmSoilManager.cs Line: 94)
+
+Đã trồng Cà rốt tại (-7, -7, 0)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FarmCropManager:TryPlant (UnityEngine.Vector3Int,CropData) (at Assets/Script/Farming/FarmCropManager.cs:120)
+FarmStartingCrops:Start () (at Assets/Script/Farming/FarmStartingCrops.cs:28)
+
+(Filename: Assets/Script/Farming/FarmCropManager.cs Line: 120)
+
+Đã cuốc đất tại (-7, -6, 0)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FarmSoilManager:TryHoe (UnityEngine.Vector3Int) (at Assets/Script/Farming/FarmSoilManager.cs:94)
+FarmStartingCrops:Start () (at Assets/Script/Farming/FarmStartingCrops.cs:27)
+
+(Filename: Assets/Script/Farming/FarmSoilManager.cs Line: 94)
+
+Đã trồng Cà rốt tại (-7, -6, 0)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FarmCropManager:TryPlant (UnityEngine.Vector3Int,CropData) (at Assets/Script/Farming/FarmCropManager.cs:120)
+FarmStartingCrops:Start () (at Assets/Script/Farming/FarmStartingCrops.cs:28)
+
+(Filename: Assets/Script/Farming/FarmCropManager.cs Line: 120)
+
+Unloading 58 unused Assets / (9.2 KB). Loaded Objects now: 16063.
+Memory consumption went from 217.4 MB to 217.4 MB.
+Total: 18.572200 ms (FindLiveObjects: 0.688200 ms CreateObjectMapping: 0.225500 ms MarkObjects: 17.560100 ms  DeleteObjects: 0.097700 ms)
+
+Unloading 127 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 4.975000 ms
+Loaded scene 'Assets/Vung2.unity'
+	Deserialize:            335.913 ms
+	Integration:            331.948 ms
+	Integration of assets:  17.978 ms
+	Thread Wait Time:       11.259 ms
+	Total Operation Time:   697.098 ms
+Cinemachine Vùng 2 đã Follow Player!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CinemachineTargetSetup:Start () (at Assets/Script/World/Camera/CinemachineTargetSetup.cs:42)
+
+(Filename: Assets/Script/World/Camera/CinemachineTargetSetup.cs Line: 42)
+
+Unloading 301 unused Assets / (27.9 MB). Loaded Objects now: 17936.
+Memory consumption went from 243.4 MB to 215.6 MB.
+Total: 22.156900 ms (FindLiveObjects: 0.771000 ms CreateObjectMapping: 0.296900 ms MarkObjects: 18.006400 ms  DeleteObjects: 3.081600 ms)
+
+Unloading 1 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 7.883600 ms
+Loaded scene 'Assets/Vung2.unity'
+	Deserialize:            308.584 ms
+	Integration:            320.341 ms
+	Integration of assets:  0.294 ms
+	Thread Wait Time:       0.300 ms
+	Total Operation Time:   629.519 ms
+Cinemachine Vùng 2 đã Follow Player!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CinemachineTargetSetup:Start () (at Assets/Script/World/Camera/CinemachineTargetSetup.cs:42)
+
+(Filename: Assets/Script/World/Camera/CinemachineTargetSetup.cs Line: 42)
+
+Unloading 1 unused Assets / (0.5 KB). Loaded Objects now: 17936.
+Memory consumption went from 213.1 MB to 213.1 MB.
+Total: 19.405500 ms (FindLiveObjects: 0.995400 ms CreateObjectMapping: 0.341200 ms MarkObjects: 18.020100 ms  DeleteObjects: 0.047700 ms)
+
+Unloading 86 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 7.372600 ms
+Loaded scene 'Assets/Vung1.unity'
+	Deserialize:            127.014 ms
+	Integration:            522.406 ms
+	Integration of assets:  4.809 ms
+	Thread Wait Time:       1.561 ms
+	Total Operation Time:   655.791 ms
+Cinemachine Vùng 2 đã Follow Player!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CinemachineTargetSetup:Start () (at Assets/Script/World/Camera/CinemachineTargetSetup.cs:42)
+
+(Filename: Assets/Script/World/Camera/CinemachineTargetSetup.cs Line: 42)
+
+Cinemachine Vùng 2 đã Follow Player!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CinemachineTargetSetup:Start () (at Assets/Script/World/Camera/CinemachineTargetSetup.cs:42)
+
+(Filename: Assets/Script/World/Camera/CinemachineTargetSetup.cs Line: 42)
+
+Cinemachine Vùng 2 đã Follow Player!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CinemachineTargetSetup:Start () (at Assets/Script/World/Camera/CinemachineTargetSetup.cs:42)
+
+(Filename: Assets/Script/World/Camera/CinemachineTargetSetup.cs Line: 42)
+
+Item: Beetroot
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ItemPriceTest:Start () (at Assets/Script/Tests/ItemPriceTest.cs:19)
+
+(Filename: Assets/Script/Tests/ItemPriceTest.cs Line: 19)
+
+Giá mua: 600 Xu
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ItemPriceTest:Start () (at Assets/Script/Tests/ItemPriceTest.cs:23)
+
+(Filename: Assets/Script/Tests/ItemPriceTest.cs Line: 23)
+
+Giá bán: 700 Xu
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ItemPriceTest:Start () (at Assets/Script/Tests/ItemPriceTest.cs:27)
+
+(Filename: Assets/Script/Tests/ItemPriceTest.cs Line: 27)
+
+Đã cuốc đất tại (-11, -7, 0)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FarmSoilManager:TryHoe (UnityEngine.Vector3Int) (at Assets/Script/Farming/FarmSoilManager.cs:94)
+FarmStartingCrops:Start () (at Assets/Script/Farming/FarmStartingCrops.cs:27)
+
+(Filename: Assets/Script/Farming/FarmSoilManager.cs Line: 94)
+
+Đã trồng Cà rốt tại (-11, -7, 0)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FarmCropManager:TryPlant (UnityEngine.Vector3Int,CropData) (at Assets/Script/Farming/FarmCropManager.cs:120)
+FarmStartingCrops:Start () (at Assets/Script/Farming/FarmStartingCrops.cs:28)
+
+(Filename: Assets/Script/Farming/FarmCropManager.cs Line: 120)
+
+Đã cuốc đất tại (-11, -6, 0)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FarmSoilManager:TryHoe (UnityEngine.Vector3Int) (at Assets/Script/Farming/FarmSoilManager.cs:94)
+FarmStartingCrops:Start () (at Assets/Script/Farming/FarmStartingCrops.cs:27)
+
+(Filename: Assets/Script/Farming/FarmSoilManager.cs Line: 94)
+
+Đã trồng Cà rốt tại (-11, -6, 0)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FarmCropManager:TryPlant (UnityEngine.Vector3Int,CropData) (at Assets/Script/Farming/FarmCropManager.cs:120)
+FarmStartingCrops:Start () (at Assets/Script/Farming/FarmStartingCrops.cs:28)
+
+(Filename: Assets/Script/Farming/FarmCropManager.cs Line: 120)
+
+Đã cuốc đất tại (-9, -7, 0)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FarmSoilManager:TryHoe (UnityEngine.Vector3Int) (at Assets/Script/Farming/FarmSoilManager.cs:94)
+FarmStartingCrops:Start () (at Assets/Script/Farming/FarmStartingCrops.cs:27)
+
+(Filename: Assets/Script/Farming/FarmSoilManager.cs Line: 94)
+
+Đã trồng Cà rốt tại (-9, -7, 0)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FarmCropManager:TryPlant (UnityEngine.Vector3Int,CropData) (at Assets/Script/Farming/FarmCropManager.cs:120)
+FarmStartingCrops:Start () (at Assets/Script/Farming/FarmStartingCrops.cs:28)
+
+(Filename: Assets/Script/Farming/FarmCropManager.cs Line: 120)
+
+Đã cuốc đất tại (-9, -6, 0)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FarmSoilManager:TryHoe (UnityEngine.Vector3Int) (at Assets/Script/Farming/FarmSoilManager.cs:94)
+FarmStartingCrops:Start () (at Assets/Script/Farming/FarmStartingCrops.cs:27)
+
+(Filename: Assets/Script/Farming/FarmSoilManager.cs Line: 94)
+
+Đã trồng Cà rốt tại (-9, -6, 0)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FarmCropManager:TryPlant (UnityEngine.Vector3Int,CropData) (at Assets/Script/Farming/FarmCropManager.cs:120)
+FarmStartingCrops:Start () (at Assets/Script/Farming/FarmStartingCrops.cs:28)
+
+(Filename: Assets/Script/Farming/FarmCropManager.cs Line: 120)
+
+Đã cuốc đất tại (-7, -7, 0)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FarmSoilManager:TryHoe (UnityEngine.Vector3Int) (at Assets/Script/Farming/FarmSoilManager.cs:94)
+FarmStartingCrops:Start () (at Assets/Script/Farming/FarmStartingCrops.cs:27)
+
+(Filename: Assets/Script/Farming/FarmSoilManager.cs Line: 94)
+
+Đã trồng Cà rốt tại (-7, -7, 0)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FarmCropManager:TryPlant (UnityEngine.Vector3Int,CropData) (at Assets/Script/Farming/FarmCropManager.cs:120)
+FarmStartingCrops:Start () (at Assets/Script/Farming/FarmStartingCrops.cs:28)
+
+(Filename: Assets/Script/Farming/FarmCropManager.cs Line: 120)
+
+Đã cuốc đất tại (-7, -6, 0)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FarmSoilManager:TryHoe (UnityEngine.Vector3Int) (at Assets/Script/Farming/FarmSoilManager.cs:94)
+FarmStartingCrops:Start () (at Assets/Script/Farming/FarmStartingCrops.cs:27)
+
+(Filename: Assets/Script/Farming/FarmSoilManager.cs Line: 94)
+
+Đã trồng Cà rốt tại (-7, -6, 0)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FarmCropManager:TryPlant (UnityEngine.Vector3Int,CropData) (at Assets/Script/Farming/FarmCropManager.cs:120)
+FarmStartingCrops:Start () (at Assets/Script/Farming/FarmStartingCrops.cs:28)
+
+(Filename: Assets/Script/Farming/FarmCropManager.cs Line: 120)
+
+Unloading 304 unused Assets / (2.6 MB). Loaded Objects now: 16063.
+Memory consumption went from 233.7 MB to 231.1 MB.
+Total: 19.779800 ms (FindLiveObjects: 0.808100 ms CreateObjectMapping: 0.305600 ms MarkObjects: 18.061800 ms  DeleteObjects: 0.603400 ms)
+
+<b><color=#2EA3FF>MCP-FOR-UNITY</color></b>: [TestRunnerNoThrottle] Restored Interaction Mode after test run.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MCPForUnity.Editor.Helpers.McpLog:Info (string,bool) (at ./Library/PackageCache/com.coplaydev.unity-mcp@da7b9ae4aeeb/Editor/Helpers/McpLog.cs:40)
+MCPForUnity.Editor.Services.TestRunnerNoThrottle:RestoreThrottling () (at ./Library/PackageCache/com.coplaydev.unity-mcp@da7b9ae4aeeb/Editor/Services/TestRunnerNoThrottle.cs:114)
+MCPForUnity.Editor.Services.TestRunnerNoThrottle/TestCallbacks:RunFinished (UnityEditor.TestTools.TestRunner.Api.ITestResultAdaptor) (at ./Library/PackageCache/com.coplaydev.unity-mcp@da7b9ae4aeeb/Editor/Services/TestRunnerNoThrottle.cs:143)
+UnityEditor.TestTools.TestRunner.Api.CallbacksDelegator/<>c__DisplayClass9_0:<RunFinished>b__0 (UnityEditor.TestTools.TestRunner.Api.ICallbacks) (at ./Library/PackageCache/com.unity.test-framework@bd7f943e9647/UnityEditor.TestRunner/Api/CallbacksDelegator.cs:55)
+UnityEditor.TestTools.TestRunner.Api.CallbacksDelegator:TryInvokeAllCallbacks (System.Action`1<UnityEditor.TestTools.TestRunner.Api.ICallbacks>) (at ./Library/PackageCache/com.unity.test-framework@bd7f943e9647/UnityEditor.TestRunner/Api/CallbacksDelegator.cs:135)
+UnityEditor.TestTools.TestRunner.Api.CallbacksDelegator:RunFinished (NUnit.Framework.Interfaces.ITestResult) (at ./Library/PackageCache/com.unity.test-framework@bd7f943e9647/UnityEditor.TestRunner/Api/CallbacksDelegator.cs:55)
+UnityEngine.Events.InvokableCall`1<NUnit.Framework.Interfaces.ITestResult>:Invoke (NUnit.Framework.Interfaces.ITestResult)
+UnityEngine.Events.UnityEvent`1<NUnit.Framework.Interfaces.ITestResult>:Invoke (NUnit.Framework.Interfaces.ITestResult)
+UnityEngine.Events.InvokableCall`1<NUnit.Framework.Interfaces.ITestResult>:Invoke (NUnit.Framework.Interfaces.ITestResult)
+UnityEngine.Events.UnityEvent`1<NUnit.Framework.Interfaces.ITestResult>:Invoke (NUnit.Framework.Interfaces.ITestResult)
+UnityEngine.TestTools.TestRunner.PlaymodeTestsController/<TestRunnerCoroutine>d__24:MoveNext () (at ./Library/PackageCache/com.unity.test-framework@bd7f943e9647/UnityEngine.TestRunner/TestRunner/PlaymodeTestsController.cs:110)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: ./Library/PackageCache/com.coplaydev.unity-mcp@da7b9ae4aeeb/Editor/Helpers/McpLog.cs Line: 40)
+
+Saving results to: C:/Users/ADMIN/AppData/LocalLow/DefaultCompany/FarmGame\TestResults.xml
+Saving results to: D:/Game Nong Trai/FarmGame/Docs/Town/pixel-wildlife-results.xml
+Unloading 1 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            0.548 ms
+	Integration:            241.115 ms
+	Integration of assets:  0.020 ms
+	Thread Wait Time:       0.012 ms
+	Total Operation Time:   241.696 ms
+Unloading 487 unused Assets / (30.2 MB). Loaded Objects now: 8319.
+Memory consumption went from 213.8 MB to 183.6 MB.
+Total: 22.519100 ms (FindLiveObjects: 0.409700 ms CreateObjectMapping: 0.345100 ms MarkObjects: 17.986600 ms  DeleteObjects: 3.776600 ms)
+
+Executing IPostBuildCleanup for: Unity.PerformanceTesting.Editor.TestRunBuilder.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UnityEditor.TestTools.TestRunner.TestRun.Tasks.BuildActionTaskBase`1/<ExecuteMethods>d__8<UnityEngine.TestTools.IPostBuildCleanup>:MoveNext () (at ./Library/PackageCache/com.unity.test-framework@bd7f943e9647/UnityEditor.TestRunner/TestRun/Tasks/BuildActionTaskBase.cs:48)
+UnityEditor.TestTools.TestRunner.TestRun.Tasks.BuildActionTaskBase`1/<Execute>d__7<UnityEngine.TestTools.IPostBuildCleanup>:MoveNext () (at ./Library/PackageCache/com.unity.test-framework@bd7f943e9647/UnityEditor.TestRunner/TestRun/Tasks/BuildActionTaskBase.cs:34)
+UnityEditor.TestTools.TestRunner.TestRun.TestJobRunner:ExecuteStep () (at ./Library/PackageCache/com.unity.test-framework@bd7f943e9647/UnityEditor.TestRunner/TestRun/TestJobRunner.cs:173)
+UnityEditor.TestTools.TestRunner.TestRun.TestJobRunner:ExecuteCallback () (at ./Library/PackageCache/com.unity.test-framework@bd7f943e9647/UnityEditor.TestRunner/TestRun/TestJobRunner.cs:108)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+(Filename: ./Library/PackageCache/com.unity.test-framework@bd7f943e9647/UnityEditor.TestRunner/TestRun/Tasks/BuildActionTaskBase.cs Line: 48)
+
+Unloading 1 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 0 unused Assets / (2.2 KB). Loaded Objects now: 8321.
+Memory consumption went from 181.3 MB to 181.3 MB.
+Total: 17.705600 ms (FindLiveObjects: 0.253000 ms CreateObjectMapping: 0.168200 ms MarkObjects: 17.264400 ms  DeleteObjects: 0.018800 ms)
+
+Refreshing native plugins compatible for Editor in 2.74 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=d1ff9118055e9304783b185cfc8d5384): Total: 0.080 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+DisplayProgressbar: Undo
+Test run completed. Exiting with code 0 (Ok). Run completed.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UnityEditor.TestTools.TestRunner.CommandLineTest.Executer:ExitApplication (UnityEditor.TestTools.TestRunner.CommandLineTest.Executer/ReturnCodes,string) (at ./Library/PackageCache/com.unity.test-framework@bd7f943e9647/UnityEditor.TestRunner/CommandLineTest/Executer.cs:81)
+UnityEditor.TestTools.TestRunner.CommandLineTest.Executer:ExitIfRunIsCompleted () (at ./Library/PackageCache/com.unity.test-framework@bd7f943e9647/UnityEditor.TestRunner/CommandLineTest/Executer.cs:74)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+(Filename: ./Library/PackageCache/com.unity.test-framework@bd7f943e9647/UnityEditor.TestRunner/CommandLineTest/Executer.cs Line: 81)
+
+Pipeline Server stopped
+Clearing [FarmText] dynamic font asset data.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+TMPro.EditorEventCallbacks/<>c:<InitializeFontAssetResourceChangeCallBacks>b__0_0 () (at ./Library/PackageCache/com.unity.ugui@b996e7548785/Editor/TMP/TMP_EditorResourceManager.cs:36)
+UnityEditor.EditorApplication:Internal_EditorApplicationQuit ()
+UnityEditor.TestTools.TestRunner.CommandLineTest.Executer:ExitApplication (UnityEditor.TestTools.TestRunner.CommandLineTest.Executer/ReturnCodes,string) (at ./Library/PackageCache/com.unity.test-framework@bd7f943e9647/UnityEditor.TestRunner/CommandLineTest/Executer.cs:83)
+UnityEditor.TestTools.TestRunner.CommandLineTest.Executer:ExitIfRunIsCompleted () (at ./Library/PackageCache/com.unity.test-framework@bd7f943e9647/UnityEditor.TestRunner/CommandLineTest/Executer.cs:74)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+(Filename: ./Library/PackageCache/com.unity.ugui@b996e7548785/Editor/TMP/TMP_EditorResourceManager.cs Line: 36)
+
+Start importing ProjectSettings/ProjectSettings.asset using Guid(00000000000000004000000000000000) (LibraryAssetImporter) -> (artifact id: 'c3a3a67c3861b87f1d29b3b509eafaaf') in 0.0094083 seconds
+Start importing Assets/UI/FarmTheme/FarmText.asset using Guid(faa41ea2e0000fd43914eddabbf3f98e) (NativeFormatImporter) -> (artifact id: '6032db304621d54832a7f698de98fae7') in 0.0020326 seconds
+Refreshing native plugins compatible for Editor in 2.90 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=839396d5faced5340a2e6bdeb0b7c1c6): Total: 0.035 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input System polling thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-ADMIN-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-ADMIN channel disconnected successfully.
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+Checking for leaked weakptr:
+  Found no leaked weakptrs.
+[Package Manager] Server process was shutdown
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1793765146267,"processId":18292,"allocatedMemory":18821365,"memoryLabels":[{"Default":14409},{"Permanent":15236},{"NewDelete":69427},{"Thread":4237960},{"Manager":33981},{"VertexData":8},{"Geometry":816},{"Texture":296},{"Shader":79331},{"Material":24},{"GfxDevice":58048},{"Animation":392},{"Audio":2664},{"FreeType":8},{"FontEngine":736},{"Physics":1970},{"Physics2D":16},{"Serialization":528},{"Input":14984},{"JobScheduler":33024},{"TextLib":280},{"Mono":32},{"ScriptingNativeRuntime":155060},{"BaseObject":1620400},{"Resource":1336},{"Renderer":3000},{"Transform":4685},{"File":9791},{"WebCam":616},{"Culling":32},{"Terrain":11394},{"Wind":24},{"STL":40},{"String":13577},{"DynamicArray":123764},{"HashMap":83520},{"Utility":2660822},{"Curl":2559},{"PoolAlloc":2104},{"AI":80},{"TypeTree":17925},{"ScriptManager":512},{"RuntimeInitializeOnLoadManager":64},{"SpriteAtlas":112},{"GI":7792},{"Director":8240},{"CloudService":432},{"WebRequest":552},{"VR":47994},{"SceneManager":504},{"Video":208},{"LazyScriptCache":32},{"Camera":17},{"Secure":2377},{"SerializationCache":1576},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":336},{"Hierarchy":608},{"CoreStats":13112},{"Identifiers":6480},{"Gui":96},{"EditorUtility":130815},{"VersionControl":4},{"Undo":947},{"AssetDatabase":8931157},{"EditorGi":328},{"UnityConnect":29232},{"Upm":1896},{"AssetCompliance":64},{"DrivenProperties":72},{"LocalIPC":211},{"ProfilerEditor":9746},{"CoreBusinessMetrics":3222},{"Licensing":696},{"AssetReference":32},{"IPCStream":32}]}

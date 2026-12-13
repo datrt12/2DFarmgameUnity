@@ -1,0 +1,7 @@
+GameObjects: 1880
+Colliders: 1460
+Allocated bytes: 248941548
+Interior creation average ms: 1.31
+Interior creation maximum ms: 3.90
+Batch Editor FPS (120 frames): 2361.5
+Batch Editor measurement only; not a standalone target-hardware benchmark

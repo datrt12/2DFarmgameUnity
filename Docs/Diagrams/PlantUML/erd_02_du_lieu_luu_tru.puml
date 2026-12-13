@@ -1,0 +1,171 @@
+@startuml
+!include _style.iuml
+hide circle
+hide methods
+skinparam linetype polyline
+skinparam nodesep 34
+skinparam ranksep 46
+
+title BIỂU ĐỒ ERD — TẦNG DỮ LIỆU LƯU TRỮ BỀN VỮNG ĐA TỆP LƯU (MULTI-SLOT JSON)
+
+' Top row: metadata & profile/clock/skills/upgrade
+together {
+  entity "SaveSlotMetadata\n(metadata.json)" as Meta {
+    * **slotId** : string <<PK>>
+    --
+    saveVersion : int
+    playerName / farmName : string
+    day / month / year : int
+    season : SeasonType
+    money / dungeonDeepest : int
+    currentScenePath : string
+    totalPlayTimeSeconds : double
+  }
+
+  entity "CharacterAppearanceData" as Appear {
+    * **slotId** : string <<PK, FK>>
+    --
+    bodyId / skinColorId : string
+    hairStyleId / hairColorHex : string
+    shirtId / pantsColorHex : string
+    eyeColorHex / shoeColorId : string
+    hatId / accessoryId : string
+  }
+
+  entity "GameTimeState" as Time {
+    * **slotId** : string <<PK, FK>>
+    --
+    date : GameDate (Y/M/D)
+    hour / minute : int
+    totalMinutes : double
+    season : SeasonType
+  }
+
+  entity "SkillSystemSaveData\n& SkillProgressEntry" as Skill {
+    * **slotId** : string <<PK, FK>>
+    * **skillType** : SkillType (0..3) <<PK>>
+    --
+    level / currentExp / totalExp : int
+    level5Spec / level10Spec : int
+    totalFarmEarnings : long
+    cropsHarvested / fishCaught : int
+    oresMined / monstersDefeated : int
+  }
+}
+
+' Middle focal entity
+entity "DungeonSaveData\n(save.json + SHA-256 Envelope)" as Save {
+  * **slotId** : string <<PK, FK>>
+  --
+  version / seed : int
+  playerName / farmName : string
+  money / experience : int
+  health / maxHealth : int (100)
+  energy / maxEnergy : int (270)
+  selectedSlot : int (0..6)
+  waterCapacity / currentWater : int
+  deepest / currentFloor : int (1..100)
+  playerScenePath / playerPosition : string/Vec3
+  elevator : List<int>
+  weather : List<DayWeather>
+}
+
+' Lower row 1: Gameplay state tables
+together {
+  entity "SavedSlot\n(Inventory 20 ô)" as InvSlot {
+    * **slotId** : string <<PK, FK>>
+    * **slot** : int (0..19) <<PK>>
+    --
+    itemID : string <<FK>>
+    quantity : int
+  }
+
+  entity "FarmRecord" as Farm {
+    * **slotId** : string <<PK, FK>>
+    * **sceneID** : string <<PK>>
+    --
+    gameMinuteGrowth : bool
+    capturedMinute : double
+  }
+
+  entity "FarmhouseSaveData\n& ChestEntry" as House {
+    * **slotId** : string <<PK, FK>>
+    * **chestId** : string <<PK>>
+    --
+    playerInsideFarmhouse : bool
+    slots : List<SavedSlot> (20 ô)
+  }
+
+  entity "FarmAnimalsSaveData\n& FarmAnimalRecord" as Animal {
+    * **uid** : string <<PK>>
+    --
+    slotId : string <<FK>>
+    species : AnimalSpeciesId
+    nickname / ageDays : string/int
+    friendship : int (0..1000)
+    fedToday / pettedToday : bool
+    hasReadyProduct / isSheared : bool
+    troughHayCount / maxCap : int
+  }
+
+  entity "ToolUpgradeSaveData\n& ToolUpgradeJob" as Upgrade {
+    * **jobId** : string <<PK>>
+    --
+    slotId : string <<FK>>
+    toolType : UpgradeableToolType
+    fromTier / toTier : int
+    submittedDaySerial : int
+    completionDaySerial : int
+    status : ToolUpgradeStatus
+    trashCanTier : int
+  }
+
+  entity "FloorRecord\n& ChestRecord" as Floor {
+    * **slotId** : string <<PK, FK>>
+    * **floor** : int (1..100) <<PK>>
+    --
+    killed : List<int>
+    brokenRocks : List<Vector2Int>
+    drops : List<DropRecord>
+    suppliesClaimed : bool
+    chestClaimed / chestMoney : bool/int
+  }
+}
+
+' Lower row 2: Farm child tables
+together {
+  entity "SoilCellRecord" as Soil {
+    * **sceneID** : string <<PK, FK>>
+    * **cell** : Vector3Int <<PK>>
+    --
+    state : SoilState
+  }
+
+  entity "CropRecord" as CropRec {
+    * **sceneID** : string <<PK, FK>>
+    * **cell** : Vector3Int <<PK>>
+    --
+    seed : string <<FK>>
+    age / plantedAt : double
+    stage : int
+  }
+}
+
+' Top relationships (above Save)
+Meta ||--|| Save : "1-1 tóm tắt"
+Appear ||--|| Save : "1-1 ngoại hình"
+Time ||--|| Save : "1-1 đồng hồ"
+Skill }|--|| Save : "4 kỹ năng"
+
+' Bottom relationships (below Save)
+Save ||--o{ InvSlot : "túi đồ (0..20)"
+Save ||--o{ Farm : "khu canh tác"
+Save ||--o| House : "nhà & rương"
+Save ||--o{ Animal : "vật nuôi (0..12)"
+Save ||--o| Upgrade : "đơn rèn (0..1)"
+Save ||--o{ Floor : "tầng (1..100)"
+
+Farm ||--o{ Soil : "trạng thái đất"
+Farm ||--o{ CropRec : "cây đang trồng"
+
+@enduml

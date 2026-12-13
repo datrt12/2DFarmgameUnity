@@ -1,0 +1,17 @@
+Unity 6000.3.24f1 - Pixel day/night lighting validation
+PASS: 7/7 PlayMode tests, 0 failures.
+Render validation ran with the graphics device enabled at 1280 x 720.
+Source, scene, shader, material, prefab and tests match the tested copy by SHA256.
+
+EncountersAppearAutomaticallyOverTime: Passed
+GroundAvoidsWaterGapsAndSolidObstacles: Passed
+Vung1HasWorkingEncounters: Passed
+Vung2HasWorkingEncounters: Passed
+ActualMapRendersDayDuskAndNightWithoutTintingHud: Passed
+GpuMultiplyKeepsBlackPixelsSharpAndWindowLightsWarm: Passed
+PaletteIsNeutralByDayContinuousAtMidnightAndReadableAtNight: Passed
+
+Verified: noon identity, continuous transitions, black pixels stay black, hard pixel edges preserved, warm window light, HUD colors unchanged, old trading backdrop disabled, opening/closing the real trading window, scene unloading and wildlife regressions.
+Visual QA: 06:00, 12:00, 17:00, 19:00, 22:00 and recreated legacy 22:00 appearance.
+The UI test starts with a fresh UIManager, isolating it from retained UI references in preceding scene round-trip tests.
+Existing duplicate AudioListener warnings during scene transitions remain outside this lighting change.

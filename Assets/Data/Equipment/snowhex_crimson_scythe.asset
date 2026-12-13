@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 707c5d3807643ef448927b1966877d29, type: 3}
+  m_Name: snowhex_crimson_scythe
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  equipment: {fileID: 11400000, guid: 9bc614a39d9e0fb4880075954f2106b0, type: 2}
+  itemID: snowhex_crimson_scythe
+  itemName: Liem - Hong ngoc
+  icon: {fileID: 21300000, guid: 15d25f9c486bead438356d7ff574b16a, type: 3}
+  description: Cat co va thu hoach cay da chin; bo qua cay chua chin.
+  maxStack: 1
+  collectablePrefab: {fileID: 2391064714500044289, guid: c5d318f71af99f74183ad65196e9f8bd, type: 3}
+  itemCategory: 1
+  toolType: 9
+  buyPrice: 0
+  sellPrice: 0

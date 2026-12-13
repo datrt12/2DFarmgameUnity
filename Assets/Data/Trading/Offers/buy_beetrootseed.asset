@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f88bae5dbbee7db46a3c01dc988b41b5, type: 3}
+  m_Name: buy_beetrootseed
+  m_EditorClassIdentifier: Assembly-CSharp::TradeOffer
+  minimumDungeonFloor: 0
+  id: buy_beetrootseed
+  displayName: "Mua H\u1EA1t C\u1EE7 d\u1EC1n"
+  description: "Tr\u1ED3ng v\xE0o m\xF9a: Thu (ho\u1EB7c quanh n\u0103m trong Nh\xE0
+    k\xEDnh). Ch\xEDn sau 6 ng\xE0y t\u01B0\u1EDBi n\u01B0\u1EDBc."
+  active: 1
+  inputs: []
+  outputs:
+  - item: {fileID: 11400000, guid: b27c93be74044814e8fe83ad48519972, type: 2}
+    quantity: 1
+  moneyCost: 35
+  moneyReward: 0
+  useLimit: 0

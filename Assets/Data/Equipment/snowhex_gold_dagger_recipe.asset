@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f88bae5dbbee7db46a3c01dc988b41b5, type: 3}
+  m_Name: snowhex_gold_dagger_recipe
+  m_EditorClassIdentifier: Assembly-CSharp::TradeOffer
+  minimumDungeonFloor: 21
+  id: snowhex_gold_dagger_recipe
+  displayName: Nang cap Dao gam - Vang
+  description: 'Bac -> Vang
+
+    Hieu qua: 9 -> 14
+
+    The luc: 3 -> 3
+
+    Thoi
+    gian: 0.27s -> 0.26s
+
+    Tam: 0.9 -> 1.0'
+  active: 1
+  inputs:
+  - item: {fileID: 11400000, guid: b374f3b419d9bc24ea2176bdc9b5393d, type: 2}
+    quantity: 1
+  - item: {fileID: 11400000, guid: 6a1c3c5f6e86c4f448df0e036949f96e, type: 2}
+    quantity: 10
+  - item: {fileID: 11400000, guid: eb648f7c1bc77184e978c230f622d285, type: 2}
+    quantity: 2
+  outputs:
+  - item: {fileID: 11400000, guid: 6f0f83db4546b6a4d959f79bbd54c6d0, type: 2}
+    quantity: 1
+  moneyCost: 2200
+  moneyReward: 0
+  useLimit: 0

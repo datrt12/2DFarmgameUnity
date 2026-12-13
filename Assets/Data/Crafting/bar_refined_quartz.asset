@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 707c5d3807643ef448927b1966877d29, type: 3}
+  m_Name: bar_refined_quartz
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  equipment: {fileID: 0}
+  itemID: bar_refined_quartz
+  itemName: "Th\u1EA1ch anh tinh luy\u1EC7n"
+  icon: {fileID: 21300000, guid: a42379758b5571e43abadf9a008a927d, type: 3}
+  description: "Th\u1EA1ch anh \u0111\u01B0\u1EE3c nung trong l\xF2 r\xE8n th\xE0nh
+    th\u1ECFi trong su\u1ED1t c\xF3 gi\xE1 tr\u1ECB cao."
+  maxStack: 99
+  collectablePrefab: {fileID: 0}
+  itemCategory: 0
+  toolType: 0
+  buyPrice: 240
+  sellPrice: 120
+  cannotSell: 0
+  isQuestItem: 0
+  isUnique: 0
+  shopGroup: 7
+  isEdible: 0
+  restoreHealth: 0
+  restoreEnergy: 0

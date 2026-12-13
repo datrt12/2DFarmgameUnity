@@ -1,0 +1,38 @@
+Persistent HUD instantiated
+Former clock shortcut hidden without disabling calendar
+Exactly one active HUD
+Seven hotbar slots share existing inventory
+Seventh slot selection
+Selection preserves every stack reference
+Guide blocks gameplay
+Guide category 1
+Guide category 2
+Guide category 3
+Guide category 4
+Guide category 5
+Map replaces guide
+Real minimap render texture
+Existing inventory opens
+EXP level and animated fill update
+HUD follows simulated game clock
+Spawned collectable registers indicator
+Collectable can still be picked up
+Pickup destroys indicator with item
+Atomic save succeeds with EXP and seventh selection
+Save roundtrip retains EXP and seventh selection
+Hotbar inside actual 1920x1080
+Hotbar inside actual 1600x900
+Hotbar inside actual 1366x768
+Hotbar inside actual 1280x720
+Real G key opens guide
+Real ESC closes top window
+Real M key opens map
+Real TAB key opens original inventory
+Real number 7 selects final quick slot
+Vung2 travel keeps HUD and all inventory data
+No duplicate HUD in Vung2
+Dungeon minimap updates current scene
+Dungeon travel preserves all inventory data
+Return to farm has exactly one HUD
+
+PASS: 36 checks

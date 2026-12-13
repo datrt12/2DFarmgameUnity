@@ -1,0 +1,672 @@
+fileFormatVersion: 2
+guid: f0b33267ebfcd2c43bc09db41f9c4464
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3858620033867692819
+    second: Abigail._0
+  - first:
+      213: 6114632164750555521
+    second: Abigail._1
+  - first:
+      213: -3977226490768007503
+    second: Abigail._2
+  - first:
+      213: -4574540806330457377
+    second: Abigail._3
+  - first:
+      213: 7660392164454636388
+    second: Abigail._4
+  - first:
+      213: 2763660802454497001
+    second: Abigail._5
+  - first:
+      213: -290072741046597873
+    second: Abigail._6
+  - first:
+      213: -9145362187382384143
+    second: Abigail._7
+  - first:
+      213: 8294593765521151355
+    second: Abigail._8
+  - first:
+      213: -2658969803219415272
+    second: Abigail._9
+  - first:
+      213: -6836724305631939782
+    second: Abigail._10
+  - first:
+      213: -7263147776431056450
+    second: Abigail._11
+  - first:
+      213: -2427492783692141132
+    second: Abigail._12
+  - first:
+      213: -1258291630505464358
+    second: Abigail._13
+  - first:
+      213: -1691457921405494032
+    second: Abigail._14
+  - first:
+      213: 8773119585137476233
+    second: Abigail._15
+  - first:
+      213: 4435340701435708664
+    second: Abigail._16
+  - first:
+      213: 5030043993153691857
+    second: Abigail._17
+  - first:
+      213: 5898197140518108884
+    second: Abigail._18
+  - first:
+      213: 6827367361122370485
+    second: Abigail._19
+  - first:
+      213: 422396007579607023
+    second: Abigail._20
+  - first:
+      213: -7610569021062352492
+    second: Abigail._21
+  - first:
+      213: 2830792760519801550
+    second: Abigail._22
+  - first:
+      213: -794562881328142458
+    second: Abigail._23
+  - first:
+      213: -3224111350541779863
+    second: Abigail._24
+  - first:
+      213: -6868258781733814097
+    second: Abigail._25
+  - first:
+      213: -8742705816919277107
+    second: Abigail._26
+  - first:
+      213: 8093865384136082407
+    second: Abigail._27
+  - first:
+      213: 571335023470141227
+    second: Abigail._28
+  - first:
+      213: -1056681282394965005
+    second: Abigail._29
+  - first:
+      213: 2633508596045701204
+    second: Abigail._30
+  - first:
+      213: -7685593737664507936
+    second: Abigail._31
+  - first:
+      213: -5950586727948020
+    second: Abigail._32
+  - first:
+      213: 105330275016658781
+    second: Abigail._33
+  - first:
+      213: 1839386236482527002
+    second: Abigail._34
+  - first:
+      213: -7980831744265850162
+    second: Abigail._35
+  - first:
+      213: -8137950775500313178
+    second: Abigail._36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Abigail_Down_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 716140c21d28aa7498fccbb25337b7ad
+      internalID: -705677323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Abigail_Down_1
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 384
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6cc69640bc590c4092268969d214cc5
+      internalID: -1036956114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Abigail_Down_2
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 384
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1463d9d10cfb8b34fa793e275365a321
+      internalID: -1188992001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Abigail_Down_3
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 384
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36df169ea09ddbd4cb1671607607ee23
+      internalID: -1016535113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Abigail_Right_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 352
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5ec21e8fae1d0246993b3557de9dec7
+      internalID: 929691435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Abigail_Right_1
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 352
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccc1a667c7e770149a6837cffdd30d7c
+      internalID: 206784754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Abigail_Right_2
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 352
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef9f39c69ff90744d84a63f78e03229b
+      internalID: 1150440518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Abigail_Right_3
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 352
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e2e425da0af85f45b309dfc8c6fee82
+      internalID: 1702333028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Abigail_Up_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 320
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ecaedfd46a3dd004aa4fde4735ff3c2c
+      internalID: 1374458950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Abigail_Up_1
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 320
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c652feeb574185e40a8669a2f163f826
+      internalID: -1581786833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Abigail_Up_2
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 320
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e563e837048f3c48af48ee20cbc9e71
+      internalID: -1631595144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Abigail_Up_3
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 320
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22e83e6b8aadc93408490d72e0b6f8d4
+      internalID: -1517369396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Abigail_Left_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 288
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57f8fd647eaf82a4f9e6287186288a66
+      internalID: -1032472231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Abigail_Left_1
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 288
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62fdccfa3e99d90438a122a83489e9bd
+      internalID: -1283933790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Abigail_Left_2
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 288
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8d5d5ccaa2c3cd43b6d6cd0be09042e
+      internalID: -48497594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Abigail_Left_3
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 288
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3a7c301f26411143ac813ddf16d4ee5
+      internalID: -2073786112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 3bbd67a9fd7c5ac4f80e5b1a995eaf98
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Abigail._0: -3858620033867692819
+      Abigail._1: 6114632164750555521
+      Abigail._10: -6836724305631939782
+      Abigail._11: -7263147776431056450
+      Abigail._12: -2427492783692141132
+      Abigail._13: -1258291630505464358
+      Abigail._14: -1691457921405494032
+      Abigail._15: 8773119585137476233
+      Abigail._16: 4435340701435708664
+      Abigail._17: 5030043993153691857
+      Abigail._18: 5898197140518108884
+      Abigail._19: 6827367361122370485
+      Abigail._2: -3977226490768007503
+      Abigail._20: 422396007579607023
+      Abigail._21: -7610569021062352492
+      Abigail._22: 2830792760519801550
+      Abigail._23: -794562881328142458
+      Abigail._24: -3224111350541779863
+      Abigail._25: -6868258781733814097
+      Abigail._26: -8742705816919277107
+      Abigail._27: 8093865384136082407
+      Abigail._28: 571335023470141227
+      Abigail._29: -1056681282394965005
+      Abigail._3: -4574540806330457377
+      Abigail._30: 2633508596045701204
+      Abigail._31: -7685593737664507936
+      Abigail._32: -5950586727948020
+      Abigail._33: 105330275016658781
+      Abigail._34: 1839386236482527002
+      Abigail._35: -7980831744265850162
+      Abigail._36: -8137950775500313178
+      Abigail._4: 7660392164454636388
+      Abigail._5: 2763660802454497001
+      Abigail._6: -290072741046597873
+      Abigail._7: -9145362187382384143
+      Abigail._8: 8294593765521151355
+      Abigail._9: -2658969803219415272
+      Abigail_Down_0: -705677323
+      Abigail_Down_1: -1036956114
+      Abigail_Down_2: -1188992001
+      Abigail_Down_3: -1016535113
+      Abigail_Left_0: -1032472231
+      Abigail_Left_1: -1283933790
+      Abigail_Left_2: -48497594
+      Abigail_Left_3: -2073786112
+      Abigail_Right_0: 929691435
+      Abigail_Right_1: 206784754
+      Abigail_Right_2: 1150440518
+      Abigail_Right_3: 1702333028
+      Abigail_Up_0: 1374458950
+      Abigail_Up_1: -1581786833
+      Abigail_Up_2: -1631595144
+      Abigail_Up_3: -1517369396
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

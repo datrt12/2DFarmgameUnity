@@ -1,0 +1,36 @@
+@startuml
+!include _style.iuml
+autonumber "<b>[00]</b> "
+
+title BIỂU ĐỒ TUẦN TỰ — QUY TRÌNH CÂU CÁ NHỊP ĐIỆU 4 LÀN PHÍM (4K MANIA)
+
+actor "Người chơi" as P
+participant "Điều khiển câu cá\n(PlayerFishingController)" as PFC
+participant "Dữ liệu cá & Nhạc\n(FishingDB / OsuParser)" as DB
+participant "Giao diện nhịp điệu\n(FishingMinigameUI)" as UI
+participant "Túi đồ & Kỹ năng\n(Inventory / Skill)" as Inv
+
+P -> PFC : Gồng lực và thả cần câu xuống mặt nước hợp lệ
+activate PFC
+PFC -> PFC : Quăng phao & chờ cá cắn câu
+PFC --> P : Phát tín hiệu cá cắn câu (âm thanh & biểu tượng)
+
+P -> PFC : Nhấn giật cần kịp thời
+PFC -> DB : Chọn loài cá theo mùa/giờ/thời tiết & nạp tệp nhạc (.osu)
+activate DB
+DB --> PFC : Trả về thông tin cá & danh sách nốt 4 làn phím
+deactivate DB
+
+PFC -> UI : Mở trò chơi nhỏ nhịp điệu 4 làn phím (D, F, J, K)
+activate UI
+P -> UI : Nhấn liên tiếp 4 phím khớp với nốt rơi theo nhạc
+UI -> UI : Chấm điểm chính xác & hoàn thành thanh tiến độ bắt cá
+UI --> PFC : Trả về kết quả bắt cá thành công
+deactivate UI
+
+PFC -> Inv : Thêm cá vào túi đồ & cộng EXP Kỹ năng Câu cá
+Inv --> PFC : Xác nhận cập nhật túi đồ & kỹ năng
+PFC --> P : Hiển thị bảng kết quả (tên cá, kích thước) & thu cần
+deactivate PFC
+
+@enduml

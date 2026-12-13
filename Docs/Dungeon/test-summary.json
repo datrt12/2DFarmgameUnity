@@ -1,0 +1,60 @@
+{
+  "unity": "6000.3.24f1",
+  "date": "2026-11-21",
+  "tests": [
+    {
+      "name": "EditMode",
+      "job_id": "212e365febc64185a9930b4bd7482ec2",
+      "status": "succeeded",
+      "total": 26,
+      "passed": 26,
+      "failed": 0,
+      "skipped": 0,
+      "durationSeconds": 3.4076659,
+      "resultState": "Passed"
+    },
+    {
+      "name": "Dungeon integration",
+      "job_id": "8b831e167139489fb8c7b91b0bcdbd1d",
+      "status": "succeeded",
+      "total": 1,
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "durationSeconds": 104.8728674,
+      "resultState": "Passed"
+    },
+    {
+      "name": "Fresh-session reload and UI",
+      "job_id": "3e9a6ef78a764a3e839ffc8f1760bfdd",
+      "status": "succeeded",
+      "total": 1,
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "durationSeconds": 1.2723495,
+      "resultState": "Passed"
+    },
+    {
+      "name": "Inventory and farming regression",
+      "job_id": "81a1f5e28e8f4fdfad6b5dc9265d1354",
+      "status": "succeeded",
+      "total": 8,
+      "passed": 8,
+      "failed": 0,
+      "skipped": 0,
+      "durationSeconds": 17.5929489,
+      "resultState": "Passed"
+    }
+  ],
+  "totalTests": 36,
+  "passed": 36,
+  "failed": 0,
+  "editChecks": 228,
+  "playIntegrationChecks": 286,
+  "generatedFloorsValidated": 3000,
+  "seedCount": 30,
+  "manualFullCampaign": false,
+  "standaloneWindowsBuildTested": false,
+  "midrangePC60FPSBenchmarked": false
+}

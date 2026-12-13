@@ -1,0 +1,84 @@
+﻿BÁO CÁO TÍCH HỢP HUD — FARMGAME
+Ngày triển khai: 21/11/2026
+
+KẾT QUẢ
+Đã tạo prefab Assets/Resources/PlayerHUD.prefab và tích hợp vào Assets/Vung1.unity. Khi Play: bảng nhân vật góc trái, Hotbar dọc 7 ô, minimap tròn góc phải, sách G góc dưới trái. Hotbar đáy đã được bố trí lại, không tạo kho vật phẩm độc lập.
+Inventory thực tế có 20 ô (không phải 12 như mô tả ban đầu); giữ nguyên sức chứa và mọi dữ liệu hiện có.
+
+SCRIPT MỚI
+Assets/Script/HUD/PlayerHUDController.cs
+Assets/Script/HUD/PlayerExperience.cs
+Assets/Script/HUD/WorldItemIndicator.cs
+Assets/Script/HUD/WorldItemIndicatorManager.cs
+Assets/Script/HUD/GuideContentData.cs
+Assets/Script/HUD/HUDSlotTooltip.cs
+Assets/Script/HUD/HUDWindowRoot.cs
+Assets/Editor/FarmHUDBuilder.cs
+Assets/Editor/HUDIntegrationChecks.cs
+
+SCRIPT ĐÃ SỬA TRONG TÁC VỤ NÀY
+Assets/Script/Inventory/UI/HotBarUI.cs — phím 7, lựa chọn 7 ô, không reset lựa chọn khi Start.
+Assets/Script/Inventory/UI/FarmInventoryPresentation.cs — liên kết nhấn ô thứ 7.
+Assets/Script/Inventory/UI/InventoryUI.cs — chặn mở túi khi sách/bản đồ đang mở.
+Assets/Script/Dungeon/DungeonPlayer.cs — khóa gameplay khi HUD modal mở, lưu/khôi phục lựa chọn 0–6, thông báo EXP sau Load.
+Assets/Script/Dungeon/DungeonSaveData.cs — thêm experience vào snapshot cũ, kiểm tra miền giá trị; save cũ mặc định 0.
+Assets/Script/Dungeon/DungeonHUD.cs — dịch bảng tầng khỏi thanh trái, cập nhật chú thích 1–7.
+Assets/Script/Player/PlayerFarmActions.cs — cộng EXP sau thao tác thành công (2 khi cuốc/gieo; 10 khi thu hoạch).
+Assets/Script/Items/Collectable.cs — đăng ký indicator theo vòng đời vật phẩm.
+Assets/Script/Items/DropItem.cs — chặn thả vật phẩm sau sách/bản đồ.
+Assets/Script/Dialogue/DialogueManager.cs — chặn hội thoại sau sách/bản đồ.
+Assets/Script/Trading/TradingUI.cs — chặn giao dịch chồng lên sách/bản đồ.
+Assets/Script/World/CalendarUI.cs — đồng bộ ưu tiên cửa sổ và ẩn nút đồng hồ cũ khi HUD mới hiện diện; giữ phím L.
+
+PREFAB, SCENE, ASSET
+Sửa Assets/Vung1.unity: tái sử dụng controller, slot, Inventory và panel cũ; thêm ô 7; Canvas Scaler 1920×1080; bố trí lại túi để giữ kích thước phù hợp.
+Tạo Assets/Resources/PlayerHUD.prefab: các RectTransform, TMP, Image, Mask, ScrollRect, Button và references chỉnh được trong Inspector.
+Tạo Assets/UI/FarmTheme/HUDCircle.png và HUDRing.png cùng metadata.
+Dùng Assets/UI/Book_JE2_BE2.png và arrow_chevron_down.png thật; import Sprite Single, Point, Uncompressed, không mipmap, 32 PPU. Sách giữ alpha gốc.
+Dùng WalnutFrame, ParchmentPanel, InsetPanel, FarmText và sprite nhân vật Visual/Body có sẵn.
+Không sửa prefab Player hoặc scene Vung2/Dungeon trong tác vụ này; runtime HUD tồn tại qua các scene.
+Có bản sao scene trước thay đổi tại Docs/HUD/Vung1.before-hud.unity.
+
+CHỨC NĂNG
+EXP/Level nằm trong snapshot Dungeon hiện có, không tạo file save người chơi thứ hai. Thanh fill làm mượt; thông báo lên cấp hiện ngắn trong vùng EXP. Tiến trình EXP cơ bản hiện nhận từ hành động nông trại; API PlayerExperience.Add mở rộng được cho nguồn thưởng khác.
+Ngày giờ dùng FarmGameTime và sự kiện StateChanged, không dùng đồng hồ máy tính.
+Minimap camera orthographic riêng không có AudioListener, render 384×384 theo nhịp 5 lần/giây; bám người chơi, loại UI khỏi culling. M mở bản đồ khu vực với góc nhìn rộng hơn.
+Sách G: 5 danh mục, ScrollRect, TMP tiếng Việt; G/M bật tắt, ESC đóng cửa sổ đang mở. Button sách, minimap và X có listener thực ở runtime.
+Chỉ báo: sprite yêu cầu, màu vàng, rộng 0.28 world unit, nằm trên bounds sprite món đồ, bob theo pixel, tối đa 12 ở phạm vi 9 units, lọc các điểm chồng gần nhau. Indicator là con của collectable nên bị hủy cùng món đồ; hỗ trợ bật/tắt lại object. Không thay đổi kích thước sprite vật phẩm thế giới.
+
+LỖI PHÁT HIỆN VÀ KHẮC PHỤC
+CalendarUI tự bật nút Clock hotbar mỗi frame làm đồng hồ cũ đè minimap: sửa điều kiện hiển thị khi PlayerHUDController tồn tại, vẫn giữ lịch và chiếu sáng ngày đêm.
+Static Reset trùng callback Reset của Unity lúc thêm component: đổi tên các hàm reset static mới.
+Thông báo lên cấp đè số EXP: đưa thông báo ngắn vào vùng EXP và khôi phục số sau 2 giây.
+Các giới hạn chọn ô 0–5 trong load/save và click UI: mở đồng bộ đến 0–6.
+Kết nối điều khiển Windows không hoạt động; đã dùng Unity MCP cục bộ để author prefab, chạy Play Mode và lấy ảnh.
+
+KIỂM THỬ THỰC TẾ
+Unity 6000.3.24f1, Editor đang mở dự án này; đã biên dịch và chạy Play Mode.
+Docs/HUD/playmode-results.txt: PASS 36 kiểm tra tích hợp, gồm:
+- Một HUD, 7 ô dùng Inventory hiện có; chọn không nhân bản stack.
+- Sách đủ 5 mục, khóa gameplay, bản đồ thay thế sách, Inventory vẫn mở được.
+- EXP/Level/fill cập nhật; giờ mô phỏng cập nhật.
+- Collectable đăng ký indicator, nhặt thành công, hủy indicator cùng item.
+- Snapshot save/read giữ EXP và lựa chọn ô 7.
+- Game View thực 1920×1080, 1600×900, 1366×768, 1280×720; ô cuối Hotbar nằm trong màn hình; có ảnh từng kích thước.
+- Bơm sự kiện Input System thật cho G, ESC, M, TAB và số 7; các cửa sổ/lựa chọn phản hồi đúng.
+- Vung1 → Vung2 → Dungeon → Vung1: dữ liệu Inventory giữ nguyên, scene label/minimap đổi đúng, không duplicate HUD.
+Kiểm tra bổ sung sau chỉnh thông báo lên cấp: listener Button sách và minimap đều mở đúng cửa sổ; ReloadSavedGame thực trả true; capture cuối ở 1920×1080.
+Kiểm tra indicator bổ sung: renderer enabled=true, đúng asset Assets/UI/arrow_chevron_down.png, bounds mũi tên nằm hoàn toàn trên bounds vật phẩm, chiều rộng 0.28.
+Console kiểm tra cuối: 0 error, 0 warning.
+Toàn bộ thử nghiệm dùng Docs/HUD/test-save.json riêng; không dùng save cá nhân.
+
+GIỚI HẠN VÀ CHƯA XÁC MINH TOÀN DIỆN
+Chưa chạy hồi quy đầy đủ mọi NPC, mọi giao dịch mua/bán, mọi vũ khí/quái/tầng Dungeon và mọi tình huống bất tỉnh; giữ logic cũ và kiểm tra luồng chuyển scene/Inventory liên quan.
+Minimap thể hiện thế giới thật và marker người chơi; chưa có hệ icon riêng cho NPC/cổng/công trình, chưa có pan/zoom bản đồ bằng chuột hoặc fog of war.
+Chưa benchmark FPS hoặc stress test hàng nghìn vật phẩm. Không tạo pool riêng cho collectable; indicator tái sử dụng khi object được bật lại, số hiện đồng thời có giới hạn.
+Chưa có màn hình đổi phím của game. Hướng dẫn mô tả bộ phím hiện hành đã kiểm tra trong script, không phải hệ rebinding mới.
+Ảnh chân dung dùng sprite nhân vật hiện có, không có portrait vẽ riêng. Thanh HP/EP và các cửa sổ gameplay cũ được giữ hoạt động.
+Không tuyên bố toàn bộ gameplay đã được nghiệm thu; các bằng chứng phía trên chỉ bao phủ kiểm tra đã thực hiện.
+
+BẰNG CHỨNG
+final-1920.png — HUD cuối ở 1920×1080.
+hud-1920.png, hud-1600.png, hud-1366.png, hud-1280.png — bốn độ phân giải.
+guide.png, map.png, dungeon.png, indicator.png — các trạng thái chạy thật.
+playmode-results.txt — kết quả từng phép kiểm tra.

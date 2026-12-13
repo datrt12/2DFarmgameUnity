@@ -1,0 +1,140 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c96d744257d1890408f3bc273c913691, type: 3}
+  m_Name: BlacksmithMineralCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::FarmGame.NPCShop.ShopCatalogData
+  shopId: blacksmith_minerals_sandy
+  shopTitle: "Kho\xE1ng S\u1EA3n \u2014 C\xF4 g\xE1i b\xE1n than!"
+  npcDisplayName: "C\xF4 g\xE1i b\xE1n than!"
+  shopType: 1
+  npcPortrait: {fileID: 21300000, guid: d3d719e82444b5141a24df65396f9e2c, type: 3}
+  enforceOperatingHours: 0
+  openHour: 6
+  closeHour: 22
+  greetingLine: "L\xF2 than lu\xF4n \u0111\u1ECF l\u1EEDa! T\xF4i c\xF3 b\xE1n qu\u1EB7ng,
+    kho\xE1ng s\u1EA3n, th\u1ECFi kim lo\u1EA1i v\xE0 thu mua m\u1ECDi kho\xE1ng
+    s\u1EA3n b\u1EA1n \u0111\xE0o \u0111\u01B0\u1EE3c."
+  buySuccessLine: "Nguy\xEAn li\u1EC7u chu\u1EA9n l\xF2 r\xE8n \u0111\u1EA5y! Ch\xFAc
+    b\u1EA1n r\xE8n \u0111\u01B0\u1EE3c trang b\u1ECB \u01B0ng \xFD."
+  sellSuccessLine: "Qu\u1EB7ng r\u1EA5t t\u1ED1t! T\xF4i \u0111\xE3 tr\u1EA3 \u0111\u1EE7
+    v\xE0ng cho b\u1EA1n."
+  insufficientFundsLine: "B\u1EA1n ch\u01B0a \u0111\u1EE7 v\xE0ng \u0111\u1EC3 mua
+    kho\xE1ng s\u1EA3n n\xE0y."
+  inventoryFullLine: "T\xFAi \u0111\u1ED3 c\u1EE7a b\u1EA1n \u0111\xE3 \u0111\u1EA7y
+    r\u1ED3i!"
+  outOfSeasonLine: "H\u1EA1t gi\u1ED1ng n\xE0y kh\xF4ng ph\xF9 h\u1EE3p v\u1EDBi
+    m\xF9a hi\u1EC7n t\u1EA1i n\xEAn t\xF4i ch\u01B0a b\xE1n \u0111\u01B0\u1EE3c."
+  closedHoursLine: "C\u1EEDa h\xE0ng hi\u1EC7n \u0111\xE3 \u0111\xF3ng c\u1EEDa.
+    H\xE3y quay l\u1EA1i trong gi\u1EDD m\u1EDF c\u1EEDa nh\xE9!"
+  cannotSellLine: "T\xF4i l\xE0 th\u1EE3 r\xE8n \u2014 ch\u1EC9 thu mua qu\u1EB7ng,
+    kho\xE1ng s\u1EA3n v\xE0 th\u1ECFi kim lo\u1EA1i th\xF4i!"
+  highValueConfirmThreshold: 300
+  fallbackSellPrices:
+  - group: 3
+    defaultSellPrice: 35
+  - group: 8
+    defaultSellPrice: 40
+  - group: 9
+    defaultSellPrice: 30
+  - group: 1
+    defaultSellPrice: 10
+  - group: 2
+    defaultSellPrice: 250
+  - group: 4
+    defaultSellPrice: 5
+  - group: 6
+    defaultSellPrice: 20
+  - group: 5
+    defaultSellPrice: 25
+  - group: 7
+    defaultSellPrice: 60
+  - group: 11
+    defaultSellPrice: 15
+  products:
+  - item: {fileID: 11400000, guid: e02b72f5c72a3154984599c7e304ea9d, type: 2}
+    categoryOverride: 5
+    buyPriceOverride: 0
+    seasonRestricted: 0
+    allowedSeasons: 
+    active: 1
+  - item: {fileID: 11400000, guid: c7b6588f631843e4a8c8cb36ae4036b0, type: 2}
+    categoryOverride: 5
+    buyPriceOverride: 0
+    seasonRestricted: 0
+    allowedSeasons: 
+    active: 1
+  - item: {fileID: 11400000, guid: 261f7ea668b9400439aa26a52d46335a, type: 2}
+    categoryOverride: 6
+    buyPriceOverride: 0
+    seasonRestricted: 0
+    allowedSeasons: 
+    active: 1
+  - item: {fileID: 11400000, guid: 5b6fa66021e4844409da3672415a1323, type: 2}
+    categoryOverride: 6
+    buyPriceOverride: 0
+    seasonRestricted: 0
+    allowedSeasons: 
+    active: 1
+  - item: {fileID: 11400000, guid: ecac2ff118912de4bad8d4c360b25bc2, type: 2}
+    categoryOverride: 5
+    buyPriceOverride: 0
+    seasonRestricted: 0
+    allowedSeasons: 
+    active: 1
+  - item: {fileID: 11400000, guid: 6a1c3c5f6e86c4f448df0e036949f96e, type: 2}
+    categoryOverride: 6
+    buyPriceOverride: 0
+    seasonRestricted: 0
+    allowedSeasons: 
+    active: 1
+  - item: {fileID: 11400000, guid: a3603ac8df423754694c26a54a5ad55d, type: 2}
+    categoryOverride: 6
+    buyPriceOverride: 0
+    seasonRestricted: 0
+    allowedSeasons: 
+    active: 1
+  - item: {fileID: 11400000, guid: 320179d6c07f53941b4521d33ba4fe49, type: 2}
+    categoryOverride: 5
+    buyPriceOverride: 0
+    seasonRestricted: 0
+    allowedSeasons: 
+    active: 1
+  - item: {fileID: 11400000, guid: f9dae792434b82946839c0bf15bfbf0f, type: 2}
+    categoryOverride: 6
+    buyPriceOverride: 0
+    seasonRestricted: 0
+    allowedSeasons: 
+    active: 1
+  - item: {fileID: 11400000, guid: c6b8c48d2dc746a41a3c8f9dc3f0af96, type: 2}
+    categoryOverride: 7
+    buyPriceOverride: 0
+    seasonRestricted: 0
+    allowedSeasons: 
+    active: 1
+  - item: {fileID: 11400000, guid: 43c1a45bdee333b42b1a30972316dac8, type: 2}
+    categoryOverride: 7
+    buyPriceOverride: 0
+    seasonRestricted: 0
+    allowedSeasons: 
+    active: 1
+  - item: {fileID: 11400000, guid: 68bc8ca0522cdf144aff3263278b90f3, type: 2}
+    categoryOverride: 7
+    buyPriceOverride: 0
+    seasonRestricted: 0
+    allowedSeasons: 
+    active: 1
+  - item: {fileID: 11400000, guid: 5c4722eb28662684ab65c6d44d022bb2, type: 2}
+    categoryOverride: 7
+    buyPriceOverride: 0
+    seasonRestricted: 0
+    allowedSeasons: 
+    active: 1

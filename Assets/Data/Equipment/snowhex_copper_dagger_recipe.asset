@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f88bae5dbbee7db46a3c01dc988b41b5, type: 3}
+  m_Name: snowhex_copper_dagger_recipe
+  m_EditorClassIdentifier: Assembly-CSharp::TradeOffer
+  minimumDungeonFloor: 0
+  id: snowhex_copper_dagger_recipe
+  displayName: Nang cap Dao gam - Dong
+  description: 'Go -> Dong
+
+    Hieu qua: 3 -> 6
+
+    The luc: 2 -> 2
+
+    Thoi gian:
+    0.30s -> 0.29s
+
+    Tam: 0.9 -> 0.9'
+  active: 1
+  inputs:
+  - item: {fileID: 11400000, guid: 481ff9013ff46d341a2ca032df10a499, type: 2}
+    quantity: 1
+  - item: {fileID: 11400000, guid: 261f7ea668b9400439aa26a52d46335a, type: 2}
+    quantity: 6
+  - item: {fileID: 11400000, guid: eb648f7c1bc77184e978c230f622d285, type: 2}
+    quantity: 2
+  outputs:
+  - item: {fileID: 11400000, guid: 0cf2bf0a1d5d06542b77037138059eed, type: 2}
+    quantity: 1
+  moneyCost: 300
+  moneyReward: 0
+  useLimit: 0

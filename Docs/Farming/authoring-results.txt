@@ -1,0 +1,5 @@
+PASS
+Cocotas tool rects (8+64*i,8,48,46), source 256x64; 16 PPU.
+Soil: explicit 32px corner/edge samples from 256x256 reference layout, composed at native 16px tile scale.
+256 masks map to 47 normalized neighbor shapes for each moisture state.
+Player, clock, scene managers, water map allowlist, item catalog and crop assets configured.

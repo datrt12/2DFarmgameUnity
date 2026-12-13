@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 707c5d3807643ef448927b1966877d29, type: 3}
+  m_Name: fish_sunfish
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  equipment: {fileID: 0}
+  itemID: fish_sunfish
+  itemName: "C\xE1 th\xE1i d\u01B0\u01A1ng"
+  icon: {fileID: 21300000, guid: c4310cbf8e1ed6640a6eb376310120f0, type: 3}
+  description: "Lo\xE0i c\xE1 s\xF4ng r\u1EF1c r\u1EE1 s\u1EAFc v\xE0ng cam, \u01B0a
+    n\u1EAFng ban ng\xE0y."
+  maxStack: 99
+  collectablePrefab: {fileID: 0}
+  itemCategory: 0
+  toolType: 0
+  buyPrice: 70
+  sellPrice: 35
+  cannotSell: 0
+  isQuestItem: 0
+  isUnique: 0
+  shopGroup: 9

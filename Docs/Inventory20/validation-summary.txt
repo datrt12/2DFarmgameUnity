@@ -1,0 +1,29 @@
+Unity 6000.3.24f1 - Inventory 20 / drag / Q drops
+PASS: 18/18 PlayMode tests, 0 failures.
+Trading regression suite: 23 checks passed with expanded capacity.
+Scene, prefab and all changed implementation/test files match the tested copy by SHA256.
+
+EncountersAppearAutomaticallyOverTime: Passed
+GroundAvoidsWaterGapsAndSolidObstacles: Passed
+Vung1HasWorkingEncounters: Passed
+Vung2HasWorkingEncounters: Passed
+BirdTravelsLeftThenLandsFeedsAndTakesOff: Passed
+BirdTravelsRightThenLandsFeedsAndTakesOff: Passed
+BlockedLandingIsAbortedWithoutFeedingInsideAnObstacle: Passed
+NoSafeGroundMeansBirdFliesThroughInsteadOfLandingInWater: Passed
+ActualMapRendersDayDuskAndNightWithoutTintingHud: Passed
+GpuMultiplyKeepsBlackPixelsSharpAndWindowLightsWarm: Passed
+PaletteIsNeutralByDayContinuousAtMidnightAndReadableAtNight: Passed
+BagSelectionDropsCorrectItemAndFullInventoryDoesNotDestroyPickups: Passed
+InvalidDropIsAtomicAndPickupDelayWorksWhilePlayerStaysInsideTrigger: Passed
+KeyboardQDropsOneAndControlQDropsOnlyTheSelectedStack: Passed
+MoveSwapMergeAndInvalidMovesConserveStacks: Passed
+RealPointerDragMovesToLastSlotAndCancelsWithoutLoss: Passed
+TradingRegressionChecksUseTheExpandedCapacity: Passed
+TwentySlotsAreVisibleAndDefaultCapacityPreservesLegacyContents: Passed
+
+Visual QA: backpack-20.png rendered and inspected (5 x 4 slots, capacity, selection, details, instructions).
+Q/LeftCtrl+Q/RightCtrl+Q tested via real Keyboard states and DropItem.Update in their input frame.
+Pointer drag handlers tested against actual scene slots, including slot 20 and cancellation.
+Sleeping-player overlap pickup verified after grace time; failed pickup leaves world contents intact.
+Pre-upgrade scene and Player prefab backed up under Temp/Inventory20Before.

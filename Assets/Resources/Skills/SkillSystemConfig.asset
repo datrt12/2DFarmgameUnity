@@ -1,0 +1,318 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1b5acbb769c933c49b08c9021b1370ba, type: 3}
+  m_Name: SkillSystemConfig
+  m_EditorClassIdentifier: Assembly-CSharp::FarmGame.Skills.SkillSystemConfig
+  expPerLevel: 2800000064000000b400000018010000a401000058020000340300004c040000aa0500006c070000
+  highLevelTripleShare: 0.2
+  tripleUnlockLevel: 8
+  actionExpTable:
+  - source: 0
+    skill: 0
+    expAmount: 4
+  - source: 1
+    skill: 0
+    expAmount: 3
+  - source: 2
+    skill: 0
+    expAmount: 6
+  - source: 3
+    skill: 0
+    expAmount: 18
+  - source: 10
+    skill: 1
+    expAmount: 8
+  - source: 11
+    skill: 1
+    expAmount: 18
+  - source: 12
+    skill: 1
+    expAmount: 32
+  - source: 20
+    skill: 3
+    expAmount: 16
+  - source: 21
+    skill: 3
+    expAmount: 38
+  - source: 22
+    skill: 3
+    expAmount: 90
+  - source: 30
+    skill: 2
+    expAmount: 15
+  - source: 31
+    skill: 2
+    expAmount: 35
+  skills:
+  - skill: 0
+    nameKey: skill.farming
+    fallbackName: Farming
+    descKey: skill.farming_desc
+    fallbackDesc: Earn EXP by tilling soil, watering crops, planting seeds, and harvesting
+      mature produce.
+    isImplemented: 1
+    icon: {fileID: 21300000, guid: 6443dffb394b1c948ab256c19dfeb8f3, type: 3}
+    badgeIcon: {fileID: 21300000, guid: f15df637a82f53f45ad98944bca19068, type: 3}
+    passiveDropChances:
+    - 0
+    - 0
+    - 0.05
+    - 0.1
+    - 0.15
+    - 0.15
+    - 0.2
+    - 0.25
+    - 0.3
+    - 0.35
+    - 0.5
+    level5OptionA:
+      id: 101
+      skill: 0
+      milestoneLevel: 5
+      nameKey: spec.green_thumb
+      fallbackName: Green Thumb
+      descKey: spec.green_thumb_desc
+      fallbackDesc: Crops grow 10% faster.
+      effectType: 0
+      bonusValue: 0.1
+      icon: {fileID: 21300000, guid: e68ffe3da3ad6ac46918b0c477aeeb59, type: 3}
+    level5OptionB:
+      id: 102
+      skill: 0
+      milestoneLevel: 5
+      nameKey: spec.bountiful_harvest
+      fallbackName: Bountiful Harvest
+      descKey: spec.bountiful_harvest_desc
+      fallbackDesc: +10% bonus harvest chance (up to 50% cap).
+      effectType: 1
+      bonusValue: 0.1
+      icon: {fileID: 21300000, guid: 1d863549c2a6f6144824e666900f625e, type: 3}
+    level10OptionA:
+      id: 111
+      skill: 0
+      milestoneLevel: 10
+      nameKey: spec.master_cultivator
+      fallbackName: Master Cultivator
+      descKey: spec.master_cultivator_desc
+      fallbackDesc: Crops grow an additional 15% faster.
+      effectType: 0
+      bonusValue: 0.15
+      icon: {fileID: 21300000, guid: f5e4cafb3280ab04f9f7c073745593ef, type: 3}
+    level10OptionB:
+      id: 112
+      skill: 0
+      milestoneLevel: 10
+      nameKey: spec.golden_harvest
+      fallbackName: Golden Harvest
+      descKey: spec.golden_harvest_desc
+      fallbackDesc: +15% bonus harvest chance (up to 50% cap).
+      effectType: 1
+      bonusValue: 0.15
+      icon: {fileID: 21300000, guid: d654a8b2bc7d08643a3e6b2223c3d1e8, type: 3}
+  - skill: 1
+    nameKey: skill.mining
+    fallbackName: Mining
+    descKey: skill.mining_desc
+    fallbackDesc: Earn EXP by breaking rocks and extracting ores & rare minerals
+      in the mines.
+    isImplemented: 1
+    icon: {fileID: 21300000, guid: 89ff651d5baba3e43966aaf8734d2fb1, type: 3}
+    badgeIcon: {fileID: 21300000, guid: 9a30acd1fcb1eb740b15eb1f30abc295, type: 3}
+    passiveDropChances:
+    - 0
+    - 0
+    - 0.05
+    - 0.1
+    - 0.15
+    - 0.15
+    - 0.2
+    - 0.25
+    - 0.3
+    - 0.35
+    - 0.5
+    level5OptionA:
+      id: 201
+      skill: 1
+      milestoneLevel: 5
+      nameKey: spec.excavator
+      fallbackName: Excavator
+      descKey: spec.excavator_desc
+      fallbackDesc: +10% mining speed with pickaxes.
+      effectType: 2
+      bonusValue: 0.1
+      icon: {fileID: 21300000, guid: 4d9d8768d0e5a8940acd46b8872f61a1, type: 3}
+    level5OptionB:
+      id: 202
+      skill: 1
+      milestoneLevel: 5
+      nameKey: spec.prospector
+      fallbackName: Prospector
+      descKey: spec.prospector_desc
+      fallbackDesc: +10% bonus mineral drop chance (up to 50% cap).
+      effectType: 3
+      bonusValue: 0.1
+      icon: {fileID: 21300000, guid: 09139bb9b35057f44a9ad5dddc438d90, type: 3}
+    level10OptionA:
+      id: 211
+      skill: 1
+      milestoneLevel: 10
+      nameKey: spec.master_miner
+      fallbackName: Master Miner
+      descKey: spec.master_miner_desc
+      fallbackDesc: +15% additional mining speed.
+      effectType: 2
+      bonusValue: 0.15
+      icon: {fileID: 21300000, guid: 9a30acd1fcb1eb740b15eb1f30abc295, type: 3}
+    level10OptionB:
+      id: 212
+      skill: 1
+      milestoneLevel: 10
+      nameKey: spec.geologist
+      fallbackName: Geologist
+      descKey: spec.geologist_desc
+      fallbackDesc: +15% bonus mineral drop chance (up to 50% cap).
+      effectType: 3
+      bonusValue: 0.15
+      icon: {fileID: 21300000, guid: 411a3c242aaf3ea4daa2425cfab0e9e1, type: 3}
+  - skill: 2
+    nameKey: skill.fishing
+    fallbackName: Fishing
+    descKey: skill.fishing_desc
+    fallbackDesc: Fishing gameplay is in preparation. Skill progression and specializations
+      are ready to integrate.
+    isImplemented: 0
+    icon: {fileID: 21300000, guid: c17b9b0ed9107cd46ad0e7c501d57bfb, type: 3}
+    badgeIcon: {fileID: 21300000, guid: 1b6637bba3146464c9eae2b4678a7d12, type: 3}
+    passiveDropChances:
+    - 0
+    - 0
+    - 0.05
+    - 0.1
+    - 0.15
+    - 0.15
+    - 0.2
+    - 0.25
+    - 0.3
+    - 0.35
+    - 0.5
+    level5OptionA:
+      id: 401
+      skill: 2
+      milestoneLevel: 5
+      nameKey: spec.fisher
+      fallbackName: Fisher
+      descKey: spec.fisher_desc
+      fallbackDesc: +10% rare fish catch chance.
+      effectType: 6
+      bonusValue: 0.1
+      icon: {fileID: 21300000, guid: 1b6637bba3146464c9eae2b4678a7d12, type: 3}
+    level5OptionB:
+      id: 402
+      skill: 2
+      milestoneLevel: 5
+      nameKey: spec.angler
+      fallbackName: Angler
+      descKey: spec.angler_desc
+      fallbackDesc: +10% fishing speed.
+      effectType: 7
+      bonusValue: 0.1
+      icon: {fileID: 21300000, guid: 4d9d8768d0e5a8940acd46b8872f61a1, type: 3}
+    level10OptionA:
+      id: 411
+      skill: 2
+      milestoneLevel: 10
+      nameKey: spec.master_angler
+      fallbackName: Master Angler
+      descKey: spec.master_angler_desc
+      fallbackDesc: +15% rare fish catch chance.
+      effectType: 6
+      bonusValue: 0.15
+      icon: {fileID: 21300000, guid: d654a8b2bc7d08643a3e6b2223c3d1e8, type: 3}
+    level10OptionB:
+      id: 412
+      skill: 2
+      milestoneLevel: 10
+      nameKey: spec.sea_legend
+      fallbackName: Sea Legend
+      descKey: spec.sea_legend_desc
+      fallbackDesc: +15% fish sell value.
+      effectType: 8
+      bonusValue: 0.15
+      icon: {fileID: 21300000, guid: 1d863549c2a6f6144824e666900f625e, type: 3}
+  - skill: 3
+    nameKey: skill.combat
+    fallbackName: Combat
+    descKey: skill.combat_desc
+    fallbackDesc: Earn EXP by defeating monsters and elite enemies across the mine
+      floors.
+    isImplemented: 1
+    icon: {fileID: 21300000, guid: 288ea1e06fd11364aa7e2b132c8c8768, type: 3}
+    badgeIcon: {fileID: 21300000, guid: 471dffd9597fd8242bd6b3117d6af705, type: 3}
+    passiveDropChances:
+    - 0
+    - 0
+    - 0.05
+    - 0.1
+    - 0.15
+    - 0.15
+    - 0.2
+    - 0.25
+    - 0.3
+    - 0.35
+    - 0.5
+    level5OptionA:
+      id: 301
+      skill: 3
+      milestoneLevel: 5
+      nameKey: spec.warrior
+      fallbackName: Warrior
+      descKey: spec.warrior_desc
+      fallbackDesc: +10% combat damage dealt.
+      effectType: 4
+      bonusValue: 0.1
+      icon: {fileID: 21300000, guid: 471dffd9597fd8242bd6b3117d6af705, type: 3}
+    level5OptionB:
+      id: 302
+      skill: 3
+      milestoneLevel: 5
+      nameKey: spec.hunter
+      fallbackName: Hunter
+      descKey: spec.hunter_desc
+      fallbackDesc: +10% monster loot drop chance (up to 50% cap).
+      effectType: 5
+      bonusValue: 0.1
+      icon: {fileID: 21300000, guid: 09139bb9b35057f44a9ad5dddc438d90, type: 3}
+    level10OptionA:
+      id: 311
+      skill: 3
+      milestoneLevel: 10
+      nameKey: spec.berserker
+      fallbackName: Berserker
+      descKey: spec.berserker_desc
+      fallbackDesc: +15% additional combat damage dealt.
+      effectType: 4
+      bonusValue: 0.15
+      icon: {fileID: 21300000, guid: 9a5877567232b714e9088eece9fff339, type: 3}
+    level10OptionB:
+      id: 312
+      skill: 3
+      milestoneLevel: 10
+      nameKey: spec.treasure_hunter
+      fallbackName: Treasure Hunter
+      descKey: spec.treasure_hunter_desc
+      fallbackDesc: +15% monster loot drop chance (up to 50% cap).
+      effectType: 5
+      bonusValue: 0.15
+      icon: {fileID: 21300000, guid: d654a8b2bc7d08643a3e6b2223c3d1e8, type: 3}
+  expGainClip: {fileID: 8300000, guid: 756e7f4e3d539dd40849a325b04c249c, type: 3}
+  levelUpClip: {fileID: 8300000, guid: 9587e58962d752044947f8d908fb6d10, type: 3}
+  specializationChosenClip: {fileID: 8300000, guid: 6f4e3d925104abb40b695bffe474492b, type: 3}

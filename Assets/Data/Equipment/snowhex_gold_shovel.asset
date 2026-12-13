@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 707c5d3807643ef448927b1966877d29, type: 3}
+  m_Name: snowhex_gold_shovel
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  equipment: {fileID: 11400000, guid: c791bea5654d7eb4fa9882dfdeeaae31, type: 2}
+  itemID: snowhex_gold_shovel
+  itemName: Xeng - Vang
+  icon: {fileID: 21300000, guid: 881eb4cfe65844f4084378d0524dfa56, type: 3}
+  description: Dao cac u dat / cat duoc danh dau, khong thay cho cuoc dat.
+  maxStack: 1
+  collectablePrefab: {fileID: 972301403224339438, guid: ed9f9981040e4b14d8c4cc6817007bb0, type: 3}
+  itemCategory: 1
+  toolType: 8
+  buyPrice: 0
+  sellPrice: 800

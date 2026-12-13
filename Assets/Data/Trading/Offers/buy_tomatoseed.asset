@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f88bae5dbbee7db46a3c01dc988b41b5, type: 3}
+  m_Name: buy_tomatoseed
+  m_EditorClassIdentifier: Assembly-CSharp::TradeOffer
+  minimumDungeonFloor: 0
+  id: buy_tomatoseed
+  displayName: "Mua H\u1EA1t C\xE0 chua"
+  description: "Tr\u1ED3ng v\xE0o m\xF9a: H\xE8 (ho\u1EB7c quanh n\u0103m trong Nh\xE0
+    k\xEDnh). Ch\xEDn sau 9 ng\xE0y t\u01B0\u1EDBi n\u01B0\u1EDBc. Thu ho\u1EA1ch
+    nhi\u1EC1u l\u1EA7n (m\u1ECDc l\u1EA1i m\u1ED7i 3 ng\xE0y)."
+  active: 1
+  inputs: []
+  outputs:
+  - item: {fileID: 11400000, guid: 0f6fe2817b7f8f2469a7c262d98b51ab, type: 2}
+    quantity: 1
+  moneyCost: 60
+  moneyReward: 0
+  useLimit: 0

@@ -1,0 +1,38 @@
+[
+  {
+    "path": "Assets/Vung1.unity",
+    "missingScripts": 0,
+    "soils": [
+      {
+        "ground": "Ground",
+        "overlay": "DirtSoil",
+        "settings": true
+      }
+    ],
+    "sources": [
+      {
+        "name": "Pond and stream",
+        "tiles": 12,
+        "banks": 24
+      }
+    ]
+  },
+  {
+    "path": "Assets/Vung2.unity",
+    "missingScripts": 0,
+    "soils": [],
+    "sources": []
+  },
+  {
+    "path": "Assets/Scenes/Vung2.unity",
+    "missingScripts": 0,
+    "soils": [],
+    "sources": []
+  },
+  {
+    "path": "Assets/Scenes/Dungeon.unity",
+    "missingScripts": 0,
+    "soils": [],
+    "sources": []
+  }
+]

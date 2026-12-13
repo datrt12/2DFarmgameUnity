@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e748c3c27310bf64dbd1d71403852475, type: 3}
+  m_Name: CranberryCrop
+  m_EditorClassIdentifier: Assembly-CSharp::CropData
+  cropID: crop_cranberry
+  cropName: "Nam vi\u1EC7t qu\u1EA5t"
+  englishName: Cranberry
+  seedItem: {fileID: 11400000, guid: 315a562887bdae04a903c1744bfeee12, type: 2}
+  growthSprites:
+  - {fileID: 21300000, guid: a3709908c71e6d246baae55c74c94ffe, type: 3}
+  - {fileID: 21300000, guid: 5e95e5d6c83d5754ebb8ac9a151e2863, type: 3}
+  - {fileID: 21300000, guid: 5d4952e5a292d714194776688c6c015e, type: 3}
+  - {fileID: 21300000, guid: ad69cfb5ce48b7b46b85f470a050b31c, type: 3}
+  - {fileID: 21300000, guid: c38647d39bb804c4e905d834494a6ee2, type: 3}
+  - {fileID: 21300000, guid: 7258145461890d644a6a97366f136a2c, type: 3}
+  stageDuration: 2016
+  legacyStageSeconds: 10
+  requireWaterToGrow: 1
+  regrowsAfterHarvest: 1
+  regrowDurationMinutes: 5760
+  regrowSprite: {fileID: 21300000, guid: fc6cd6f9a09f86f468e0336268f21167, type: 3}
+  growInSpring: 0
+  growInSummer: 0
+  growInAutumn: 1
+  growInWinter: 0
+  allowInGreenhouse: 1
+  harvestItem: {fileID: 11400000, guid: 5a0140bcee32e8942baf00d0c7d1d087, type: 2}
+  harvestAmount: 2
+  matureDropDelay: 0

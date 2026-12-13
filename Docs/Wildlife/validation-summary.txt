@@ -1,0 +1,13 @@
+Unity 6000.3.24f1 - Ambient wildlife validation
+Result: PASS, 4/4 PlayMode tests, 0 failures.
+Executed on a temporary copy of the project using the installed package cache.
+Source scripts, settings, texture metadata, scene and tests match the tested copy by SHA256.
+
+EncountersAppearAutomaticallyOverTime: Passed
+GroundAvoidsWaterGapsAndSolidObstacles: Passed
+Vung1HasWorkingEncounters: Passed
+Vung2HasWorkingEncounters: Passed
+
+Visual QA: Vung1-encounters.png and Vung2-encounters.png rendered and inspected.
+Vung2 scene camera and Cinemachine camera were moved from z=0 to z=-10 to render the map.
+Existing duplicate AudioListener warnings occur during map transition tests; no wildlife compilation or runtime errors.

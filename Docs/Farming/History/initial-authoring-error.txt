@@ -1,0 +1,7 @@
+UnityEngine.MissingReferenceException: The object of type 'FarmingSettings' has been destroyed but you are still trying to access it.
+Your script should either check if it is null or you should not destroy the object. Parameter name: target
+  at UnityEngine.Object+MarshalledUnityObject.TryThrowEditorNullExceptionObject (UnityEngine.Object unityObj, System.String parameterName) [0x0006a] in <4188a0f79dff4b4191dbeaff03bfe462>:0 
+  at UnityEngine.Bindings.ThrowHelper.ThrowArgumentNullException (System.Object obj, System.String parameterName) [0x00010] in <4188a0f79dff4b4191dbeaff03bfe462>:0 
+  at UnityEditor.EditorUtility.SetDirty (UnityEngine.Object target) [0x00015] in <8c0bcab5a3cf47549b7148fa2785366a>:0 
+  at FarmingUpgradeBuilder.Build () [0x005ce] in D:\Game Nong Trai\FarmGame\Assets\Editor\FarmingUpgradeBuilder.cs:87 
+  at FarmingEditorCommands.Tick () [0x00063] in D:\Game Nong Trai\FarmGame\Assets\Editor\FarmingEditorCommands.cs:19 

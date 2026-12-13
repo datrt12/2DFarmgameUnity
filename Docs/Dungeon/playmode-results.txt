@@ -1,0 +1,318 @@
+PASS: 317 PlayMode integration checks
+Single existing PlayerCurrency owner
+Named dungeon return spawn preserves normal new-game farm position
+Starter is granted once to an available slot
+Starter cannot duplicate on repeated grant
+Farm entrance has an active UI EventSystem
+Real entrance button starts the door opening animation
+Animated entrance starts the existing scene transition
+Floor 1 builds with connected tilemap
+Dungeon owns an active Input System UI module after farm unloads
+Elevator button is reachable by a real UI raycast; point=(705.00, 675.00) depth=23 hits=1
+Real elevator button loads the selected floor and closes menu
+Defeated spawn IDs do not reroll surviving enemy species or elite flags
+Inventory survives farm to dungeon scene travel
+Exactly one active AudioListener
+Exactly one rendered Main Camera
+Player receives exact health damage
+Invulnerability frames reject immediate damage
+Event-driven health label and smoothed fill match stats
+Tool energy consumption updates stats
+Energy UI event and fill match restored stats
+Existing carrot heals 25 HP and restores 45 energy exactly once
+Start sword attack (0.00, -1.00)
+Attack cooldown rejects spam (0.00, -1.00)
+Directional hit applies exactly one 5 damage hit (0.00, -1.00)
+Sword consumes configured stamina once (0.00, -1.00)
+Start sword attack (0.00, 1.00)
+Attack cooldown rejects spam (0.00, 1.00)
+Directional hit applies exactly one 5 damage hit (0.00, 1.00)
+Sword consumes configured stamina once (0.00, 1.00)
+Start sword attack (-1.00, 0.00)
+Attack cooldown rejects spam (-1.00, 0.00)
+Directional hit applies exactly one 5 damage hit (-1.00, 0.00)
+Sword consumes configured stamina once (-1.00, 0.00)
+Start sword attack (1.00, 0.00)
+Attack cooldown rejects spam (1.00, 0.00)
+Directional hit applies exactly one 5 damage hit (1.00, 0.00)
+Sword consumes configured stamina once (1.00, 0.00)
+Real critical sword hit applies exactly 10 damage
+Modal menu blocks combat
+Sword breaks brittle stone without requiring a pickaxe
+Rock resources use existing Collectable with persistent drop records
+Enemy detects and attacks player
+Enemy AI can damage player
+Visible Idle for Cave Slime
+Real AI attack connects for Cave Slime
+Full own-species sprite after movement and attack Cave Slime
+Visible Hit reaction for Cave Slime
+Full body death starts for Cave Slime
+Death stays visible before despawn for Cave Slime
+Death finishes and returns to pool for Cave Slime
+Visible Idle for Cave Bat
+Real AI attack connects for Cave Bat
+Full own-species sprite after movement and attack Cave Bat
+Visible Hit reaction for Cave Bat
+Full body death starts for Cave Bat
+Death stays visible before despawn for Cave Bat
+Death finishes and returns to pool for Cave Bat
+Visible Idle for Cave Insect
+Real AI attack connects for Cave Insect
+Full own-species sprite after movement and attack Cave Insect
+Visible Hit reaction for Cave Insect
+Full body death starts for Cave Insect
+Death stays visible before despawn for Cave Insect
+Death finishes and returns to pool for Cave Insect
+Visible Idle for Skeleton
+Real AI attack connects for Skeleton
+Full own-species sprite after movement and attack Skeleton
+Visible Hit reaction for Skeleton
+Full body death starts for Skeleton
+Death stays visible before despawn for Skeleton
+Death finishes and returns to pool for Skeleton
+Visible Idle for Shadow Brute
+Real AI attack connects for Shadow Brute
+Full own-species sprite after movement and attack Shadow Brute
+Visible Hit reaction for Shadow Brute
+Full body death starts for Shadow Brute
+Death stays visible before despawn for Shadow Brute
+Death finishes and returns to pool for Shadow Brute
+Unreached elevator floors are rejected
+Authored runtime floor 1
+Floor transition retains inventory 1
+Runtime exit reachable 1
+Floor travel preserves vitals 1
+Exactly one chest only on milestone floor 1
+Expected weapon starts duel swing floor 1
+Expected weapon starts duel swing floor 1
+Expected weapon starts duel swing floor 1
+Expected stage weapon defeats representative enemy on floor 1
+Enemy death persists and pays loot floor 1
+Enemy returns to pool after death animation floor 1
+Authored runtime floor 10
+Floor transition retains inventory 10
+Runtime exit reachable 10
+Floor travel preserves vitals 10
+Exactly one chest only on milestone floor 10
+Expected weapon starts duel swing floor 10
+Expected weapon starts duel swing floor 10
+Expected weapon starts duel swing floor 10
+Expected weapon starts duel swing floor 10
+Expected weapon starts duel swing floor 10
+Expected weapon starts duel swing floor 10
+Expected weapon starts duel swing floor 10
+Expected stage weapon defeats representative enemy on floor 10
+Enemy death persists and pays loot floor 10
+Enemy returns to pool after death animation floor 10
+Authored runtime floor 20
+Floor transition retains inventory 20
+Runtime exit reachable 20
+Floor travel preserves vitals 20
+Exactly one chest only on milestone floor 20
+Expected weapon starts duel swing floor 20
+Expected weapon starts duel swing floor 20
+Expected weapon starts duel swing floor 20
+Expected weapon starts duel swing floor 20
+Expected weapon starts duel swing floor 20
+Expected weapon starts duel swing floor 20
+Expected weapon starts duel swing floor 20
+Expected weapon starts duel swing floor 20
+Expected weapon starts duel swing floor 20
+Expected weapon starts duel swing floor 20
+Expected weapon starts duel swing floor 20
+Expected stage weapon defeats representative enemy on floor 20
+Enemy death persists and pays loot floor 20
+Enemy returns to pool after death animation floor 20
+Authored runtime floor 25
+Floor transition retains inventory 25
+Runtime exit reachable 25
+Floor travel preserves vitals 25
+Exactly one chest only on milestone floor 25
+Chest inside mandatory red room 25
+Full inventory retains unclaimed chest reward
+Full inventory grants no partial money or claim flag
+Animated chest grants exactly one sword and bounded money 25
+Chest ends in opened animation state 25
+Chest cannot pay twice 25
+Persist chest transaction 25
+Reloaded snapshot contains chest and currency 25
+Revisited chest remains open 25
+Expected weapon starts duel swing floor 25
+Expected weapon starts duel swing floor 25
+Expected weapon starts duel swing floor 25
+Expected weapon starts duel swing floor 25
+Expected weapon starts duel swing floor 25
+Expected weapon starts duel swing floor 25
+Expected weapon starts duel swing floor 25
+Expected weapon starts duel swing floor 25
+Expected weapon starts duel swing floor 25
+Expected weapon starts duel swing floor 25
+Expected weapon starts duel swing floor 25
+Expected weapon starts duel swing floor 25
+Expected weapon starts duel swing floor 25
+Expected weapon starts duel swing floor 25
+Expected weapon starts duel swing floor 25
+Expected stage weapon defeats representative enemy on floor 25
+Enemy death persists and pays loot floor 25
+Enemy returns to pool after death animation floor 25
+Authored runtime floor 35
+Floor transition retains inventory 35
+Runtime exit reachable 35
+Floor travel preserves vitals 35
+Exactly one chest only on milestone floor 35
+Expected weapon starts duel swing floor 35
+Expected weapon starts duel swing floor 35
+Expected weapon starts duel swing floor 35
+Expected weapon starts duel swing floor 35
+Expected weapon starts duel swing floor 35
+Expected weapon starts duel swing floor 35
+Expected weapon starts duel swing floor 35
+Expected weapon starts duel swing floor 35
+Expected weapon starts duel swing floor 35
+Expected stage weapon defeats representative enemy on floor 35
+Enemy death persists and pays loot floor 35
+Enemy returns to pool after death animation floor 35
+Authored runtime floor 50
+Floor transition retains inventory 50
+Runtime exit reachable 50
+Floor travel preserves vitals 50
+Exactly one chest only on milestone floor 50
+Chest inside mandatory red room 50
+Animated chest grants exactly one sword and bounded money 50
+Chest ends in opened animation state 50
+Chest cannot pay twice 50
+Persist chest transaction 50
+Reloaded snapshot contains chest and currency 50
+Revisited chest remains open 50
+Expected weapon starts duel swing floor 50
+Expected weapon starts duel swing floor 50
+Expected weapon starts duel swing floor 50
+Expected weapon starts duel swing floor 50
+Expected weapon starts duel swing floor 50
+Expected weapon starts duel swing floor 50
+Expected weapon starts duel swing floor 50
+Expected weapon starts duel swing floor 50
+Expected weapon starts duel swing floor 50
+Expected weapon starts duel swing floor 50
+Expected weapon starts duel swing floor 50
+Expected weapon starts duel swing floor 50
+Expected weapon starts duel swing floor 50
+Expected weapon starts duel swing floor 50
+Expected stage weapon defeats representative enemy on floor 50
+Enemy death persists and pays loot floor 50
+Enemy returns to pool after death animation floor 50
+Authored runtime floor 65
+Floor transition retains inventory 65
+Runtime exit reachable 65
+Floor travel preserves vitals 65
+Exactly one chest only on milestone floor 65
+Expected weapon starts duel swing floor 65
+Expected weapon starts duel swing floor 65
+Expected weapon starts duel swing floor 65
+Expected weapon starts duel swing floor 65
+Expected weapon starts duel swing floor 65
+Expected weapon starts duel swing floor 65
+Expected weapon starts duel swing floor 65
+Expected weapon starts duel swing floor 65
+Expected weapon starts duel swing floor 65
+Expected weapon starts duel swing floor 65
+Expected weapon starts duel swing floor 65
+Expected stage weapon defeats representative enemy on floor 65
+Enemy death persists and pays loot floor 65
+Enemy returns to pool after death animation floor 65
+Authored runtime floor 75
+Floor transition retains inventory 75
+Runtime exit reachable 75
+Floor travel preserves vitals 75
+Exactly one chest only on milestone floor 75
+Chest inside mandatory red room 75
+Animated chest grants exactly one sword and bounded money 75
+Chest ends in opened animation state 75
+Chest cannot pay twice 75
+Persist chest transaction 75
+Reloaded snapshot contains chest and currency 75
+Revisited chest remains open 75
+Expected weapon starts duel swing floor 75
+Expected weapon starts duel swing floor 75
+Expected weapon starts duel swing floor 75
+Expected weapon starts duel swing floor 75
+Expected weapon starts duel swing floor 75
+Expected weapon starts duel swing floor 75
+Expected weapon starts duel swing floor 75
+Expected weapon starts duel swing floor 75
+Expected weapon starts duel swing floor 75
+Expected weapon starts duel swing floor 75
+Expected weapon starts duel swing floor 75
+Expected weapon starts duel swing floor 75
+Expected weapon starts duel swing floor 75
+Expected stage weapon defeats representative enemy on floor 75
+Enemy death persists and pays loot floor 75
+Enemy returns to pool after death animation floor 75
+Authored runtime floor 85
+Floor transition retains inventory 85
+Runtime exit reachable 85
+Floor travel preserves vitals 85
+Exactly one chest only on milestone floor 85
+Expected weapon starts duel swing floor 85
+Expected weapon starts duel swing floor 85
+Expected weapon starts duel swing floor 85
+Expected weapon starts duel swing floor 85
+Expected weapon starts duel swing floor 85
+Expected weapon starts duel swing floor 85
+Expected weapon starts duel swing floor 85
+Expected weapon starts duel swing floor 85
+Expected weapon starts duel swing floor 85
+Expected weapon starts duel swing floor 85
+Expected stage weapon defeats representative enemy on floor 85
+Enemy death persists and pays loot floor 85
+Enemy returns to pool after death animation floor 85
+Authored runtime floor 100
+Floor transition retains inventory 100
+Runtime exit reachable 100
+Floor travel preserves vitals 100
+Exactly one chest only on milestone floor 100
+Chest inside mandatory red room 100
+Animated chest grants exactly one sword and bounded money 100
+Chest ends in opened animation state 100
+Chest cannot pay twice 100
+Persist chest transaction 100
+Reloaded snapshot contains chest and currency 100
+Revisited chest remains open 100
+Expected weapon starts duel swing floor 100
+Expected weapon starts duel swing floor 100
+Expected weapon starts duel swing floor 100
+Expected weapon starts duel swing floor 100
+Expected weapon starts duel swing floor 100
+Expected weapon starts duel swing floor 100
+Expected weapon starts duel swing floor 100
+Expected weapon starts duel swing floor 100
+Expected weapon starts duel swing floor 100
+Expected weapon starts duel swing floor 100
+Expected weapon starts duel swing floor 100
+Expected weapon starts duel swing floor 100
+Expected weapon starts duel swing floor 100
+Expected weapon starts duel swing floor 100
+Expected weapon starts duel swing floor 100
+Expected weapon starts duel swing floor 100
+Expected weapon starts duel swing floor 100
+Expected stage weapon defeats representative enemy on floor 100
+Enemy death persists and pays loot floor 100
+Enemy returns to pool after death animation floor 100
+Elevator stores reached milestones, not all preceding floors
+Unlocked elevator starts a faded floor transition
+Lethal hits are rejected during floor transitions
+Elevator reaches exactly the requested unlocked floor
+Elevator rejects floors outside 1..100
+Real enemy lethal hit locks input and starts unconscious screen
+Death recovers configured health and retains elevator progress
+Death preserves every inventory item, allowing legitimate farm pickup at return point
+Death returns to a valid authored farm spawn
+Farm crops and soil survive the complete dungeon excursion
+Save after death remains valid
+Reload after death preserves all four chests, health and progression
+Failed disk commit rejects reward transaction
+Reward rollback preserves live floor and pickup records to prevent loot duplication
+Failed reward write rolls back inventory and currency together
+Load applies persisted snapshot to actual player components
+Load restores inventory, equipped slot, currency and vitals
+Reload preserves starter entitlement without duplicate sword

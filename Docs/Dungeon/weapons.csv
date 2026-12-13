@@ -1,0 +1,21 @@
+index,item_id,damage,crit_chance,crit_multiplier,duration,range,knockback,source
+1,dungeon_sword_01,5,0.100,2,0.480,1.350,3.500,Assets/Titemap/Dugeon/Fantasy Swords 16X16 pack 1.0/sprites/Slice 1.png
+2,dungeon_sword_02,6,0.105,2,0.476,1.366,3.579,Assets/Titemap/Dugeon/Fantasy Swords 16X16 pack 1.0/sprites/Slice 2.png
+3,dungeon_sword_03,8,0.110,2,0.472,1.382,3.658,Assets/Titemap/Dugeon/Fantasy Swords 16X16 pack 1.0/sprites/Slice 3.png
+4,dungeon_sword_04,10,0.115,2,0.467,1.397,3.737,Assets/Titemap/Dugeon/Fantasy Swords 16X16 pack 1.0/sprites/Slice 4.png
+5,dungeon_sword_05,12,0.120,2,0.463,1.413,3.816,Assets/Titemap/Dugeon/Fantasy Swords 16X16 pack 1.0/sprites/Slice 5.png
+6,dungeon_sword_06,14,0.124,2,0.459,1.429,3.895,Assets/Titemap/Dugeon/Fantasy Swords 16X16 pack 1.0/sprites/Slice 6.png
+7,dungeon_sword_07,16,0.128,2,0.455,1.445,3.974,Assets/Titemap/Dugeon/Fantasy Swords 16X16 pack 1.0/sprites/Slice 7.png
+8,dungeon_sword_08,19,0.132,2,0.451,1.461,4.053,Assets/Titemap/Dugeon/Fantasy Swords 16X16 pack 1.0/sprites/Slice 8.png
+9,dungeon_sword_09,22,0.136,2,0.446,1.476,4.132,Assets/Titemap/Dugeon/Fantasy Swords 16X16 pack 1.0/sprites/Slice 9.png
+10,dungeon_sword_10,25,0.140,2,0.442,1.492,4.211,Assets/Titemap/Dugeon/Fantasy Swords 16X16 pack 1.0/sprites/Slice 10.png
+11,dungeon_sword_11,28,0.144,2,0.438,1.508,4.289,Assets/Titemap/Dugeon/Fantasy Swords 16X16 pack 1.0/sprites/Slice 11.png
+12,dungeon_sword_12,32,0.148,2,0.434,1.524,4.368,Assets/Titemap/Dugeon/Fantasy Swords 16X16 pack 1.0/sprites/Slice 12.png
+13,dungeon_sword_13,36,0.152,2,0.429,1.539,4.447,Assets/Titemap/Dugeon/Fantasy Swords 16X16 pack 1.0/sprites/Slice 13.png
+14,dungeon_sword_14,40,0.156,2,0.425,1.555,4.526,Assets/Titemap/Dugeon/Fantasy Swords 16X16 pack 1.0/sprites/Slice 14.png
+15,dungeon_sword_15,45,0.160,2,0.421,1.571,4.605,Assets/Titemap/Dugeon/Fantasy Swords 16X16 pack 1.0/sprites/Slice 15.png
+16,dungeon_sword_16,50,0.168,2,0.417,1.587,4.684,Assets/Titemap/Dugeon/Fantasy Swords 16X16 pack 1.0/sprites/Slice 16.png
+17,dungeon_sword_17,57,0.176,2,0.413,1.603,4.763,Assets/Titemap/Dugeon/Fantasy Swords 16X16 pack 1.0/sprites/Slice 17.png
+18,dungeon_sword_18,64,0.184,2,0.408,1.618,4.842,Assets/Titemap/Dugeon/Fantasy Swords 16X16 pack 1.0/sprites/Slice 18.png
+19,dungeon_sword_19,72,0.192,2,0.404,1.634,4.921,Assets/Titemap/Dugeon/Fantasy Swords 16X16 pack 1.0/sprites/Slice 19.png
+20,dungeon_sword_20,80,0.200,2,0.400,1.650,5.000,Assets/Titemap/Dugeon/Fantasy Swords 16X16 pack 1.0/sprites/Slice 20.png

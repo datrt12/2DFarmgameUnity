@@ -1,0 +1,144 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e1891f2dc9570a2448462dd2baa4d174, type: 3}
+  m_Name: TownSeasonLibrary
+  m_EditorClassIdentifier: Assembly-CSharp::TownSeasonLibrary
+  styles:
+  - key: house0
+    sprites:
+    - {fileID: 21300000, guid: 6262bf2dae0c18c4b8ff790902d24879, type: 3}
+    - {fileID: 21300000, guid: 56277251360a15147ad3a269a74fb1b3, type: 3}
+    - {fileID: 21300000, guid: 5baf6e9d3dbc0a648806b23ffc3b06ea, type: 3}
+    - {fileID: 21300000, guid: c1bf3b1007f20d547afafbc00c75c2e3, type: 3}
+  - key: house1
+    sprites:
+    - {fileID: 21300000, guid: d0eb59b5ede481a469abf8f106b986ce, type: 3}
+    - {fileID: 21300000, guid: 3463335f29e21d7419f741653a155b33, type: 3}
+    - {fileID: 21300000, guid: 1118f26b6de7c8e40b259d2fd410ee52, type: 3}
+    - {fileID: 21300000, guid: 5b98c736a2dc7604d9dfba549390214c, type: 3}
+  - key: house2
+    sprites:
+    - {fileID: 21300000, guid: 543ebe75478e5bb4696660b1b7936735, type: 3}
+    - {fileID: 21300000, guid: c17143f6b86c4df4d9f6407b8caf881e, type: 3}
+    - {fileID: 21300000, guid: b3d6e38cac4dbe04fa7739f9f8856688, type: 3}
+    - {fileID: 21300000, guid: 54a6150961a5517489c1d91cca2c3897, type: 3}
+  - key: house3
+    sprites:
+    - {fileID: 21300000, guid: 078897f6b62a83f4496b48c8a10072a3, type: 3}
+    - {fileID: 21300000, guid: a612df91cee92104ca59fc404c441dbb, type: 3}
+    - {fileID: 21300000, guid: cbf42bea1dedcbb43a6847b0ffc1f049, type: 3}
+    - {fileID: 21300000, guid: 9a8b3d75a0a81d94b9a2e136205ebf65, type: 3}
+  - key: house4
+    sprites:
+    - {fileID: 21300000, guid: c7993a30f779a5d4db9f12b980945eba, type: 3}
+    - {fileID: 21300000, guid: 911c4024ca52a6540a30f13d24bae561, type: 3}
+    - {fileID: 21300000, guid: d5a6935aee0c51a4da708e691a65e7d0, type: 3}
+    - {fileID: 21300000, guid: 2565c5803d5c76547bff2940a2bcc743, type: 3}
+  - key: house5
+    sprites:
+    - {fileID: 21300000, guid: 7e90c9c78f9755448a3eb72cd5f28f57, type: 3}
+    - {fileID: 21300000, guid: fa2c991e48dca1a4491f5ee56b1b5a92, type: 3}
+    - {fileID: 21300000, guid: db9a08413d3453548af785cb3c190e61, type: 3}
+    - {fileID: 21300000, guid: 18136ab293876044aaf5d8009152dfbb, type: 3}
+  - key: house6
+    sprites:
+    - {fileID: 21300000, guid: 07decf17323b9074aa849e0d9760449a, type: 3}
+    - {fileID: 21300000, guid: d11e132e20d5c48478bacddfc79fdb97, type: 3}
+    - {fileID: 21300000, guid: b05c7bfde3401754a81a09d68ee9e3a9, type: 3}
+    - {fileID: 21300000, guid: e16a39a19a2dbac44b293204619e159f, type: 3}
+  - key: house7
+    sprites:
+    - {fileID: 21300000, guid: 93c303329b42bbb4085196afab370fe7, type: 3}
+    - {fileID: 21300000, guid: 38b88aca60806db46851c0231bf1a0f5, type: 3}
+    - {fileID: 21300000, guid: c81074cb62ea94f44aaa29ba63a1d6d5, type: 3}
+    - {fileID: 21300000, guid: 02162a62130b03d45afc8e628ae11ed8, type: 3}
+  - key: house8
+    sprites:
+    - {fileID: 21300000, guid: 02c09fe28fa2dae49bbbafdfc25ab0fb, type: 3}
+    - {fileID: 21300000, guid: d321a6186c4124148946257d4bb4c13b, type: 3}
+    - {fileID: 21300000, guid: 619c271506d677348b1931aa555012f2, type: 3}
+    - {fileID: 21300000, guid: b8e81c5a9cdc7314f81c40543e1bf91d, type: 3}
+  - key: house9
+    sprites:
+    - {fileID: 21300000, guid: 78de10ed4719c9c459c63ad58978400d, type: 3}
+    - {fileID: 21300000, guid: 92c1a5c9501a1944eac94bae03bd5b62, type: 3}
+    - {fileID: 21300000, guid: d6428b5eab9755f43a979dbbd9030e44, type: 3}
+    - {fileID: 21300000, guid: b414332d4c3a4454e912b4987e3b461c, type: 3}
+  - key: tree0
+    sprites:
+    - {fileID: -4535361217239483429, guid: cb9d7ef0ade90184b849fe7d62777171, type: 3}
+    - {fileID: -4535361217239483429, guid: a42a019ee6419fa4fbf367d071b58801, type: 3}
+    - {fileID: -4535361217239483429, guid: d65d2db851e8e304ebdf6eb036e60b58, type: 3}
+    - {fileID: -4535361217239483429, guid: 354b01d26afe23c449eae4c2084bac6e, type: 3}
+  - key: tree5
+    sprites:
+    - {fileID: 2785467754766199550, guid: cb9d7ef0ade90184b849fe7d62777171, type: 3}
+    - {fileID: 2785467754766199550, guid: a42a019ee6419fa4fbf367d071b58801, type: 3}
+    - {fileID: 2785467754766199550, guid: d65d2db851e8e304ebdf6eb036e60b58, type: 3}
+    - {fileID: 2785467754766199550, guid: 354b01d26afe23c449eae4c2084bac6e, type: 3}
+  - key: tree6
+    sprites:
+    - {fileID: 3994199557201764193, guid: cb9d7ef0ade90184b849fe7d62777171, type: 3}
+    - {fileID: 3994199557201764193, guid: a42a019ee6419fa4fbf367d071b58801, type: 3}
+    - {fileID: 3994199557201764193, guid: d65d2db851e8e304ebdf6eb036e60b58, type: 3}
+    - {fileID: 3994199557201764193, guid: 354b01d26afe23c449eae4c2084bac6e, type: 3}
+  - key: bench
+    sprites:
+    - {fileID: 8587509716919254989, guid: cb9d7ef0ade90184b849fe7d62777171, type: 3}
+    - {fileID: 8587509716919254989, guid: a42a019ee6419fa4fbf367d071b58801, type: 3}
+    - {fileID: 8587509716919254989, guid: d65d2db851e8e304ebdf6eb036e60b58, type: 3}
+    - {fileID: 8587509716919254989, guid: 354b01d26afe23c449eae4c2084bac6e, type: 3}
+  - key: fountain
+    sprites:
+    - {fileID: -3988470012986797246, guid: cb9d7ef0ade90184b849fe7d62777171, type: 3}
+    - {fileID: -3988470012986797246, guid: a42a019ee6419fa4fbf367d071b58801, type: 3}
+    - {fileID: -3988470012986797246, guid: d65d2db851e8e304ebdf6eb036e60b58, type: 3}
+    - {fileID: -3988470012986797246, guid: 354b01d26afe23c449eae4c2084bac6e, type: 3}
+  - key: tree1
+    sprites:
+    - {fileID: 21300000, guid: 2e62db92f40796648bf7a626ce1c3be2, type: 3}
+    - {fileID: 21300000, guid: 86b8248ea6eaaf44e9a8e3367e7941e4, type: 3}
+    - {fileID: 21300000, guid: f8636deb5bfa865468a19e420f262f07, type: 3}
+    - {fileID: 21300000, guid: 34ceffc9ff9ebaf49b64671f8b63008d, type: 3}
+  - key: tree2
+    sprites:
+    - {fileID: 21300000, guid: 9b75fe51b60a0f045a4a6dabb1ec453d, type: 3}
+    - {fileID: 21300000, guid: 3d613f2c2d0a4bf4bbd614798109ce5b, type: 3}
+    - {fileID: 21300000, guid: cfebd23335d004d4096f39b5bc7f8f21, type: 3}
+    - {fileID: 21300000, guid: 8f8b8e1097f7dc445ba3fe94d252a8e7, type: 3}
+  - key: tree3
+    sprites:
+    - {fileID: 21300000, guid: 506260278f52db641a872a6ff2f4e8f7, type: 3}
+    - {fileID: 21300000, guid: 5fc9de8656b2f53499811ddc9d1ccf0e, type: 3}
+    - {fileID: 21300000, guid: 7ef0e9468d274bf479c50ec133e79024, type: 3}
+    - {fileID: 21300000, guid: e1e61d780cccbea42801400eb0d7d754, type: 3}
+  - key: tree4
+    sprites:
+    - {fileID: 21300000, guid: ec4a2acb01c4d1244a5c8d8fa372b94b, type: 3}
+    - {fileID: 21300000, guid: b5cd603cad749d746add308ed75313c4, type: 3}
+    - {fileID: 21300000, guid: 0038486d05f415045a2fbcce0800e550, type: 3}
+    - {fileID: 21300000, guid: 9bbab363e16eaea4db7128684820c2d5, type: 3}
+  ground:
+  - {fileID: 11400000, guid: 0c32633e5c11c4548a80881996544cfa, type: 2}
+  - {fileID: 11400000, guid: e0990ef23dd736b4eb168cbfe2f557bd, type: 2}
+  - {fileID: 11400000, guid: 304a8103bcdad3a42a577b473862c9ff, type: 2}
+  - {fileID: 11400000, guid: 1e5abaf54cb127c4281eb9da489d1d17, type: 2}
+  groundColors:
+  - {r: 0.93, g: 1, b: 0.88, a: 1}
+  - {r: 1, g: 1, b: 1, a: 1}
+  - {r: 1, g: 0.84, b: 0.6, a: 1}
+  - {r: 1, g: 1, b: 1, a: 1}
+  roadColors:
+  - {r: 1, g: 1, b: 1, a: 1}
+  - {r: 1, g: 1, b: 1, a: 1}
+  - {r: 0.97, g: 0.86, b: 0.75, a: 1}
+  - {r: 0.8, g: 0.85, b: 0.88, a: 1}

@@ -1,0 +1,168 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 916915a8b59e88142a5a4159e1d8c109, type: 3}
+  m_Name: ToolUpgradeConfig
+  m_EditorClassIdentifier: Assembly-CSharp::FarmGame.NPCShop.ToolUpgradeConfig
+  blacksmithName: "C\xF4 g\xE1i b\xE1n than!"
+  shopTitle: "L\xF2 R\xE8n \u2014 C\xF4 g\xE1i b\xE1n than!"
+  npcPortrait: {fileID: 21300000, guid: d3d719e82444b5141a24df65396f9e2c, type: 3}
+  greetingLine: "T\xF4i c\xF3 th\u1EC3 r\xE8n n\xE2ng c\u1EA5p c\xF4ng c\u1EE5 m\u1EA1nh
+    h\u01A1n cho b\u1EA1n! B\u1EA1n s\u1EBD c\u1EA7n g\u1EEDi c\xF4ng c\u1EE5 l\u1EA1i
+    \u0111\xE2y 2 ng\xE0y nh\xE9."
+  submittedLine: "\u0110\xE3 nh\u1EADn c\xF4ng c\u1EE5! T\xF4i s\u1EBD b\u1EAFt tay
+    r\xE8n ngay. Quay l\u1EA1i sau 2 ng\xE0y \u0111\u1EC3 nh\u1EADn nh\xE9!"
+  inProgressLine: "T\xF4i \u0111ang mi\u1EC7t m\xE0i r\xE8n c\xF4ng c\u1EE5 cho b\u1EA1n.
+    C\xF2n {0} ng\xE0y n\u1EEFa l\xE0 xong!"
+  readyToRetrieveLine: "C\xF4ng c\u1EE5 {0} \u0111\xE3 r\xE8n xong r\u1ED3i! R\u1EA5t
+    s\u1EAFc b\xE9n \u2014 h\xE3y nh\u1EADn l\u1EA1i ngay nh\xE9!"
+  retrievedLine: "C\u1EA7m ch\u1EAFc tay nh\xE9! C\xF4ng c\u1EE5 m\u1EDBi s\u1EBD
+    gi\xFAp vi\u1EC7c n\xF4ng tr\u1EA1i v\xE0 \u0111\xE0o m\u1ECF nhanh h\u01A1n
+    nhi\u1EC1u."
+  inventoryFullRetrieveLine: "T\xFAi \u0111\u1ED3 c\u1EE7a b\u1EA1n \u0111ang \u0111\u1EA7y!
+    T\xF4i v\u1EABn gi\u1EEF {0} an to\xE0n \u1EDF \u0111\xE2y, h\xE3y d\u1ECDn 1
+    \xF4 r\u1ED3i quay l\u1EA1i nh\u1EADn."
+  steps:
+  - fromTier: 0
+    toTier: 1
+    requiredMaterial: {fileID: 11400000, guid: c6b8c48d2dc746a41a3c8f9dc3f0af96, type: 2}
+    materialCount: 5
+    goldCost: 2000
+    trashCanGoldCost: 1000
+    durationDays: 2
+  - fromTier: 1
+    toTier: 2
+    requiredMaterial: {fileID: 11400000, guid: 43c1a45bdee333b42b1a30972316dac8, type: 2}
+    materialCount: 5
+    goldCost: 5000
+    trashCanGoldCost: 2500
+    durationDays: 2
+  - fromTier: 2
+    toTier: 3
+    requiredMaterial: {fileID: 11400000, guid: 68bc8ca0522cdf144aff3263278b90f3, type: 2}
+    materialCount: 5
+    goldCost: 10000
+    trashCanGoldCost: 5000
+    durationDays: 2
+  - fromTier: 3
+    toTier: 4
+    requiredMaterial: {fileID: 11400000, guid: 5c4722eb28662684ab65c6d44d022bb2, type: 2}
+    materialCount: 5
+    goldCost: 25000
+    trashCanGoldCost: 12500
+    durationDays: 2
+  toolLines:
+  - toolType: 1
+    baseVietnameseName: "Cu\u1ED1c"
+    tierItems:
+    - {fileID: 11400000, guid: 4ab0efdc25009c14d8c64d4045d8e965, type: 2}
+    - {fileID: 11400000, guid: e80eedad860812a4786e80521fb41dad, type: 2}
+    - {fileID: 11400000, guid: c9e4699c219684547b4bc7d1ac8c07ce, type: 2}
+    - {fileID: 11400000, guid: 59df515958bc34641a010fa33ee9f957, type: 2}
+    - {fileID: 11400000, guid: 1620bafe52bf01546b7650688a5273ea, type: 2}
+    legacyBasicIds:
+    - hue
+    tierIcons:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - toolType: 2
+    baseVietnameseName: "B\xECnh t\u01B0\u1EDBi"
+    tierItems:
+    - {fileID: 11400000, guid: 608dff17e018da94a9a8bd60503ce037, type: 2}
+    - {fileID: 11400000, guid: 8cc3cc3d092e6c040b3244d77e3753b8, type: 2}
+    - {fileID: 11400000, guid: 6a9140528787d8946be6382ea0b0136e, type: 2}
+    - {fileID: 11400000, guid: 335ac07868236c840b570f34b40f4530, type: 2}
+    - {fileID: 11400000, guid: 676b2842ddfaba04898e1ca714a0e784, type: 2}
+    legacyBasicIds: []
+    tierIcons:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - toolType: 3
+    baseVietnameseName: "C\xFAp"
+    tierItems:
+    - {fileID: 11400000, guid: 21ab83327d1a67e4794911024ab02a6e, type: 2}
+    - {fileID: 11400000, guid: a87e600dd8f1f9248b42b1882846c88f, type: 2}
+    - {fileID: 11400000, guid: 7c90c538460246e47b7121c5f7abf0e5, type: 2}
+    - {fileID: 11400000, guid: 4a6f81cb998b294469a81d6d0fdc2b34, type: 2}
+    - {fileID: 11400000, guid: c1f735d3c5f8f4e46906ab654fb9843b, type: 2}
+    legacyBasicIds: []
+    tierIcons:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - toolType: 4
+    baseVietnameseName: "R\xECu"
+    tierItems:
+    - {fileID: 11400000, guid: 046f53c43a39f8b4fa197fc3bca9d78e, type: 2}
+    - {fileID: 11400000, guid: 9c245a2bab6be9f4a98c4ed295235dc8, type: 2}
+    - {fileID: 11400000, guid: aaee394c48de2384f953742e4deabf5c, type: 2}
+    - {fileID: 11400000, guid: 4f26697c0650a2d41acfb0313fa168a8, type: 2}
+    - {fileID: 11400000, guid: e86d7d81f1e0c0648b744ed88348951b, type: 2}
+    legacyBasicIds: []
+    tierIcons:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - toolType: 5
+    baseVietnameseName: "X\u1EBBng"
+    tierItems:
+    - {fileID: 11400000, guid: de44ac271450394469673617c2bba007, type: 2}
+    - {fileID: 11400000, guid: 5351a3c61139f23499448ce0a02b0285, type: 2}
+    - {fileID: 11400000, guid: 26bfc0a4a97e3e548b3aab91829ede60, type: 2}
+    - {fileID: 11400000, guid: 558283635653d4f49ba54a9d9e71a255, type: 2}
+    - {fileID: 11400000, guid: 13b68d81717bc7b4e90efc99f4eb70ad, type: 2}
+    legacyBasicIds: []
+    tierIcons:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - toolType: 6
+    baseVietnameseName: "Li\u1EC1m"
+    tierItems:
+    - {fileID: 11400000, guid: cab2e3d27646fbb4c878d1b51a94bdb3, type: 2}
+    - {fileID: 11400000, guid: c50be86fa234468438474cd8041051f6, type: 2}
+    - {fileID: 11400000, guid: 3efa1131753e272429ae13c3c29d3025, type: 2}
+    - {fileID: 11400000, guid: f38c1228a9852074b8ce3ede617483a8, type: 2}
+    - {fileID: 11400000, guid: 49bd5650f0fed1b4193fc3093414822f, type: 2}
+    legacyBasicIds: []
+    tierIcons:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - toolType: 7
+    baseVietnameseName: "Th\xF9ng r\xE1c"
+    tierItems:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    legacyBasicIds: []
+    tierIcons:
+    - {fileID: 21300000, guid: 17771d8b09fcfd940ae171349afada73, type: 3}
+    - {fileID: 21300000, guid: 5207051a78382d34d8b57b01724c9ac7, type: 3}
+    - {fileID: 21300000, guid: 8a09c532b0db155489bc1bb39d1ded65, type: 3}
+    - {fileID: 21300000, guid: 500b837e56be2d540bc22ee46c4e86a1, type: 3}
+    - {fileID: 21300000, guid: 21776a9b53d6f59479ac999b71af5764, type: 3}

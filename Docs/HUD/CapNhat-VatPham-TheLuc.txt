@@ -1,0 +1,24 @@
+﻿CẬP NHẬT KÍCH THƯỚC VẬT PHẨM VÀ THANH CHỈ SỐ
+
+- Collectable.cs: chuẩn hóa phần hình ảnh riêng thành cạnh dài 0.56 world unit; không scale collider hoặc sprite trên tay. Áp dụng cho SpawnDrop và đồ đặt sẵn trong scene. Dùng icon ItemData nhất quán giữa túi và thế giới.
+- InventorySlotUI.cs: hạt giống dùng toàn bộ ngân sách kích thước icon, bỏ hệ số thu nhỏ 0.76.
+- WorldItemIndicator.cs và WorldItemIndicatorManager.cs: mũi tên 0.34 world unit, triệt tiêu scale không đồng đều của prefab; cùng nhịp bob; căn trên bounds sprite. Món gần nhau được nâng marker lên từng tầng thay vì ẩn bớt. Trong phạm vi 12 units, tối đa 48 marker, ưu tiên món gần người chơi.
+- DungeonHUD.cs: bảng gỗ với thanh ngang có nhãn MÁU, THỂ LỰC và số hiện tại/tối đa. Ngoài Dungeon chỉ thể lực; trong Dungeon hiện cả hai; ra ngoài tự ẩn máu. Sự kiện chỉ số và animation fill cũ được giữ.
+- PlayerHUD.prefab: lưu cấu hình chỉ báo mới.
+- Vung1.unity và các prefab có Collectable trong Assets/Prefabs: lưu kích thước hiển thị 0.56. Có bản sao scene trước khi cấu hình tại Vung1.before-item-polish.unity.
+- 11 ItemData hạt giống: thay icon giai đoạn gieo 5–7 pixel bằng sprite cụm hạt Assets/nong-pham/seeds_generic.png có sẵn, Point/Uncompressed. Giữ ID, số lượng, giá và liên kết cây. Các hạt cùng dùng icon chung; phân biệt qua tên/tooltip. Danh sách icon trước thay đổi nằm tại seed-icons-before.txt.
+
+KIỂM THỬ
+Assets/Editor/HUDPolishChecks.cs và Docs/HUD/polish-results.txt chứa các kiểm tra thực tế:
+- Thể lực ngoài nông trại, số/fill cập nhật khi tiêu hao.
+- Hạt giống và cuốc SpawnDrop, prefab legacy có scale X/Y khác nhau đều đúng kích thước.
+- Mỗi món có marker cùng chiều rộng, không đè lên chính sprite món đó; món sát nhau vẫn có marker.
+- Collider prefab legacy giữ nguyên vị trí/kích thước; icon seed dùng đủ không gian Hotbar.
+- Đồ vẫn nhặt được, indicator được hủy cùng vật phẩm.
+- Vào Dungeon hiện máu/thể lực, số máu cập nhật sau nhận sát thương.
+- Inventory giữ nguyên qua chuyển scene; về ngoài ẩn máu; không duplicate HUD.
+Toàn bộ chạy bằng save thử riêng Docs/HUD/test-save.json.
+Ảnh chạy thật 1920×1080: polish-farm.png và polish-dungeon.png.
+Phạm vi kiểm tra tập trung vào thay đổi này; không phải hồi quy mọi vũ khí, mọi NPC hoặc mọi tầng hầm.
+
+Kết quả cuối: PASS 24 kiểm tra trong Unity Play Mode. Console cuối: 0 error/warning. Marker còn được nâng để tránh đè sprite món lân cận trong cụm đồ.

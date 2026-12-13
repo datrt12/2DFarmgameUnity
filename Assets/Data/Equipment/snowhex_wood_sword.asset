@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 95e3627bb61910146b1363fe850b9c1a, type: 3}
+  m_Name: snowhex_wood_sword
+  m_EditorClassIdentifier: Assembly-CSharp::FarmDungeon.WeaponData
+  equipment: {fileID: 11400000, guid: d2959632f7a895242b6f6412deb09bac, type: 2}
+  itemID: snowhex_wood_sword
+  itemName: Kiem - Go
+  icon: {fileID: 21300000, guid: d8214444e8c58a8428fa5a75582f1169, type: 3}
+  description: Chem theo bon huong. Chuot trai / Phim cach.
+  maxStack: 1
+  collectablePrefab: {fileID: 3565834554872213939, guid: bbaa1953fbe0c614493782199a35a6ea, type: 3}
+  itemCategory: 1
+  toolType: 6
+  buyPrice: 0
+  sellPrice: 50
+  damage: 6
+  criticalChance: 0.08
+  criticalMultiplier: 2
+  attackDuration: 0.48
+  range: 1.32
+  knockback: 3.2

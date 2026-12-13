@@ -1,0 +1,6 @@
+Map: 224 x 224 tiles
+Houses: 100
+Unique IDs: 100
+Layout families: 14 residential + 3 civic
+Reachable street cells: 7757
+Errors: 0

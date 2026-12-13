@@ -1,0 +1,91 @@
+{
+  "unity": "6000.3.24f1",
+  "toolAlphaBounds": [
+    {
+      "index": 0,
+      "xmin": 9,
+      "ymin": 9,
+      "xmax": 54,
+      "ymax": 52,
+      "inAuthoredSlice": true
+    },
+    {
+      "index": 1,
+      "xmin": 73,
+      "ymin": 9,
+      "xmax": 118,
+      "ymax": 52,
+      "inAuthoredSlice": true
+    },
+    {
+      "index": 2,
+      "xmin": 137,
+      "ymin": 9,
+      "xmax": 182,
+      "ymax": 52,
+      "inAuthoredSlice": true
+    },
+    {
+      "index": 3,
+      "xmin": 201,
+      "ymin": 9,
+      "xmax": 246,
+      "ymax": 52,
+      "inAuthoredSlice": true
+    }
+  ],
+  "hoeID": "hue",
+  "canID": "watering_can",
+  "capacity": 20,
+  "growth": 1.1,
+  "dry": 256,
+  "wet": 256,
+  "shapes": 47,
+  "missingTiles": 0,
+  "rainFrames": 6,
+  "weatherConfigured": true,
+  "imports": [
+    {
+      "path": "Assets/Titemap/CocotasFarm_Starter/atlas/tools_hoe_watering_can.png",
+      "filter": "Point",
+      "compression": "Uncompressed",
+      "ppu": 16.0
+    },
+    {
+      "path": "Assets/Titemap/CocotasFarm_Starter/atlas/tilled_dry.png",
+      "filter": "Point",
+      "compression": "Uncompressed",
+      "ppu": 16.0
+    },
+    {
+      "path": "Assets/Titemap/CocotasFarm_Starter/atlas/tilled_wet.png",
+      "filter": "Point",
+      "compression": "Uncompressed",
+      "ppu": 16.0
+    },
+    {
+      "path": "Assets/Art/FarmingUpgrade/SoilDry.png",
+      "filter": "Point",
+      "compression": "Uncompressed",
+      "ppu": 16.0
+    },
+    {
+      "path": "Assets/Art/FarmingUpgrade/SoilWet.png",
+      "filter": "Point",
+      "compression": "Uncompressed",
+      "ppu": 16.0
+    },
+    {
+      "path": "Assets/Art/Rain/rain light.png",
+      "filter": "Point",
+      "compression": "Uncompressed",
+      "ppu": 16.0
+    },
+    {
+      "path": "Assets/Art/Rain/rain splash.png",
+      "filter": "Point",
+      "compression": "Uncompressed",
+      "ppu": 16.0
+    }
+  ]
+}

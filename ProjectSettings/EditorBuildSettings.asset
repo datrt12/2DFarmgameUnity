@@ -6,11 +6,20 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: a24e8f7d755d16646984421d3843fa32
+  - enabled: 1
     path: Assets/Vung1.unity
     guid: 2cda990e2423bbf4892e6590ba056729
   - enabled: 1
     path: Assets/Vung2.unity
     guid: bbdd901e1d34dc440b599d362bb0d242
+  - enabled: 1
+    path: Assets/Scenes/Dungeon.unity
+    guid: 19f605f3f19a54b4a9cb3762919b45f6
+  - enabled: 1
+    path: Assets/Scenes/TutorialIntro.unity
+    guid: a159f05dfb31367429ab2976f9420f72
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 3590b91b4603b465dbb4216d601bff33, type: 3}
   m_UseUCBPForAssetBundles: 0

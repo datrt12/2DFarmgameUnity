@@ -1,0 +1,4 @@
+PASS: authored MoneyUI layout, sprites, font, colors and enabled graphics identical in Play Mode.
+PASS: duplicate minimap Currency removed.
+PASS: money value updates on AddMoney and SetMoney events.
+PASS: Vung1 -> Vung2 keeps exactly one original MoneyUI, visible with the same instance and no duplicate minimap label.

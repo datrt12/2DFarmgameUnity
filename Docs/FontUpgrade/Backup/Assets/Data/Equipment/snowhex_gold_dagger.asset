@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 95e3627bb61910146b1363fe850b9c1a, type: 3}
+  m_Name: snowhex_gold_dagger
+  m_EditorClassIdentifier: Assembly-CSharp::FarmDungeon.WeaponData
+  equipment: {fileID: 11400000, guid: 46043c09381067a48b19abc86cbabe3e, type: 2}
+  itemID: snowhex_gold_dagger
+  itemName: "Dao g\u0103m \xB7 Gold"
+  icon: {fileID: 21300000, guid: 78053bf66206c4d489be201d4c37dd0e, type: 3}
+  description: "\u0110\xE2m nhanh, t\u1EA7m ng\u1EAFn. Nh\u1EA5n ti\u1EBFp trong
+    nh\u1ECBp \u0111\xE1nh \u0111\u1EC3 n\u1ED1i t\u1ED1i \u0111a 3 \u0111\xF2n."
+  maxStack: 1
+  collectablePrefab: {fileID: 213290750010363354, guid: ee4ba53b6c722b440916a1b108385a7d, type: 3}
+  itemCategory: 1
+  toolType: 7
+  buyPrice: 0
+  sellPrice: 800
+  damage: 14
+  criticalChance: 0.11399999
+  criticalMultiplier: 2
+  attackDuration: 0.25800002
+  range: 0.95500004
+  knockback: 1.4

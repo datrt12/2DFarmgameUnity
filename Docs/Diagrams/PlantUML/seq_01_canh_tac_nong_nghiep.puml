@@ -1,0 +1,35 @@
+@startuml
+!include _style.iuml
+autonumber "<b>[00]</b> "
+
+title BIỂU ĐỒ TUẦN TỰ — QUY TRÌNH CANH TÁC NÔNG NGHIỆP
+
+actor "Người chơi" as P
+participant "Điều khiển canh tác\n(PlayerFarmActions)" as PFA
+participant "Kiểm tra ô mục tiêu\n(FarmInteractionTarget)" as FIT
+participant "Đất & Cây trồng\n(Soil / Crop / Water)" as Farm
+participant "Túi đồ & Kỹ năng\n(Inventory / Skill)" as Inv
+
+P -> PFA : Thực hiện thao tác canh tác (Cuốc / Tưới / Gieo / Thu hoạch)
+activate PFA
+
+PFA -> FIT : Kiểm tra ô lưới, tầm với & điều kiện mùa vụ
+activate FIT
+FIT --> PFA : Xác nhận ô hợp lệ và loại hành động
+deactivate FIT
+
+PFA -> PFA : Chạy hoạt ảnh nhân vật & khóa di chuyển
+PFA -> Farm : Thực thi hành động trên ô đất\n(Cuốc đất / Tưới nước / Gieo hạt / Thu hoạch)
+activate Farm
+Farm --> PFA : Cập nhật trạng thái Tilemap & đối tượng cây trồng
+deactivate Farm
+
+PFA -> Inv : Cập nhật thể lực, hạt giống / nông sản thu được\nvà cộng điểm kinh nghiệm Nông nghiệp
+activate Inv
+Inv --> PFA : Đồng bộ Túi đồ & chỉ số kỹ năng thành công
+deactivate Inv
+
+PFA --> P : Phát hiệu ứng phản hồi & mở khóa điều khiển
+deactivate PFA
+
+@enduml

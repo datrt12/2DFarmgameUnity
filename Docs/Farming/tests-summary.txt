@@ -1,0 +1,13 @@
+Unity 6000.3.24f1 — 2026-11-22
+PASS: compilation, EditorUtility.scriptCompilationFailed=false.
+PASS: EditMode 26/26, 0 failed, 0 skipped.
+  Job 03c1f66543374346a47738557cadb173
+  Calendar/Gregorian dates, Dungeon (379 assertions / 3000 generated floors), Trading (23 assertions).
+PASS: PlayMode 8/8, 0 failed, 0 skipped; repeated after HUD placement/fill fixes.
+  Final job 5ce16e8dbef046feb1e14a69e8fa80f3
+  DungeonFarmRegressionTests and InventoryInteractionTests.
+PASS: FarmingUpgradeChecks 61/61; see runtime-results.txt.
+PASS: separate new Player.Start session restored saved farming state; see restart-results.txt.
+PASS: visual geometry and screenshots at 1280x720 and 960x540; see visual-results.txt.
+PASS: 4 authored scenes have zero Missing Script; see scene-audit.json.
+PASS: all dry/wet tile references assigned; source imports verified; see asset-audit.json.

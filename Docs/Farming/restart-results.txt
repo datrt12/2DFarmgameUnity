@@ -1,0 +1,1 @@
+PASS: New Play Mode session / new Player.Start restored wet soil, crop age=3240, planted timestamp, clock pause, capacity=20, water=14 and exactly one watering can.

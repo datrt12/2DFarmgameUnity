@@ -1,0 +1,126 @@
+BÁO CÁO TRIỂN KHAI DUNGEON — FARMGAME, UNITY 6000.3.24f1
+
+1. Chức năng đã nối vào game
+
+Dungeon dùng một scene Assets/Scenes/Dungeon.unity và chỉ dựng một tầng tại một thời điểm. Có 100 tầng, seed tái tạo, 9 phòng và hành lang rộng 3 ô, khu xuất hiện an toàn, tường có CompositeCollider2D, đá giòn, loot, thang xuống và thang về. Camera Cinemachine dùng camera/listener vốn có của Player, giới hạn theo polygon của Dungeon.
+
+Kiếm kế thừa ItemData, dùng Inventory hiện có (20 ô) và Hotbar hiện có (6 ô). Kiếm khởi đầu lấy hình chính xác từ Slice 1.png, damage 5, crit 10%, hệ số x2. Mỗi đòn khóa dữ liệu vũ khí và hướng, có wind-up / active window / recovery, không trừ energy, không gây damage hai lần lên cùng mục tiêu. Chuyển động kiếm được điều khiển bằng transform theo bốn hướng, đồng bộ hướng và trạng thái đứng của Animator Player hiện có. Có cung chém, số damage, crit màu vàng, hit flash, knockback và âm thanh tự tổng hợp.
+
+Máu và năng lượng dùng một PlayerStats trên Player tồn tại qua scene. Mặc định 100 HP / 270 energy. Thanh đỏ và xanh dọc bên phải cập nhật qua event, chỉ chạy tween ngắn khi giá trị đổi. Cuốc đất thành công tốn 2 energy; kiếm không tốn energy. Cà rốt hiện có hồi 25 HP và 45 energy qua phím R khi được chọn. Mỗi tầng bội số 5 có một phần tiếp tế dùng một lần.
+
+Quái dùng state machine Idle / Patrol / Detect / Chase / Attack / Hit / Death. BFS trên lưới tái sử dụng buffer, giới hạn 24 quái; bat bỏ qua đá nhưng vẫn ở trong vùng sàn hang. Có telegraph trước tấn công, charge, projectile của skeleton, biến thể elite, invulnerability ngắn khi bị chém, hoạt ảnh theo sprite frame, hoạt ảnh chết thu nhỏ/fade và trả về pool. Loot dùng PlayerCurrency và Collectable hiện có.
+
+Phòng đỏ bắt buộc tại 25 / 50 / 75 / 100, mỗi phòng đúng một rương. Rương có 7 frame mở, chỉ tương tác E khi gần. Trao kiếm + tiền + trạng thái claim trong cùng snapshot Save; túi đầy giữ nguyên cả hai phần thưởng; ghi đĩa thất bại hoàn tác cả Inventory lẫn Currency. Rương đã nhận giữ mở qua chuyển tầng và tải Save.
+
+Elevator mở đúng các tầng bội số 5 đã thực sự ghé, không tự mở toàn bộ các tầng trước đó. Có trở về nông trại, lên tầng trước và xuống tầng tiếp. Chuyển tầng có fade và không hồi đầy HP/energy. Khi bất tỉnh: khóa di chuyển/chém, ngã bằng transform của body, hiện màn hình, hồi 50% HP và về spawn nông trại. Phạt tiền mặc định tắt, có tỷ lệ và giới hạn cấu hình.
+
+Save v1: một profile tự lưu tại Application.persistentDataPath/farm-dungeon-v1.json; checksum SHA-256, ghi tệp tạm + Flush + File.Replace và bản .bak. Lưu inventory theo item ID, ô đang chọn, currency, vitals, seed, tầng sâu nhất, tầng gần nhất, elevator, rương, quái đã chết, đá đã vỡ, loot chưa nhặt, tiếp tế, tiến độ trading, thời gian game, đất và cây trồng. Cây vẫn tăng trưởng theo game clock khi người chơi ở Dungeon. Các bài test dùng đường dẫn riêng trong Temp/DungeonTests, không sử dụng Save thật.
+
+2. Script tạo/sửa
+
+Danh sách so với bản sao lưu nằm ở Docs/Dungeon/change-manifest.txt. Mã mới tập trung trong Assets/Script/Dungeon/:
+DungeonGenerator, DungeonDifficultyConfig, DungeonContent, DungeonManager, DungeonEntrance, DungeonDirectStart, DungeonInteraction, DungeonEnemy, DungeonProjectile, DungeonRock, TreasureChest, WeaponData, PlayerCombatController, CombatEffects, PlayerStats, DungeonPlayer, DungeonSaveData, DungeonHUD và DungeonRuntimeChecks.
+
+Editor: Assets/Editor/DungeonBuilder.cs; Assets/Editor/DungeonChecks.cs.
+Test: Assets/Tests/Editor/DungeonEditModeTests.cs; Assets/Tests/PlayMode/DungeonPlayModeTests.cs; Assets/Tests/PlayMode/DungeonFarmRegressionTests.cs; Assets/Tests/PlayMode/DungeonRestartTests.cs.
+
+Tích hợp: PlayerMovement, PlayerHeldItem, PlayerFarmActions, FarmInteractionTarget, ToolType, InventoryUI, HotBarUI, DropItem, Collectable, NPCInteraction, DialogueManager, TradingUI, CalendarUI, SceneTransition, SceneSpawnManager, CropPlant, FarmCropManager, FarmSoilManager. Không tạo Inventory hoặc loại currency mới.
+
+3. Prefab và scene
+
+Tạo Assets/Prefabs/Dungeon/Enemy.prefab và TreasureChest.prefab.
+Sửa Assets/Prefabs/Player.prefab để thêm PlayerStats, PlayerCombatController, DungeonPlayer.
+Tạo Assets/Scenes/Dungeon.unity, có DungeonManager, Grid/Ground/Solid cave, collider, Cinemachine, camera bounds và EventSystem/InputSystemUIInputModule cho menu khi EventSystem nông trại đã được unload.
+Sửa Assets/Vung1.unity: cổng Deep Mine Entrance tại (-3, 2.5), spawn dungeon-return tại (-3, 1), tích hợp Player và hợp nhất PlayerCurrency trùng. Thêm Dungeon vào EditorBuildSettings. Không sửa bố cục Vung2.
+Tạo Assets/Resources/DungeonContent.asset, Assets/Data/Dungeon/Difficulty.asset, CaveStone.asset và Sword01..Sword20.asset. Sprite/Tile/Audio đã bake trong Assets/Art/DungeonGenerated/.
+
+4. Asset đã dùng
+
+Nguồn là các tệp đã kiểm kê trong Assets/Titemap/Dugeon, không tải asset bên ngoài:
+- mine..png; mine_frost..png; mine_lava..png; mine_lava_dark..png: sàn, vách, thang, cửa và cổng.
+- darkroom_tiles..png: sàn/tường đỏ.
+- Animated Chests/Chests.png: 7 sprite mở rương.
+- Fantasy Swords 16X16 pack 1.0/sprites/Slice 1.png đến Slice 20.png: đủ 20 thiết kế kiếm. License.txt của pack ghi CC0.
+- Monsters/Green Slime..png, Bat..png, Bug..png, Skeleton..png, Shadow Brute..png: 5 họ quái, 16 frame di chuyển mỗi họ.
+- Monsters/Rock Crab..png, Lava Crab..png: hình đá giòn và đá quặng; Fireball..png: projectile.
+- Assets/Data/Item/Carrot.asset: vật phẩm hồi phục; dùng lại icon nông sản hiện có.
+
+Docs/Dungeon/asset-audit.txt ghi kích thước toàn bộ PNG. Docs/Dungeon/sprite-slices.txt ghi đường dẫn, tọa độ, kích thước và PPU từng vùng cắt. Sprite dùng bản cắt riêng Point / Uncompressed / no mipmap, giữ nguyên spritesheet gốc. Tile/kiếm/quái dùng 16 PPU; rương frame 32x32 dùng 32 PPU như nhân vật hiện có để giữ tỷ lệ hiển thị. SFX SwordSwing, SwordHit, CriticalHit, ChestOpen do mã tổng hợp, không dùng âm thanh Stardew Valley.
+
+5. Quái và thông số
+
+HP / damage / tốc độ = giá trị cơ bản của tầng nhân hệ số của từng loài:
+Cave Slime: từ tầng 1; HP x1.0, damage x1.0, speed x0.75; lao ngắn sau telegraph.
+Cave Bat: từ tầng 4; HP x0.65, damage x0.8, speed x1.45; bay qua đá và lao tới.
+Cave Insect: từ tầng 12; HP x0.85, damage x1.0, speed x1.10; tuần tra và charge.
+Skeleton: từ tầng 21; HP x1.0, damage x1.0, speed x0.85; bắn projectile.
+Shadow Brute: từ tầng 51; HP x1.20, damage x1.10, speed x1.18; charge nhanh.
+Elite: HP x1.65, damage x1.25, speed x1.10; màu vàng, thưởng tiền x3, kiếm trung gian, skeleton elite tầng sâu có loạt bắn 3 viên.
+
+Base speed tăng tuyến tính 1.25 → 2.65; attack cooldown 1.65 → 0.95 giây; phát hiện 5.5 → 9; xác suất elite 1% → 22%; số quái min(24, 6 + floor/5). Thưởng kill cơ bản 3 + floor*2 xu. Dữ liệu chính xác từng tầng nằm trong floor-balance.csv, hệ số loài trong enemies.csv.
+
+6. Kiếm
+
+Theo thứ tự Slice 1..20, damage: 5, 6, 8, 10, 12, 14, 16, 19, 22, 25, 28, 32, 36, 40, 45, 50, 57, 64, 72, 80.
+Crit tăng nội suy theo tier, tất cả hệ số crit x2. Chi tiết 20 kiếm trong weapons.csv.
+Starter (Slice 1): 5 damage / 10% crit / 10 crit damage.
+Tầng 25 (Slice 5): 12 / 12% / 24; 500–1.500 xu.
+Tầng 50 (Slice 10): 25 / 14% / 50; 2.000–5.000 xu.
+Tầng 75 (Slice 15): 45 / 16% / 90; 7.000–15.000 xu.
+Tầng 100 (Slice 20): 80 / 20% / 160; 20.000–50.000 xu.
+Attack duration 0.48 → 0.40 giây, range 1.35 → 1.65 world unit, knockback 3.5 → 5.
+
+7. Cấu hình 100 tầng
+
+1–20 EASY: base HP 15–55, damage 2–8.
+21–50 HARD: base HP 57–160, damage 8–18.
+51–80 VERY HARD: base HP 164–350, damage 18–32.
+81–100 NIGHTMARE: base HP 357–750, damage 33–65.
+Nội suy trong từng band; các band nối nhau tăng nhẹ, không giảm chỉ số. Lưới 60x48, 9 phòng, hành lang 3 ô; seed thế giới kết hợp floor để có bố cục ổn định. Kiểm tra connectivity cuối sinh tầng có thể bỏ đá nếu một cụm đá gây chia cắt. Rương chỉ tại 4 tầng bắt buộc; tầng 100 có lối hoàn thành trở về, không sinh tầng 101.
+
+8. Kiểm thử và bằng chứng
+
+Đã thực sự chạy Unity Editor qua Unity Test Framework, không chỉ kiểm tra mã nguồn:
+- EditMode: 228 điều kiện trong DungeonChecks, gồm 3.000 bản đồ (30 seed x 100 tầng), connectivity mọi ô đi được, spawn an toàn, rương, difficulty, crit 5/10, xác suất 10% trên 10.000 mẫu phân tầng, elevator, Save round-trip, trạng thái tùy chọn/empty farm, bảo vệ phiên bản Save mới hơn và fallback khi primary hỏng.
+- 26/26 NUnit EditMode tests gồm Dungeon, Calendar và Trading. Trading kiểm tra thêm 23 giao dịch/rollback/overflow.
+- InventoryInteractionTests: 7/7 PlayMode tests cũ đã qua.
+- DungeonFarmRegressionTests: đã qua bộ kiểm tra hoạt ảnh cuốc bốn hướng, gieo, thu hoạch, reach, vật cản, túi đầy và khóa thao tác UI của dự án.
+- Dungeon PlayMode: 286 điều kiện đã qua, chi tiết trong playmode-results.txt. Bao gồm va chạm chém thật 4 hướng, crit thật, energy, UI raycast/button click, 5 loại AI thật gây damage, quái đánh chết Player, scene travel, các tầng 1/10/20/25/35/50/65/75/85/100, chest claim, full bag, rollback khi ghi đĩa lỗi, load vào Player thật, giữ cây trồng và hồi sinh.
+- DungeonRestartTests đã chạy trong một phiên Play Mode mới: Player.Start khôi phục dữ liệu từ phiên trước, không chỉ đọc DTO. Chi tiết trong restart-results.txt.
+- duel-results.csv ghi đấu tự động với một quái Slime chuẩn tại từng tầng đại diện, dùng vũ khí theo giai đoạn, không crit. Đây là kiểm tra khả năng gây sát thương/hạ quái theo thông số, không thay thế đánh giá cảm giác chơi của con người.
+- floor-001.png đến floor-100.png, combat-1.png, combat-100.png và farm-return.png là ảnh chụp trong Play Mode. Đã xem và sửa vị trí HUD để không đè đồng hồ/Hotbar.
+- Tổng cộng các lượt xác nhận cuối: 36/36 NUnit/UnityTest tests qua, 0 failed, 0 skipped. test-summary.json ghi từng job và thời gian chạy. reference-audit.txt xác nhận không có Missing Script trong Player, Enemy, TreasureChest, Dungeon và Vung1; DungeonContent không có tham chiếu serialized bị mất. Console cuối không có error/warning từ lượt kiểm tra.
+
+9. Lỗi đã xử lý
+
+Hợp nhất PlayerCurrency trùng trên Player scene, giữ số dư scene 50.000 và tham chiếu tới component duy nhất.
+Chặn E dùng đồng thời cho cổng/rương/thang và NPC; chặn combat/công cụ khi có menu modal, đối thoại, Inventory hoặc Trading.
+Một nhát không đánh cùng mục tiêu nhiều lần; crit đúng 2x; kiếm không dùng energy.
+Túi đầy không claim rương một phần; ghi Save lỗi hoàn tác toàn bộ reward; chest state và balance cùng bản lưu.
+Không hồi HP khi sang tầng; damage trong transition bị từ chối; giữ elevator khi chết.
+Lưu đất/cây và game clock để trở về Dungeon không tái tạo mất tiến độ vườn.
+Sửa line-of-sight để chính viên đá bị đánh không chặn hit vào nó.
+Tạo sprite trắng riêng cho Image Filled để thanh máu/năng lượng thật sự hiển thị tỷ lệ.
+Sửa tên hàm static Reset để Unity không gọi nhầm như MonoBehaviour Reset.
+Thêm cờ hasFarm/hasGameTime vì JsonUtility ghi object inline rỗng khi tham chiếu null; giữ khác biệt giữa chưa có snapshot và một vườn cố ý trống. Không tự fallback bản cũ khi Save chính thuộc phiên bản game mới hơn.
+Giữ nguyên spawn game mới ở (-7, 2.5); spawn có tên dungeon-return chỉ dùng khi có yêu cầu chuyển scene tương ứng.
+Thêm EventSystem trong Dungeon; kiểm tra nút entrance/elevator bằng PointerEventData và raycast UI.
+Giữ nguyên bộ draw seed cho các spawn đã chết để không đổi loại/elite của quái còn sống khi quay lại tầng. Khi rollback reward, giữ identity của floor/drop record để callback của Collectable không bị trỏ tới dữ liệu cũ và gây nhân đôi loot.
+Ẩn thông tin vũ khí/tầng/máu khi Inventory hoặc modal mở để không đè lên UI; đã kiểm tra lại trong bài fresh-session reload.
+
+10. Giới hạn thực tế
+
+Chưa chạy một chiến dịch 100 tầng liên tục bằng thao tác tay. Cân bằng hiện dựa trên thông số và đấu tự động từng quái; cần người chơi đánh giá đám đông, nhịp độ và độ khó cuối game.
+Chưa có benchmark 60 FPS trên PC tầm trung hoặc build Windows độc lập; không coi kết quả Editor là xác nhận hiệu năng bản phát hành.
+Hoạt ảnh quái dùng sprite frame timer; hoạt ảnh chết dùng thu nhỏ/fade. Kiếm dùng transform swing. Không có bộ spritesheet nhân vật chém hoặc gục riêng để thay toàn bộ dáng người.
+Dự án đang dùng render pipeline hiện có; không thêm URP chỉ để tạo đèn đỏ. Phòng kho báu có màu đỏ từ asset.
+Save hiện có một profile tự động, chưa có giao diện nhiều save slot/new game. Thêm trường dữ liệu trong tương lai cần giữ version/migration.
+Đất trống được khôi phục với timer hoàn nguyên được khởi động lại; cây trồng giữ tuổi và tiếp tục tăng trưởng theo clock. Vật phẩm đặt sẵn ngoài Dungeon chưa có hệ thống scene-wide persistent ID riêng.
+Một số nhãn Dungeon dùng tiếng Anh hoặc tiếng Việt không dấu để tránh phụ thuộc font mới. Đá quặng hiện trả Cave Stone; chưa có chuỗi chế tạo/quặng riêng.
+Không thay đổi hay reset các phần đang sửa dở từ trước trong Git. Bản sao lưu nằm ở Docs/Dungeon/Backup/pre-dungeon.zip, pre-dungeon.patch và Vung1-live.unity.
+
+11. Mở và chơi
+
+Không cần gắn component thủ công: bộ authoring đã chạy và asset/scene đã được lưu. Mở Assets/Vung1.unity rồi Play. Đi tới cổng hầm ở (-3, 2.5), nhấn E, chọn tầng 1 hoặc elevator đã mở.
+Nhấn Tab để mở Inventory; kéo kiếm vào một trong 6 ô đầu nếu Hotbar đã đầy vật phẩm cũ. Dùng 1–6 để chọn kiếm; chuột trái hướng theo con trỏ hoặc Space hướng đang nhìn. E dùng rương/thang/thang máy. Chọn cà rốt và R để hồi phục. Esc đóng menu.
+Muốn tái tạo các asset đã bake: FarmGame > Dungeon > Build and Integrate trong Edit Mode (idempotent, giữ GUID các asset dữ liệu). Kiểm tra EditMode bằng FarmGame > Dungeon > Run EditMode Validation; PlayMode qua Window > General > Test Runner, chọn DungeonPlayModeTests và DungeonFarmRegressionTests. Chạy DungeonRestartTests trong một phiên Play Mode riêng sau DungeonPlayModeTests để kiểm tra đọc Save bằng Player.Start mới.

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 707c5d3807643ef448927b1966877d29, type: 3}
+  m_Name: snowhex_silver_axe
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  equipment: {fileID: 11400000, guid: 62c41cbf6e118554ea641ceb30e18c48, type: 2}
+  itemID: snowhex_silver_axe
+  itemName: Riu - Bac
+  icon: {fileID: 21300000, guid: 0a2a1947f93d0cb4d9e1ac29fbb96f19, type: 3}
+  description: Chat cay va goc cay co the khai thac.
+  maxStack: 1
+  collectablePrefab: {fileID: 6277145107613510374, guid: cdd622ae9df7e284e8bb14f4c44dc7ff, type: 3}
+  itemCategory: 1
+  toolType: 3
+  buyPrice: 0
+  sellPrice: 450

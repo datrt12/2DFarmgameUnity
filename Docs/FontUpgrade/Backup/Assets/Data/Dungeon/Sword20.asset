@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 95e3627bb61910146b1363fe850b9c1a, type: 3}
+  m_Name: Sword20
+  m_EditorClassIdentifier: Assembly-CSharp::FarmDungeon.WeaponData
+  itemID: dungeon_sword_20
+  itemName: Deep Mine Sword 20
+  icon: {fileID: 21300000, guid: cf7ae44bcdadaf947a1264bee686bbd2, type: 3}
+  description: 'Physical | Short range
+
+    Damage: 80 | Critical: 20 % | x2
+
+    Attack:
+    0.40s | Knockback: 5.0
+
+    Left click / Space. Normal attacks cost no energy.'
+  maxStack: 1
+  collectablePrefab: {fileID: 0}
+  itemCategory: 1
+  toolType: 6
+  buyPrice: 0
+  sellPrice: 0
+  damage: 80
+  criticalChance: 0.2
+  criticalMultiplier: 2
+  attackDuration: 0.4
+  range: 1.65
+  knockback: 5

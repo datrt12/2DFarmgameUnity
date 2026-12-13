@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f88bae5dbbee7db46a3c01dc988b41b5, type: 3}
+  m_Name: snowhex_diamond_pickaxe_recipe
+  m_EditorClassIdentifier: Assembly-CSharp::TradeOffer
+  minimumDungeonFloor: 51
+  id: snowhex_diamond_pickaxe_recipe
+  displayName: Nang cap Cuoc chim - Kim cuong
+  description: 'Vang -> Kim cuong
+
+    Hieu qua: 9 -> 13
+
+    The luc: 4 -> 5
+
+    Thoi
+    gian: 0.62s -> 0.58s
+
+    Tam: 2.0 -> 2.1'
+  active: 1
+  inputs:
+  - item: {fileID: 11400000, guid: 4a6f81cb998b294469a81d6d0fdc2b34, type: 2}
+    quantity: 1
+  - item: {fileID: 11400000, guid: a3603ac8df423754694c26a54a5ad55d, type: 2}
+    quantity: 12
+  - item: {fileID: 11400000, guid: eb648f7c1bc77184e978c230f622d285, type: 2}
+    quantity: 2
+  outputs:
+  - item: {fileID: 11400000, guid: c1f735d3c5f8f4e46906ab654fb9843b, type: 2}
+    quantity: 1
+  moneyCost: 5000
+  moneyReward: 0
+  useLimit: 0

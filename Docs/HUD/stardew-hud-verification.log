@@ -1,0 +1,17 @@
+﻿=== Stardew Valley HUD Live Play Mode Verification (2026-12-01 10:27:42) ===
+[PASS] StardewHUDController booted on Farm (Vung1)
+[PASS] DateTimeHUD displays live in-game Date & AM/PM Clock — Date='CN. 1', Time='9:50 am'
+[PASS] CurrencyHUD updates live from PlayerCurrency — Shown='53,307', Expected='53,307'
+[PASS] Farm HUD shows EnergyBar and hides HealthBar
+[PASS] EnergyBar fill reflects real PlayerStats energy (187/270) — Fill=0.693, Readout=187/270
+[PASS] Inventory UI & Hotbar untouched
+[PASS] Legacy left Player Information panel removed/hidden
+[PASS] DateTime+Currency HUD anchored at TOP-LEFT — anchor=(0.00, 1.00), posX=14.0
+[PASS] Minimap stays at TOP-RIGHT — anchor=(1.00, 1.00), posX=1902.0
+[PASS] Top-Left Clock HUD and Top-Right Minimap do not overlap
+[PASS] Dungeon HUD reveals HealthBar alongside EnergyBar
+[PASS] HealthBar positioned to the LEFT of EnergyBar — healthX=1814.0, energyX=1874.0
+[PASS] HealthBar fill reflects real PlayerStats HP (65/100) — Fill=0.650, Readout=65/100
+[PASS] Energy value preserved across Farm -> Dungeon travel — Energy=187
+[PASS] Leaving Dungeon hides HealthBar and keeps EnergyBar visible
+=== STARDEW HUD SUMMARY: 15 PASSED, 0 FAILED ===

@@ -1,0 +1,19 @@
+PASS: 17 checks
+Day lasts exactly 1200 real seconds; sunset 18:00
+Day growth multiplier is 1.0
+Midnight wraps 24-hour clock and increments day
+Night lasts exactly 600 real seconds; full cycle 1800 seconds
+Full cycle gives 1200 day + 720 night growth seconds
+Frame spanning sunset splits growth bonus correctly
+Frame spanning sunrise splits growth bonus correctly
+Large advance handles ten cycles and day rollovers
+Minute formatting never rounds forward before sunset
+Invalid and negative deltas leave clock unchanged
+Day crop has not advanced after nine seconds
+Day crop advances after ten seconds
+Night crop gains thirty growth seconds in twenty-five real seconds (+20%)
+Final maturation delay remains required
+Night bonus also applies to final maturation delay
+Persistent clock HUD and atmosphere are connected
+Atmosphere does not intercept farming input
+PASS: Vung1 -> Vung2 preserves 22:00 with exactly one clock and HUD

@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f88bae5dbbee7db46a3c01dc988b41b5, type: 3}
+  m_Name: snowhex_silver_sword_recipe
+  m_EditorClassIdentifier: Assembly-CSharp::TradeOffer
+  minimumDungeonFloor: 21
+  id: snowhex_silver_sword_recipe
+  displayName: Nang cap Kiem - Bac
+  description: 'Dong -> Bac
+
+    Hieu qua: 9 -> 15
+
+    The luc: 3 -> 4
+
+    Thoi
+    gian: 0.50s -> 0.48s
+
+    Tam: 1.2 -> 1.2'
+  active: 1
+  inputs:
+  - item: {fileID: 11400000, guid: a68971fdfb9b5d7419154d6aa2d89163, type: 2}
+    quantity: 1
+  - item: {fileID: 11400000, guid: 5b6fa66021e4844409da3672415a1323, type: 2}
+    quantity: 8
+  - item: {fileID: 11400000, guid: eb648f7c1bc77184e978c230f622d285, type: 2}
+    quantity: 2
+  outputs:
+  - item: {fileID: 11400000, guid: 5c879fbe00633a946bfd7bd2308e2662, type: 2}
+    quantity: 1
+  moneyCost: 900
+  moneyReward: 0
+  useLimit: 0

@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="4" result="Passed" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-04 04:05:32Z" end-time="2026-11-04 04:05:44Z" duration="12.4364959">
+  <test-suite type="TestSuite" id="1027" name="FarmGame" fullname="FarmGame" runstate="Runnable" testcasecount="18" result="Passed" start-time="2026-11-04 04:05:32Z" end-time="2026-11-04 04:05:44Z" duration="12.436496" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1023" name="AmbientWildlife.PlayModeTests.dll" fullname="D:/Game Nong Trai/FarmGame/Temp/TownValidationProject/Library/ScriptAssemblies/AmbientWildlife.PlayModeTests.dll" runstate="Runnable" testcasecount="18" result="Passed" start-time="2026-11-04 04:05:32Z" end-time="2026-11-04 04:05:44Z" duration="12.429338" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="18292" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestFixture" id="1001" name="AmbientWildlifeTests" fullname="AmbientWildlifeTests" classname="AmbientWildlifeTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-04 04:05:32Z" end-time="2026-11-04 04:05:44Z" duration="12.427737" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1004" name="EncountersAppearAutomaticallyOverTime" fullname="AmbientWildlifeTests.EncountersAppearAutomaticallyOverTime" methodname="EncountersAppearAutomaticallyOverTime" classname="AmbientWildlifeTests" runstate="Runnable" seed="1317920827" result="Passed" start-time="2026-11-04 04:05:32Z" end-time="2026-11-04 04:05:36Z" duration="4.434853" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[Cinemachine Vùng 2 đã Follow Player!
+Cinemachine Vùng 2 đã Follow Player!
+Cinemachine Vùng 2 đã Follow Player!
+Item: Beetroot
+Giá mua: 600 Xu
+Giá bán: 700 Xu
+Đã cuốc đất tại (-11, -7, 0)
+Đã trồng Cà rốt tại (-11, -7, 0)
+Đã cuốc đất tại (-11, -6, 0)
+Đã trồng Cà rốt tại (-11, -6, 0)
+Đã cuốc đất tại (-9, -7, 0)
+Đã trồng Cà rốt tại (-9, -7, 0)
+Đã cuốc đất tại (-9, -6, 0)
+Đã trồng Cà rốt tại (-9, -6, 0)
+Đã cuốc đất tại (-7, -7, 0)
+Đã trồng Cà rốt tại (-7, -7, 0)
+Đã cuốc đất tại (-7, -6, 0)
+Đã trồng Cà rốt tại (-7, -6, 0)
+]]></output>
+        </test-case>
+        <test-case id="1005" name="GroundAvoidsWaterGapsAndSolidObstacles" fullname="AmbientWildlifeTests.GroundAvoidsWaterGapsAndSolidObstacles" methodname="GroundAvoidsWaterGapsAndSolidObstacles" classname="AmbientWildlifeTests" runstate="Runnable" seed="185593363" result="Passed" start-time="2026-11-04 04:05:36Z" end-time="2026-11-04 04:05:36Z" duration="0.009815" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1002" name="Vung1HasWorkingEncounters" fullname="AmbientWildlifeTests.Vung1HasWorkingEncounters" methodname="Vung1HasWorkingEncounters" classname="AmbientWildlifeTests" runstate="Runnable" seed="2066150492" result="Passed" start-time="2026-11-04 04:05:36Z" end-time="2026-11-04 04:05:40Z" duration="3.897491" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[Cinemachine Vùng 2 đã Follow Player!
+Cinemachine Vùng 2 đã Follow Player!
+Cinemachine Vùng 2 đã Follow Player!
+Item: Beetroot
+Giá mua: 600 Xu
+Giá bán: 700 Xu
+Đã cuốc đất tại (-11, -7, 0)
+Đã trồng Cà rốt tại (-11, -7, 0)
+Đã cuốc đất tại (-11, -6, 0)
+Đã trồng Cà rốt tại (-11, -6, 0)
+Đã cuốc đất tại (-9, -7, 0)
+Đã trồng Cà rốt tại (-9, -7, 0)
+Đã cuốc đất tại (-9, -6, 0)
+Đã trồng Cà rốt tại (-9, -6, 0)
+Đã cuốc đất tại (-7, -7, 0)
+Đã trồng Cà rốt tại (-7, -7, 0)
+Đã cuốc đất tại (-7, -6, 0)
+Đã trồng Cà rốt tại (-7, -6, 0)
+Cinemachine Vùng 2 đã Follow Player!
+]]></output>
+        </test-case>
+        <test-case id="1003" name="Vung2HasWorkingEncounters" fullname="AmbientWildlifeTests.Vung2HasWorkingEncounters" methodname="Vung2HasWorkingEncounters" classname="AmbientWildlifeTests" runstate="Runnable" seed="1567830280" result="Passed" start-time="2026-11-04 04:05:40Z" end-time="2026-11-04 04:05:44Z" duration="4.073918" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[Cinemachine Vùng 2 đã Follow Player!
+Cinemachine Vùng 2 đã Follow Player!
+Cinemachine Vùng 2 đã Follow Player!
+Cinemachine Vùng 2 đã Follow Player!
+Item: Beetroot
+Giá mua: 600 Xu
+Giá bán: 700 Xu
+Đã cuốc đất tại (-11, -7, 0)
+Đã trồng Cà rốt tại (-11, -7, 0)
+Đã cuốc đất tại (-11, -6, 0)
+Đã trồng Cà rốt tại (-11, -6, 0)
+Đã cuốc đất tại (-9, -7, 0)
+Đã trồng Cà rốt tại (-9, -7, 0)
+Đã cuốc đất tại (-9, -6, 0)
+Đã trồng Cà rốt tại (-9, -6, 0)
+Đã cuốc đất tại (-7, -7, 0)
+Đã trồng Cà rốt tại (-7, -7, 0)
+Đã cuốc đất tại (-7, -6, 0)
+Đã trồng Cà rốt tại (-7, -6, 0)
+<b><color=#2EA3FF>MCP-FOR-UNITY</color></b>: [TestRunnerNoThrottle] Restored Interaction Mode after test run.
+Saving results to: C:/Users/ADMIN/AppData/LocalLow/DefaultCompany/FarmGame\TestResults.xml
+]]></output>
+        </test-case>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

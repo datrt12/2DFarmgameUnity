@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7108edbd8fd0e4441a06c34ac3028d15, type: 3}
+  m_Name: snowhex_crimson_shovel_definition
+  m_EditorClassIdentifier: Assembly-CSharp::ToolDefinition
+  item: {fileID: 11400000, guid: 8d515281a904c284b93cea7616f2623f, type: 2}
+  kind: 5
+  tier: 5
+  power: 18
+  stamina: 2
+  duration: 0.445
+  reach: 2
+  areaRadius: 0
+  visualLength: 0.78
+  grip: {x: 0.15, y: 0.15}
+  rarity: {r: 0.5738039, g: 0.17262746, b: 0.31607845, a: 1}
+  impact: {fileID: 8300000, guid: 80eb0b8c6af130d4488fdf2a93853027, type: 3}

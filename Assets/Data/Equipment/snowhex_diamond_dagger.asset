@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 95e3627bb61910146b1363fe850b9c1a, type: 3}
+  m_Name: snowhex_diamond_dagger
+  m_EditorClassIdentifier: Assembly-CSharp::FarmDungeon.WeaponData
+  equipment: {fileID: 11400000, guid: 7ab6d29a76ffc7a449fe791070a85c5f, type: 2}
+  itemID: snowhex_diamond_dagger
+  itemName: Dao gam - Kim cuong
+  icon: {fileID: 21300000, guid: 5cca154b8a908424dac5d4b16a153b54, type: 3}
+  description: Dam nhanh, tam ngan. Nhan tiep trong nhip danh de noi toi da 3 don.
+  maxStack: 1
+  collectablePrefab: {fileID: 414414581471964079, guid: 2e4354abceba64a4e8929e6aafc52110, type: 3}
+  itemCategory: 1
+  toolType: 7
+  buyPrice: 0
+  sellPrice: 1250
+  damage: 29
+  criticalChance: 0.252
+  criticalMultiplier: 2.25
+  attackDuration: 0.232
+  range: 1.08
+  knockback: 1.5

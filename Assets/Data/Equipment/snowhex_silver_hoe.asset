@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 707c5d3807643ef448927b1966877d29, type: 3}
+  m_Name: snowhex_silver_hoe
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  equipment: {fileID: 11400000, guid: fc6da7ef3d8e01347a3fc18c0f010d6a, type: 2}
+  itemID: snowhex_silver_hoe
+  itemName: Cuoc dat - Bac
+  icon: {fileID: 21300000, guid: 5ea5cf44a554042498cc5f1a83f09db7, type: 3}
+  description: Cuoc dat hop le. Giu chuot trai roi tha de cuoc rong tu cap Bac.
+  maxStack: 1
+  collectablePrefab: {fileID: 6714398703815636827, guid: c0b0ff116bf86ea4c95c21b4bb09a2ac, type: 3}
+  itemCategory: 1
+  toolType: 1
+  buyPrice: 0
+  sellPrice: 450

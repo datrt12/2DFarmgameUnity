@@ -1,0 +1,7 @@
+Assets/Prefabs/Player.prefab: no missing scripts
+Assets/Prefabs/Dungeon/Enemy.prefab: no missing scripts
+Assets/Prefabs/Dungeon/TreasureChest.prefab: no missing scripts
+Assets/Scenes/Dungeon.unity: no missing scripts
+Assets/Vung1.unity: no missing scripts
+DungeonContent: no unresolved serialized references
+All required DungeonContent scalar references populated.

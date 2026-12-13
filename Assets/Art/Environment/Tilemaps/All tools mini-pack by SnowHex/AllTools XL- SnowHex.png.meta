@@ -1,0 +1,2314 @@
+fileFormatVersion: 2
+guid: 4161e80f75b6539429e204ec47b1a5ab
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7175510402520853205
+    second: AllTools XL- SnowHex_0
+  - first:
+      213: -6096079877913606472
+    second: AllTools XL- SnowHex_1
+  - first:
+      213: 3032421894126447423
+    second: AllTools XL- SnowHex_2
+  - first:
+      213: 7542724068052285565
+    second: AllTools XL- SnowHex_3
+  - first:
+      213: -4395209667177013542
+    second: AllTools XL- SnowHex_4
+  - first:
+      213: -8517041662586368544
+    second: AllTools XL- SnowHex_5
+  - first:
+      213: 1291116559894582920
+    second: AllTools XL- SnowHex_6
+  - first:
+      213: -3012080675880489856
+    second: AllTools XL- SnowHex_7
+  - first:
+      213: 5980451565489496019
+    second: AllTools XL- SnowHex_8
+  - first:
+      213: -1711168638718746995
+    second: AllTools XL- SnowHex_9
+  - first:
+      213: 5069571467651867277
+    second: AllTools XL- SnowHex_10
+  - first:
+      213: 2057588762372915321
+    second: AllTools XL- SnowHex_11
+  - first:
+      213: 3365346363958390271
+    second: AllTools XL- SnowHex_12
+  - first:
+      213: -2310862403023606514
+    second: AllTools XL- SnowHex_13
+  - first:
+      213: -5016395841086205931
+    second: AllTools XL- SnowHex_14
+  - first:
+      213: 5070237121041094940
+    second: AllTools XL- SnowHex_15
+  - first:
+      213: -5721166671802642293
+    second: AllTools XL- SnowHex_16
+  - first:
+      213: 4926304362752954316
+    second: AllTools XL- SnowHex_17
+  - first:
+      213: -7414699591728236754
+    second: AllTools XL- SnowHex_18
+  - first:
+      213: 1518763214348233337
+    second: AllTools XL- SnowHex_19
+  - first:
+      213: -7937527744932126026
+    second: AllTools XL- SnowHex_20
+  - first:
+      213: 7526941263871311131
+    second: AllTools XL- SnowHex_21
+  - first:
+      213: -6029296202305911850
+    second: AllTools XL- SnowHex_22
+  - first:
+      213: -3595393508876321474
+    second: AllTools XL- SnowHex_23
+  - first:
+      213: 14404859602971486
+    second: AllTools XL- SnowHex_24
+  - first:
+      213: 3428000148272309156
+    second: AllTools XL- SnowHex_25
+  - first:
+      213: 4670053655024873160
+    second: AllTools XL- SnowHex_26
+  - first:
+      213: -1608750237950628614
+    second: AllTools XL- SnowHex_27
+  - first:
+      213: -3408683243363935788
+    second: AllTools XL- SnowHex_28
+  - first:
+      213: 9136453500349997723
+    second: AllTools XL- SnowHex_29
+  - first:
+      213: -3862335306348058117
+    second: AllTools XL- SnowHex_30
+  - first:
+      213: 4476116061752104415
+    second: AllTools XL- SnowHex_31
+  - first:
+      213: -8139972184261507007
+    second: AllTools XL- SnowHex_32
+  - first:
+      213: 5360229099467980814
+    second: AllTools XL- SnowHex_33
+  - first:
+      213: 2885936705315106175
+    second: AllTools XL- SnowHex_34
+  - first:
+      213: 5079136430862773871
+    second: AllTools XL- SnowHex_35
+  - first:
+      213: -2426938459506678521
+    second: AllTools XL- SnowHex_36
+  - first:
+      213: 1425783421326780187
+    second: AllTools XL- SnowHex_37
+  - first:
+      213: 4200962985442201586
+    second: AllTools XL- SnowHex_38
+  - first:
+      213: -3588901138695156564
+    second: AllTools XL- SnowHex_39
+  - first:
+      213: -7613924529478870788
+    second: AllTools XL- SnowHex_40
+  - first:
+      213: 6498128472357516551
+    second: AllTools XL- SnowHex_41
+  - first:
+      213: 4508493043236521819
+    second: AllTools XL- SnowHex_42
+  - first:
+      213: 631221787222561374
+    second: AllTools XL- SnowHex_43
+  - first:
+      213: 1062282634621576383
+    second: AllTools XL- SnowHex_44
+  - first:
+      213: -2688207114485322011
+    second: AllTools XL- SnowHex_45
+  - first:
+      213: -3397366550259444313
+    second: AllTools XL- SnowHex_46
+  - first:
+      213: -2998672568397893573
+    second: AllTools XL- SnowHex_47
+  - first:
+      213: 5583319088305634706
+    second: AllTools XL- SnowHex_48
+  - first:
+      213: 3139142834463089926
+    second: AllTools XL- SnowHex_49
+  - first:
+      213: 4525136311232394922
+    second: AllTools XL- SnowHex_50
+  - first:
+      213: -422238265299333971
+    second: AllTools XL- SnowHex_51
+  - first:
+      213: -5996542333105672340
+    second: AllTools XL- SnowHex_52
+  - first:
+      213: 4737008894597859992
+    second: AllTools XL- SnowHex_53
+  - first:
+      213: -2794277093507273509
+    second: AllTools XL- SnowHex_54
+  - first:
+      213: -5443792879512034455
+    second: AllTools XL- SnowHex_55
+  - first:
+      213: 5728523670557946780
+    second: AllTools XL- SnowHex_56
+  - first:
+      213: -907437232804242148
+    second: AllTools XL- SnowHex_57
+  - first:
+      213: 6782339049033920386
+    second: AllTools XL- SnowHex_58
+  - first:
+      213: 7782208635150438291
+    second: AllTools XL- SnowHex_59
+  - first:
+      213: -8032368015563721921
+    second: AllTools XL- SnowHex_60
+  - first:
+      213: 1077674546121788204
+    second: AllTools XL- SnowHex_61
+  - first:
+      213: -395102611535092725
+    second: AllTools XL- SnowHex_62
+  - first:
+      213: 3497607169159737528
+    second: AllTools XL- SnowHex_63
+  - first:
+      213: -6658718645207227187
+    second: AllTools XL- SnowHex_64
+  - first:
+      213: 5245087966960428045
+    second: AllTools XL- SnowHex_65
+  - first:
+      213: 956379586428911255
+    second: AllTools XL- SnowHex_66
+  - first:
+      213: -1652777636114966408
+    second: AllTools XL- SnowHex_67
+  - first:
+      213: -5902653555915211166
+    second: AllTools XL- SnowHex_68
+  - first:
+      213: 44365695342067643
+    second: AllTools XL- SnowHex_69
+  - first:
+      213: -4686773208719863270
+    second: AllTools XL- SnowHex_70
+  - first:
+      213: -5620134184101258253
+    second: AllTools XL- SnowHex_71
+  - first:
+      213: -1055823018007557639
+    second: AllTools XL- SnowHex_72
+  - first:
+      213: -9026091912396673127
+    second: AllTools XL- SnowHex_73
+  - first:
+      213: 6467071134845936371
+    second: AllTools XL- SnowHex_74
+  - first:
+      213: 8855157744191667945
+    second: AllTools XL- SnowHex_75
+  - first:
+      213: 5862236648312480667
+    second: AllTools XL- SnowHex_76
+  - first:
+      213: -2404003215733061668
+    second: AllTools XL- SnowHex_77
+  - first:
+      213: 1090012623677097784
+    second: AllTools XL- SnowHex_78
+  - first:
+      213: 6575281107039556030
+    second: AllTools XL- SnowHex_79
+  - first:
+      213: -5453416333526598256
+    second: AllTools XL- SnowHex_80
+  - first:
+      213: 1582674787514567794
+    second: AllTools XL- SnowHex_81
+  - first:
+      213: -7004204496541437549
+    second: AllTools XL- SnowHex_82
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_0
+      rect:
+        serializedVersion: 2
+        x: 1639
+        y: 8199
+        width: 642
+        height: 642
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5da206091b8849360800000000000000
+      internalID: 7175510402520853205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_1
+      rect:
+        serializedVersion: 2
+        x: 1619
+        y: 8039
+        width: 502
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b68d8246af566ba0800000000000000
+      internalID: -6096079877913606472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_2
+      rect:
+        serializedVersion: 2
+        x: 1319
+        y: 7639
+        width: 282
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3b268075a3551a20800000000000000
+      internalID: 3032421894126447423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_3
+      rect:
+        serializedVersion: 2
+        x: 1639
+        y: 7359
+        width: 642
+        height: 642
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d78bb0ba3932da860800000000000000
+      internalID: 7542724068052285565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_4
+      rect:
+        serializedVersion: 2
+        x: 2419
+        y: 7359
+        width: 642
+        height: 642
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ade1d8238141103c0800000000000000
+      internalID: -4395209667177013542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_5
+      rect:
+        serializedVersion: 2
+        x: 3239
+        y: 7399
+        width: 602
+        height: 602
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ed465cabb36dc980800000000000000
+      internalID: -8517041662586368544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_6
+      rect:
+        serializedVersion: 2
+        x: 3979
+        y: 7399
+        width: 642
+        height: 562
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 886142caba7fae110800000000000000
+      internalID: 1291116559894582920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_7
+      rect:
+        serializedVersion: 2
+        x: 4759
+        y: 7399
+        width: 642
+        height: 562
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08c235f7590f236d0800000000000000
+      internalID: -3012080675880489856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_8
+      rect:
+        serializedVersion: 2
+        x: 1619
+        y: 7079
+        width: 462
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3df1e655305def250800000000000000
+      internalID: 5980451565489496019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_9
+      rect:
+        serializedVersion: 2
+        x: 1319
+        y: 6679
+        width: 282
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8e51627035b048e0800000000000000
+      internalID: -1711168638718746995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_10
+      rect:
+        serializedVersion: 2
+        x: 1639
+        y: 6399
+        width: 642
+        height: 642
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8268dcd36cba5640800000000000000
+      internalID: 5069571467651867277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_11
+      rect:
+        serializedVersion: 2
+        x: 2419
+        y: 6399
+        width: 642
+        height: 642
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 970c21be3160e8c10800000000000000
+      internalID: 2057588762372915321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_12
+      rect:
+        serializedVersion: 2
+        x: 3239
+        y: 6439
+        width: 602
+        height: 602
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffd64e900bc14be20800000000000000
+      internalID: 3365346363958390271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_13
+      rect:
+        serializedVersion: 2
+        x: 3979
+        y: 6439
+        width: 642
+        height: 582
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0de8fe43ea2eefd0800000000000000
+      internalID: -2310862403023606514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_14
+      rect:
+        serializedVersion: 2
+        x: 4759
+        y: 6439
+        width: 642
+        height: 562
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5105f4f7f8e226ab0800000000000000
+      internalID: -5016395841086205931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_15
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 6199
+        width: 62
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1957ae5cc91d5640800000000000000
+      internalID: 5070237121041094940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_16
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 6199
+        width: 62
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b80566a59355a90b0800000000000000
+      internalID: -5721166671802642293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_17
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 6199
+        width: 62
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccfc85d97bfbd5440800000000000000
+      internalID: 4926304362752954316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_18
+      rect:
+        serializedVersion: 2
+        x: 1059
+        y: 6199
+        width: 22
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e27fdce8102b91990800000000000000
+      internalID: -7414699591728236754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_19
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 6199
+        width: 22
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97a2821c81bb31510800000000000000
+      internalID: 1518763214348233337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_20
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 6199
+        width: 22
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b26380229c38d190800000000000000
+      internalID: -7937527744932126026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_21
+      rect:
+        serializedVersion: 2
+        x: 1619
+        y: 6119
+        width: 342
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1d77463331157860800000000000000
+      internalID: 7526941263871311131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_22
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 5679
+        width: 322
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d3c1ff6c03a35ca0800000000000000
+      internalID: -6029296202305911850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_23
+      rect:
+        serializedVersion: 2
+        x: 1399
+        y: 5839
+        width: 82
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3d7ea327a89a1ec0800000000000000
+      internalID: -3595393508876321474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_24
+      rect:
+        serializedVersion: 2
+        x: 1639
+        y: 5439
+        width: 642
+        height: 642
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5bacabb42d233000800000000000000
+      internalID: 14404859602971486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_25
+      rect:
+        serializedVersion: 2
+        x: 2419
+        y: 5439
+        width: 642
+        height: 642
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a3e1c7f8f3b29f20800000000000000
+      internalID: 3428000148272309156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_26
+      rect:
+        serializedVersion: 2
+        x: 3239
+        y: 5479
+        width: 602
+        height: 602
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cea5c56e0d5fc040800000000000000
+      internalID: 4670053655024873160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_27
+      rect:
+        serializedVersion: 2
+        x: 3979
+        y: 5479
+        width: 642
+        height: 582
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afca0ae9e229ca9e0800000000000000
+      internalID: -1608750237950628614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_28
+      rect:
+        serializedVersion: 2
+        x: 4759
+        y: 5479
+        width: 642
+        height: 562
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d9577f66ace1b0d0800000000000000
+      internalID: -3408683243363935788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_29
+      rect:
+        serializedVersion: 2
+        x: 1619
+        y: 5159
+        width: 562
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b926c333d043bce70800000000000000
+      internalID: 9136453500349997723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_30
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 4719
+        width: 322
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf9acad908a366ac0800000000000000
+      internalID: -3862335306348058117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_31
+      rect:
+        serializedVersion: 2
+        x: 1319
+        y: 4879
+        width: 82
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd5972ab7db5e1e30800000000000000
+      internalID: 4476116061752104415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_32
+      rect:
+        serializedVersion: 2
+        x: 1639
+        y: 4479
+        width: 642
+        height: 642
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14848830d62090f80800000000000000
+      internalID: -8139972184261507007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_33
+      rect:
+        serializedVersion: 2
+        x: 2419
+        y: 4479
+        width: 642
+        height: 642
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e00408c57fb536a40800000000000000
+      internalID: 5360229099467980814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_34
+      rect:
+        serializedVersion: 2
+        x: 3239
+        y: 4519
+        width: 602
+        height: 602
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7d6194a428ec0820800000000000000
+      internalID: 2885936705315106175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_35
+      rect:
+        serializedVersion: 2
+        x: 3979
+        y: 4519
+        width: 642
+        height: 582
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6e22576ca7bc7640800000000000000
+      internalID: 5079136430862773871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_36
+      rect:
+        serializedVersion: 2
+        x: 4759
+        y: 4519
+        width: 642
+        height: 562
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 705ee5d5458c15ed0800000000000000
+      internalID: -2426938459506678521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_37
+      rect:
+        serializedVersion: 2
+        x: 3239
+        y: 4119
+        width: 362
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b17e2d2b77669c310800000000000000
+      internalID: 1425783421326780187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_38
+      rect:
+        serializedVersion: 2
+        x: 3259
+        y: 3959
+        width: 242
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ffc8ddd391dc4a30800000000000000
+      internalID: 4200962985442201586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_39
+      rect:
+        serializedVersion: 2
+        x: 1239
+        y: 3599
+        width: 322
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cac841edd69a13ec0800000000000000
+      internalID: -3588901138695156564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_40
+      rect:
+        serializedVersion: 2
+        x: 1619
+        y: 3479
+        width: 362
+        height: 402
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf857c11bf7e55690800000000000000
+      internalID: -7613924529478870788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_41
+      rect:
+        serializedVersion: 2
+        x: 2259
+        y: 3499
+        width: 362
+        height: 362
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 705b8b3ca6dfd2a50800000000000000
+      internalID: 6498128472357516551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_42
+      rect:
+        serializedVersion: 2
+        x: 2899
+        y: 3499
+        width: 362
+        height: 362
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b57ce6a2982619e30800000000000000
+      internalID: 4508493043236521819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_43
+      rect:
+        serializedVersion: 2
+        x: 3539
+        y: 3499
+        width: 362
+        height: 362
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5253e10fdc82c800800000000000000
+      internalID: 631221787222561374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_44
+      rect:
+        serializedVersion: 2
+        x: 4179
+        y: 3499
+        width: 362
+        height: 342
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb46faf8d6cfdbe00800000000000000
+      internalID: 1062282634621576383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_45
+      rect:
+        serializedVersion: 2
+        x: 4819
+        y: 3499
+        width: 362
+        height: 342
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eeac624fd191bad0800000000000000
+      internalID: -2688207114485322011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_46
+      rect:
+        serializedVersion: 2
+        x: 5239
+        y: 3619
+        width: 502
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a5ddff5f112ad0d0800000000000000
+      internalID: -3397366550259444313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_47
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 2959
+        width: 282
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b307feacf239266d0800000000000000
+      internalID: -2998672568397893573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_48
+      rect:
+        serializedVersion: 2
+        x: 1619
+        y: 2839
+        width: 362
+        height: 402
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29d7d1e012feb7d40800000000000000
+      internalID: 5583319088305634706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_49
+      rect:
+        serializedVersion: 2
+        x: 2259
+        y: 2859
+        width: 362
+        height: 362
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 605a26ba6c9709b20800000000000000
+      internalID: 3139142834463089926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_50
+      rect:
+        serializedVersion: 2
+        x: 2899
+        y: 2859
+        width: 362
+        height: 362
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa67a37ff738cce30800000000000000
+      internalID: 4525136311232394922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_51
+      rect:
+        serializedVersion: 2
+        x: 3539
+        y: 2859
+        width: 362
+        height: 362
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dac814ae888e32af0800000000000000
+      internalID: -422238265299333971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_52
+      rect:
+        serializedVersion: 2
+        x: 4179
+        y: 2859
+        width: 362
+        height: 342
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6fe4a2e48008cca0800000000000000
+      internalID: -5996542333105672340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_53
+      rect:
+        serializedVersion: 2
+        x: 4819
+        y: 2859
+        width: 362
+        height: 342
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89a0f5ced7c3db140800000000000000
+      internalID: 4737008894597859992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_54
+      rect:
+        serializedVersion: 2
+        x: 5239
+        y: 2979
+        width: 462
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdcec75c9cbb839d0800000000000000
+      internalID: -2794277093507273509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_55
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 2279
+        width: 322
+        height: 322
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96362e1f733c374b0800000000000000
+      internalID: -5443792879512034455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_56
+      rect:
+        serializedVersion: 2
+        x: 1239
+        y: 2319
+        width: 322
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c93f5076dedcf7f40800000000000000
+      internalID: 5728523670557946780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_57
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 2479
+        width: 82
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1d5db205a22863f0800000000000000
+      internalID: -907437232804242148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_58
+      rect:
+        serializedVersion: 2
+        x: 1619
+        y: 2199
+        width: 362
+        height: 402
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28f6de34e65bf1e50800000000000000
+      internalID: 6782339049033920386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_59
+      rect:
+        serializedVersion: 2
+        x: 2259
+        y: 2219
+        width: 362
+        height: 362
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39f8e129585fffb60800000000000000
+      internalID: 7782208635150438291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_60
+      rect:
+        serializedVersion: 2
+        x: 2899
+        y: 2219
+        width: 362
+        height: 362
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f337d1fd8db478090800000000000000
+      internalID: -8032368015563721921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_61
+      rect:
+        serializedVersion: 2
+        x: 3539
+        y: 2219
+        width: 362
+        height: 362
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2bc1193a4ba4fe00800000000000000
+      internalID: 1077674546121788204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_62
+      rect:
+        serializedVersion: 2
+        x: 4179
+        y: 2219
+        width: 362
+        height: 342
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b042f95a440548af0800000000000000
+      internalID: -395102611535092725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_63
+      rect:
+        serializedVersion: 2
+        x: 4819
+        y: 2219
+        width: 362
+        height: 342
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b030a1703ff98030800000000000000
+      internalID: 3497607169159737528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_64
+      rect:
+        serializedVersion: 2
+        x: 5239
+        y: 2339
+        width: 342
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc4272debaa7793a0800000000000000
+      internalID: -6658718645207227187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_65
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 2019
+        width: 422
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d042a5e57bb4ac840800000000000000
+      internalID: 5245087966960428045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_66
+      rect:
+        serializedVersion: 2
+        x: 1239
+        y: 1679
+        width: 322
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79eb78faa2eb54d00800000000000000
+      internalID: 956379586428911255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_67
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 1839
+        width: 82
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87858aa2f772019e0800000000000000
+      internalID: -1652777636114966408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_68
+      rect:
+        serializedVersion: 2
+        x: 1619
+        y: 1559
+        width: 362
+        height: 402
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26e3a7f4ddf851ea0800000000000000
+      internalID: -5902653555915211166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_69
+      rect:
+        serializedVersion: 2
+        x: 2259
+        y: 1579
+        width: 362
+        height: 362
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbfb3176d5e9d9000800000000000000
+      internalID: 44365695342067643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_70
+      rect:
+        serializedVersion: 2
+        x: 2899
+        y: 1579
+        width: 362
+        height: 362
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a125f67299c35feb0800000000000000
+      internalID: -4686773208719863270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_71
+      rect:
+        serializedVersion: 2
+        x: 3539
+        y: 1579
+        width: 362
+        height: 362
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fb5d9e7cb54102b0800000000000000
+      internalID: -5620134184101258253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_72
+      rect:
+        serializedVersion: 2
+        x: 4179
+        y: 1579
+        width: 362
+        height: 342
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f98af12f86f851f0800000000000000
+      internalID: -1055823018007557639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_73
+      rect:
+        serializedVersion: 2
+        x: 4819
+        y: 1579
+        width: 362
+        height: 342
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99fe19b5a31ecb280800000000000000
+      internalID: -9026091912396673127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_74
+      rect:
+        serializedVersion: 2
+        x: 5239
+        y: 1699
+        width: 562
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f2aca1eee6afb950800000000000000
+      internalID: 6467071134845936371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_75
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 1039
+        width: 282
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eef79c3d07d3ea70800000000000000
+      internalID: 8855157744191667945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_76
+      rect:
+        serializedVersion: 2
+        x: 1619
+        y: 919
+        width: 382
+        height: 402
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9321f31c29da5150800000000000000
+      internalID: 5862236648312480667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_77
+      rect:
+        serializedVersion: 2
+        x: 2259
+        y: 919
+        width: 362
+        height: 402
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd7855fefc343aed0800000000000000
+      internalID: -2404003215733061668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_78
+      rect:
+        serializedVersion: 2
+        x: 2899
+        y: 939
+        width: 362
+        height: 362
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83707f2c4b0802f00800000000000000
+      internalID: 1090012623677097784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_79
+      rect:
+        serializedVersion: 2
+        x: 3539
+        y: 939
+        width: 362
+        height: 362
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb11e6b5457104b50800000000000000
+      internalID: 6575281107039556030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_80
+      rect:
+        serializedVersion: 2
+        x: 4179
+        y: 939
+        width: 362
+        height: 342
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09d75d3fcb29154b0800000000000000
+      internalID: -5453416333526598256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_81
+      rect:
+        serializedVersion: 2
+        x: 4819
+        y: 939
+        width: 362
+        height: 362
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27cc5c8755ac6f510800000000000000
+      internalID: 1582674787514567794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AllTools XL- SnowHex_82
+      rect:
+        serializedVersion: 2
+        x: 5239
+        y: 1059
+        width: 562
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3913479ce111cce90800000000000000
+      internalID: -7004204496541437549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      AllTools XL- SnowHex_0: 7175510402520853205
+      AllTools XL- SnowHex_1: -6096079877913606472
+      AllTools XL- SnowHex_10: 5069571467651867277
+      AllTools XL- SnowHex_11: 2057588762372915321
+      AllTools XL- SnowHex_12: 3365346363958390271
+      AllTools XL- SnowHex_13: -2310862403023606514
+      AllTools XL- SnowHex_14: -5016395841086205931
+      AllTools XL- SnowHex_15: 5070237121041094940
+      AllTools XL- SnowHex_16: -5721166671802642293
+      AllTools XL- SnowHex_17: 4926304362752954316
+      AllTools XL- SnowHex_18: -7414699591728236754
+      AllTools XL- SnowHex_19: 1518763214348233337
+      AllTools XL- SnowHex_2: 3032421894126447423
+      AllTools XL- SnowHex_20: -7937527744932126026
+      AllTools XL- SnowHex_21: 7526941263871311131
+      AllTools XL- SnowHex_22: -6029296202305911850
+      AllTools XL- SnowHex_23: -3595393508876321474
+      AllTools XL- SnowHex_24: 14404859602971486
+      AllTools XL- SnowHex_25: 3428000148272309156
+      AllTools XL- SnowHex_26: 4670053655024873160
+      AllTools XL- SnowHex_27: -1608750237950628614
+      AllTools XL- SnowHex_28: -3408683243363935788
+      AllTools XL- SnowHex_29: 9136453500349997723
+      AllTools XL- SnowHex_3: 7542724068052285565
+      AllTools XL- SnowHex_30: -3862335306348058117
+      AllTools XL- SnowHex_31: 4476116061752104415
+      AllTools XL- SnowHex_32: -8139972184261507007
+      AllTools XL- SnowHex_33: 5360229099467980814
+      AllTools XL- SnowHex_34: 2885936705315106175
+      AllTools XL- SnowHex_35: 5079136430862773871
+      AllTools XL- SnowHex_36: -2426938459506678521
+      AllTools XL- SnowHex_37: 1425783421326780187
+      AllTools XL- SnowHex_38: 4200962985442201586
+      AllTools XL- SnowHex_39: -3588901138695156564
+      AllTools XL- SnowHex_4: -4395209667177013542
+      AllTools XL- SnowHex_40: -7613924529478870788
+      AllTools XL- SnowHex_41: 6498128472357516551
+      AllTools XL- SnowHex_42: 4508493043236521819
+      AllTools XL- SnowHex_43: 631221787222561374
+      AllTools XL- SnowHex_44: 1062282634621576383
+      AllTools XL- SnowHex_45: -2688207114485322011
+      AllTools XL- SnowHex_46: -3397366550259444313
+      AllTools XL- SnowHex_47: -2998672568397893573
+      AllTools XL- SnowHex_48: 5583319088305634706
+      AllTools XL- SnowHex_49: 3139142834463089926
+      AllTools XL- SnowHex_5: -8517041662586368544
+      AllTools XL- SnowHex_50: 4525136311232394922
+      AllTools XL- SnowHex_51: -422238265299333971
+      AllTools XL- SnowHex_52: -5996542333105672340
+      AllTools XL- SnowHex_53: 4737008894597859992
+      AllTools XL- SnowHex_54: -2794277093507273509
+      AllTools XL- SnowHex_55: -5443792879512034455
+      AllTools XL- SnowHex_56: 5728523670557946780
+      AllTools XL- SnowHex_57: -907437232804242148
+      AllTools XL- SnowHex_58: 6782339049033920386
+      AllTools XL- SnowHex_59: 7782208635150438291
+      AllTools XL- SnowHex_6: 1291116559894582920
+      AllTools XL- SnowHex_60: -8032368015563721921
+      AllTools XL- SnowHex_61: 1077674546121788204
+      AllTools XL- SnowHex_62: -395102611535092725
+      AllTools XL- SnowHex_63: 3497607169159737528
+      AllTools XL- SnowHex_64: -6658718645207227187
+      AllTools XL- SnowHex_65: 5245087966960428045
+      AllTools XL- SnowHex_66: 956379586428911255
+      AllTools XL- SnowHex_67: -1652777636114966408
+      AllTools XL- SnowHex_68: -5902653555915211166
+      AllTools XL- SnowHex_69: 44365695342067643
+      AllTools XL- SnowHex_7: -3012080675880489856
+      AllTools XL- SnowHex_70: -4686773208719863270
+      AllTools XL- SnowHex_71: -5620134184101258253
+      AllTools XL- SnowHex_72: -1055823018007557639
+      AllTools XL- SnowHex_73: -9026091912396673127
+      AllTools XL- SnowHex_74: 6467071134845936371
+      AllTools XL- SnowHex_75: 8855157744191667945
+      AllTools XL- SnowHex_76: 5862236648312480667
+      AllTools XL- SnowHex_77: -2404003215733061668
+      AllTools XL- SnowHex_78: 1090012623677097784
+      AllTools XL- SnowHex_79: 6575281107039556030
+      AllTools XL- SnowHex_8: 5980451565489496019
+      AllTools XL- SnowHex_80: -5453416333526598256
+      AllTools XL- SnowHex_81: 1582674787514567794
+      AllTools XL- SnowHex_82: -7004204496541437549
+      AllTools XL- SnowHex_9: -1711168638718746995
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

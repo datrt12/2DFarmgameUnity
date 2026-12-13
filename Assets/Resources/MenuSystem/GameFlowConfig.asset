@@ -1,0 +1,95 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 443c41c884e858f42b8584649dc28f1c, type: 3}
+  m_Name: GameFlowConfig
+  m_EditorClassIdentifier: Assembly-CSharp::FarmGame.MenuSystem.GameFlowConfig
+  gameTitleVi: "N\xD4NG TR\u1EA0I VUI V\u1EBA"
+  gameTitleEn: HARVEST VALLEY
+  versionLabel: v1.0
+  mainMenuScenePath: Assets/Scenes/MainMenu.unity
+  mainMenuSceneName: MainMenu
+  tutorialScenePath: Assets/Scenes/TutorialIntro.unity
+  firstGameplayScenePath: Assets/Vung1.unity
+  panel: {fileID: 21300000, guid: 201186bbdde4a5346b4759e8752ab44f, type: 3}
+  inset: {fileID: 21300000, guid: 18527c9f7fe95af48951ad0a7ecf901a, type: 3}
+  tooltip: {fileID: 21300000, guid: 58b4ae3e3dde0b34baa6808aadfb4e23, type: 3}
+  focusFrame: {fileID: 21300000, guid: ba18b25e47793e54cb7c1f598e029384, type: 3}
+  separatorH: {fileID: 21300000, guid: 2a415c0bb743ed9488d5949001f55053, type: 3}
+  separatorV: {fileID: 21300000, guid: f9809a3c2412b1947b6ca64a118e321c, type: 3}
+  buttonNormal: {fileID: 21300000, guid: f79a572d441a6fa4d81e44989a2294f6, type: 3}
+  buttonHover: {fileID: 21300000, guid: 5f6c711826000c540a59ab4e84b35f2e, type: 3}
+  buttonPressed: {fileID: 21300000, guid: e5c8667c928a18a48886e5874e8a14a6, type: 3}
+  buttonDisabled: {fileID: 21300000, guid: 3c6bb8cbf3783e6479f900fbf8c05176, type: 3}
+  accentButtonNormal: {fileID: 21300000, guid: 952450e334d8cc84a81aa4a6ddbcd5e2, type: 3}
+  accentButtonHover: {fileID: 21300000, guid: 030e14ef3c0d09740a1ec9ef35a8b448, type: 3}
+  accentButtonPressed: {fileID: 21300000, guid: 63f979357b2b4af4ca1a338c6d1d44cd, type: 3}
+  dangerButtonNormal: {fileID: 21300000, guid: 37ed20fe6e8e0cd49921c6a3765ef1c9, type: 3}
+  dangerButtonHover: {fileID: 21300000, guid: 17f896d0395bd1340b80bb1c42309006, type: 3}
+  dangerButtonPressed: {fileID: 21300000, guid: 09400dea34b51cb40b58119826e0e7c2, type: 3}
+  closeNormal: {fileID: 21300000, guid: 5b275cf19de7ba64f84c2ad9b7f38a86, type: 3}
+  closeHover: {fileID: 21300000, guid: 0e2019aa28d1c2444b96f6dd8df4b0ae, type: 3}
+  closePressed: {fileID: 21300000, guid: 58c938ca358d93746a59302a4463d256, type: 3}
+  tabSelected: {fileID: 21300000, guid: b414eba0a864b8049bb338f6279771c2, type: 3}
+  tabUnselected: {fileID: 21300000, guid: 75f77cf352794fc4c88bfbd7fd8c2e3f, type: 3}
+  tabHover: {fileID: 21300000, guid: 1017f1eddc995a14c9cd8e81f95919cc, type: 3}
+  tabDisabled: {fileID: 21300000, guid: 28f19cd5c9ac06047943dbfcce324f86, type: 3}
+  checkboxOn: {fileID: 21300000, guid: a59dcef698eb7854699453a52afc6a11, type: 3}
+  checkboxOff: {fileID: 21300000, guid: 768a76600da234d4bb6420716a3510ac, type: 3}
+  toggleOn: {fileID: 21300000, guid: 799860767da3beb49ad0817a13bd5565, type: 3}
+  toggleOff: {fileID: 21300000, guid: a116c29bc55d4e646b7996b0ee95208b, type: 3}
+  radioOn: {fileID: 21300000, guid: de6a3312c3ec20a4cb36707afb6e491a, type: 3}
+  radioOff: {fileID: 21300000, guid: eab96e91e63912a4a8198555621f88ea, type: 3}
+  sliderGrabberNormal: {fileID: 21300000, guid: e04edc796e71685498942ab5458c77bc, type: 3}
+  sliderGrabberHover: {fileID: 21300000, guid: fa92621d854d2b84caae6d3dfc737783, type: 3}
+  barFill: {fileID: 21300000, guid: 1f5efb7f046dc064f9a92e54a5e21711, type: 3}
+  scrollThumbNormal: {fileID: 21300000, guid: cd3b5871932da4a4d9d093dda5b5ea03, type: 3}
+  scrollThumbHover: {fileID: 21300000, guid: d8fff062458c6e44e9363408674e1629, type: 3}
+  scrollThumbPressed: {fileID: 21300000, guid: ab536df76e148de41ae98e01b4ebd1f2, type: 3}
+  slot: {fileID: 21300000, guid: e6be493d0d5c3434a81618c1d89ddefc, type: 3}
+  slotHover: {fileID: 21300000, guid: a330a9f4ecac7624a80cc61486be573b, type: 3}
+  slotSelected: {fileID: 21300000, guid: c0b83b2293c2c0b4691dc4003f503c0d, type: 3}
+  arrowLeft: {fileID: 21300000, guid: c85501ecdc48809439316ba404f67e74, type: 3}
+  arrowRight: {fileID: 21300000, guid: 5e7a5a1cddfcd6c46b3d44c5c28703ab, type: 3}
+  arrowUp: {fileID: 21300000, guid: 0821dc9360dca7345a85af20b9382641, type: 3}
+  arrowDown: {fileID: 21300000, guid: bec548cf4de2e8c47ad13a1dee71692a, type: 3}
+  coinIcon: {fileID: 8351310047346322849, guid: 62dfb116a53d8d448b09bd2875f15ae1, type: 3}
+  wheatIcon: {fileID: 21300000, guid: 4a08714fbb3b1e34abb111bc9386fa95, type: 3}
+  leafIcon: {fileID: 21300000, guid: 189ce6a28c0581a41b03d534c9b8959e, type: 3}
+  hoeIcon: {fileID: 21300000, guid: 0ec2eb4cb58cc4f4c85352a6eb9ed92c, type: 3}
+  clockIcon: {fileID: -3628712810899296828, guid: 78d2ddb8066750c449d5595a6d353364, type: 3}
+  parchmentPanel: {fileID: 21300000, guid: e06f5d88917ff7a4892848789b90230a, type: 3}
+  walnutFrame: {fileID: 21300000, guid: e2c9bd2106d96e94d933ea2c798aae5b, type: 3}
+  logoWoodPlaque: {fileID: 21300000, guid: 622dfd3ce5c1efc47a7ce51e64b60e26, type: 3}
+  logoScrollRibbon: {fileID: 21300000, guid: 7ec4ca653613374469a8eb824f178e97, type: 3}
+  menuWoodFrame: {fileID: 21300000, guid: 9844084f9bc7a6746b910b127accc003, type: 3}
+  logoStarIcon: {fileID: 21300000, guid: d2691a57538fa9d4bb9d4650936cc844, type: 3}
+  logoSmallStarIcon: {fileID: 21300000, guid: 4d0e65cb1afefdd4cbd6aa71cafa2823, type: 3}
+  logoSunflowerIcon: {fileID: 21300000, guid: 44cc67c82670036478aa46b5bbe492d8, type: 3}
+  logoPumpkinIcon: {fileID: 21300000, guid: da527abc9a131b54bb5be1f4b132322e, type: 3}
+  logoOakLeafIcon: {fileID: 21300000, guid: 189ce6a28c0581a41b03d534c9b8959e, type: 3}
+  logoMapleLeafIcon: {fileID: 21300000, guid: 70f4acfdc1f1c1241bab146109d3c223, type: 3}
+  logoStartIcon: {fileID: 21300000, guid: 9dd3e239f062fdd4ea89da646df2c9ca, type: 3}
+  logoLoadIcon: {fileID: 21300000, guid: 07ba485454e19f94c88b60244e00231d, type: 3}
+  logoExitIcon: {fileID: 21300000, guid: dbb819b42b6d5334ca6bee1cc43b024c, type: 3}
+  cursorNormal: {fileID: 2800000, guid: 1802edb02b4c7c7458b5e24090fdbadd, type: 3}
+  cursorHover: {fileID: 2800000, guid: fd17c8d6483a6e548adb585802a8c16c, type: 3}
+  cursorPressed: {fileID: 2800000, guid: fe88b9efd5f114e4f910d88e863ac1bd, type: 3}
+  audioMixer: {fileID: 24100000, guid: 2e013ab115b544343bc9740a263fdfe6, type: 2}
+  menuBgm: {fileID: 8300000, guid: 0b9a1c9b770330c45bd11218ebd586b8, type: 3}
+  sfxHover: {fileID: 8300000, guid: 314d9d5b84eb57740a7f9d8c6b443485, type: 3}
+  sfxClick: {fileID: 8300000, guid: 8930085db80714549b9d1256ec4f99a9, type: 3}
+  sfxOpen: {fileID: 8300000, guid: 9e3ae75a0ebfe854293b38e715671b15, type: 3}
+  sfxClose: {fileID: 8300000, guid: 1c7dc1d16f38f53428a3bbd196943b93, type: 3}
+  sfxConfirm: {fileID: 8300000, guid: 400f4ebbf5deb7740b21ccdff83b837e, type: 3}
+  sfxCancel: {fileID: 8300000, guid: 5e9777ca14a5aa845820a4eaf90931d2, type: 3}
+  sfxSave: {fileID: 8300000, guid: 49a88657f3a344d4095fde642d8b86e6, type: 3}
+  sfxError: {fileID: 8300000, guid: a667e51d651cf434c846941d86bc74e9, type: 3}

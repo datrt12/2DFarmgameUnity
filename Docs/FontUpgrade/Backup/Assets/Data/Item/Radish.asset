@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 707c5d3807643ef448927b1966877d29, type: 3}
+  m_Name: Radish
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  itemID: radish
+  itemName: "C\u1EE7 c\u1EA3i \u0111\u1ECF"
+  icon: {fileID: 5721182865851055489, guid: f83183d6f9e54c54bb69387212130496, type: 3}
+  description: "C\u1EE7 c\u1EA3i \u0111\u1ECF \u0111\xE3 ch\xEDn, s\u1EB5n s\xE0ng
+    s\u1EED d\u1EE5ng ho\u1EB7c trao \u0111\u1ED5i."
+  maxStack: 99
+  collectablePrefab: {fileID: 0}
+  itemCategory: 0
+  toolType: 0
+  buyPrice: 0
+  sellPrice: 0

@@ -1,0 +1,157 @@
+@startuml
+!include _style.iuml
+hide circle
+hide methods
+skinparam linetype polyline
+skinparam nodesep 38
+skinparam ranksep 52
+
+title BIỂU ĐỒ ERD — TẦNG DỮ LIỆU CẤU HÌNH TRÒ CHƠI (SCRIPTABLEOBJECT)
+
+together {
+  entity "ShopCatalogData" as ShopCat {
+    * **shopId** : string <<PK>>
+    --
+    shopTitle : string
+    npcDisplayName : string
+    shopType : NPCShopType
+    enforceOperatingHours : bool
+  }
+
+  entity "ToolUpgradeConfig" as UpCfg {
+    * **configId** : string <<PK>>
+    --
+    blacksmithName : string
+    defaultUpgradeDays : int
+  }
+
+  entity "AnimalDatabase" as AniDB {
+    * **resourcePath** : string <<PK>>
+    --
+    maxFriendship : int (1000)
+    hayItemID : string <<FK>>
+  }
+
+  entity "FishingDatabase" as FishDB {
+    * **resourcePath** : string <<PK>>
+    --
+    maniaDatabase : FishingManiaDatabase
+  }
+}
+
+together {
+  entity "ShopCatalogEntry" as ShopEntry {
+    * **shopId** : string <<PK, FK>>
+    * **itemID** : string <<PK, FK>>
+    --
+    categoryOverride : ShopItemGroup
+    seasonRestricted : bool
+    allowedSeasons : SeasonType[]
+    active : bool
+  }
+
+  entity "ToolUpgradeLine" as UpLine {
+    * **toolType** : UpgradeableToolType <<PK>>
+    --
+    baseVietnameseName : string
+    tierItems[0..4] : ItemData <<FK>>
+  }
+
+  entity "ToolUpgradeStepConfig" as UpStep {
+    * **fromTier** : ToolUpgradeTier <<PK>>
+    * **toTier** : ToolUpgradeTier <<PK>>
+    --
+    requiredMaterialID : string <<FK>>
+    materialCount : int
+    goldCost : int
+  }
+
+  entity "AnimalSpeciesConfig" as AniCfg {
+    * **species** : AnimalSpeciesId <<PK>>
+    --
+    displayName : string
+    isLargeAnimal : bool
+    harvestMode : AnimalHarvestMode
+    baseProductID : string <<FK>>
+    deluxeProductID : string <<FK>>
+  }
+
+  entity "FishEntry" as Fish {
+    * **fishId** : string <<PK>>
+    --
+    displayName : string
+    itemID : string <<FK>>
+    rarity : FishRarity
+    behavior : FishBehaviorType
+    allowedSeasons : Spring..Winter
+    requireRain : bool
+  }
+}
+
+entity "ItemData" as Item {
+  * **itemID** : string <<PK>>
+  --
+  itemName : string
+  itemCategory : ItemCategory
+  toolType : ToolType
+  maxStack : int
+  buyPrice / sellPrice : int
+  cannotSell : bool
+  shopGroup : ShopItemGroup
+  equipment : ToolDefinition <<FK>>
+}
+
+together {
+  entity "ToolDefinition" as ToolDef {
+    * **toolDefId** : string <<PK>>
+    --
+    tier : EquipmentTier
+    power : int
+    reach / duration : float
+    energyCost : int
+  }
+
+  entity "WeaponData" as Weapon {
+    * **itemID** : string <<PK, FK>>
+    --
+    damage : int
+    attackDuration : float
+    range : float
+    critChance : float
+    comboSteps : int
+  }
+
+  entity "CropData" as Crop {
+    * **cropID** : string <<PK>>
+    --
+    cropName : string
+    seedItemID : string <<FK>>
+    harvestItemID : string <<FK>>
+    stageDuration : float
+    requireWaterToGrow : bool
+    regrowsAfterHarvest : bool
+    growSeasons : Spring/Sum/Aut/Win
+    allowInGreenhouse : bool
+    harvestAmount : int
+  }
+}
+
+ShopCat ||--|{ ShopEntry : "gồm mặt hàng"
+ShopEntry }o--|| Item : "tham chiếu"
+
+UpCfg ||--|{ UpLine : "7 dòng"
+UpCfg ||--|{ UpStep : "4 bước"
+UpLine }o--|{ Item : "5 bậc công cụ"
+UpStep }o--|| Item : "5 thỏi kim loại"
+
+AniDB ||--|{ AniCfg : "9 loài"
+AniCfg }o--|| Item : "sản phẩm\n(thường/cao cấp)"
+
+FishDB ||--|{ Fish : "24 loài"
+Fish }o--|| Item : "vật phẩm cá"
+
+Item }o--o| ToolDef : "gắn thông số"
+Item ||--o| Weapon : "kế thừa (IS-A)"
+Item ||--o{ Crop : "seedItem /\nharvestItem"
+
+@enduml

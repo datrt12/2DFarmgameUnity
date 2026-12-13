@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 707c5d3807643ef448927b1966877d29, type: 3}
+  m_Name: snowhex_wood_hoe
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  equipment: {fileID: 11400000, guid: 0ac35992c46b92e40b3b8ec99fb7e97c, type: 2}
+  itemID: snowhex_wood_hoe
+  itemName: "Cu\u1ED1c \u0111\u1EA5t \xB7 Wood"
+  icon: {fileID: 21300000, guid: 4d79f73e42405344fae35e9dbae3643e, type: 3}
+  description: "Cu\u1ED1c \u0111\u1EA5t h\u1EE3p l\u1EC7. Gi\u1EEF chu\u1ED9t tr\xE1i
+    r\u1ED3i th\u1EA3 \u0111\u1EC3 cu\u1ED1c r\u1ED9ng t\u1EEB c\u1EA5p Silver."
+  maxStack: 1
+  collectablePrefab: {fileID: 7971735493982927994, guid: a355168355760434686219b069bb65ed, type: 3}
+  itemCategory: 1
+  toolType: 1
+  buyPrice: 0
+  sellPrice: 50

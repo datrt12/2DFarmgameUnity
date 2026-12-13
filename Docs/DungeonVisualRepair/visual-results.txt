@@ -1,0 +1,18 @@
+PASS: 17 visual and interaction checks
+Authored animated entrance exists in farm
+Door changes frame before scene transition
+Door opening locks player input
+Opening reaches the penultimate authored door frame
+Animated gate preserves inventory, money and vitals
+Start actual attack Up
+Stable sword sprite and uniform scale Up
+Start actual attack Down
+Stable sword sprite and uniform scale Down
+Start actual attack Left
+Stable sword sprite and uniform scale Left
+Start actual attack Right
+Stable sword sprite and uniform scale Right
+Real E key at downstairs travels to floor 2
+Stairs retain all inventory slots
+Normal dungeon exit returns to authored farm point
+Normal exit preserves every item, allowing existing farm pickup at return point

@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e748c3c27310bf64dbd1d71403852475, type: 3}
+  m_Name: RadishCrop
+  m_EditorClassIdentifier: Assembly-CSharp::CropData
+  cropID: crop_radish
+  cropName: "C\u1EE7 c\u1EA3i \u0111\u1ECF"
+  englishName: Radish
+  seedItem: {fileID: 11400000, guid: 575e143aaee041898c6a2203f0bcd395, type: 2}
+  growthSprites:
+  - {fileID: 21300000, guid: b894d64b9e8c39c49ad135c2207e2e84, type: 3}
+  - {fileID: 21300000, guid: 0cec438619320d843967d06462a1c9c4, type: 3}
+  - {fileID: 21300000, guid: c2da1c8e9e45ae543bb8c000e07e793f, type: 3}
+  - {fileID: 21300000, guid: 96f5f532bd8a4f84bb4753014330699f, type: 3}
+  - {fileID: 21300000, guid: 52546b586a7057d4ab20c23a89c19d5f, type: 3}
+  stageDuration: 2160
+  legacyStageSeconds: 3
+  requireWaterToGrow: 1
+  regrowsAfterHarvest: 0
+  regrowDurationMinutes: 4320
+  regrowSprite: {fileID: 0}
+  growInSpring: 0
+  growInSummer: 1
+  growInAutumn: 0
+  growInWinter: 0
+  allowInGreenhouse: 1
+  harvestItem: {fileID: 11400000, guid: 3835cb3564953914990a78821c726e9f, type: 2}
+  harvestAmount: 1
+  matureDropDelay: 0

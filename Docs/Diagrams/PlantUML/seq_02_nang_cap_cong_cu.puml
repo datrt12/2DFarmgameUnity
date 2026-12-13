@@ -1,0 +1,43 @@
+@startuml
+!include _style.iuml
+autonumber "<b>[00]</b> "
+
+title BIỂU ĐỒ TUẦN TỰ — GỬI RÈN VÀ NHẬN NÂNG CẤP CÔNG CỤ TẠI LÒ RÈN
+
+actor "Người chơi" as P
+participant "Giao diện Lò Rèn\n(Blacksmith / UI)" as UI
+participant "Quản lý nâng cấp\n(ToolUpgradeManager)" as TUM
+participant "Túi đồ & Tiền tệ\n(Inventory / Currency)" as Inv
+participant "Đồng hồ trò chơi\n(FarmGameTime)" as Clock
+
+== Giai đoạn 1: Gửi đơn nâng cấp công cụ ==
+P -> UI : Tương tác Thợ rèn & mở thẻ Nâng cấp công cụ
+activate UI
+UI -> TUM : Lấy danh sách công cụ & kiểm tra đủ vàng, 5 thỏi kim loại
+TUM --> UI : Hiển thị thông tin 5 bậc nâng cấp hợp lệ
+
+P -> UI : Chọn công cụ & xác nhận gửi rèn
+UI -> TUM : Gửi yêu cầu nâng cấp công cụ
+activate TUM
+TUM -> Inv : Trừ vàng, trừ 5 thỏi kim loại & tạm giữ công cụ gốc
+Inv --> TUM : Xác nhận cập nhật túi đồ và tiền tệ
+TUM -> Clock : Lấy ngày hiện tại & hẹn hoàn thành sau 2 ngày lịch
+TUM --> UI : Tạo đơn rèn thành công & thông báo người chơi
+deactivate TUM
+deactivate UI
+
+== Giai đoạn 2: Sau 2 ngày lịch — Nhận công cụ bậc mới ==
+Clock -> TUM : Phát sự kiện chuyển ngày (DayChanged) đủ 2 ngày
+TUM -> TUM : Đánh dấu đơn rèn đã hoàn tất
+
+P -> UI : Quay lại Lò Rèn & chọn Nhận công cụ
+activate UI
+UI -> TUM : Yêu cầu nhận công cụ đã nâng cấp
+activate TUM
+TUM -> Inv : Kiểm tra chỗ trống & trả công cụ bậc mới vào túi đồ
+Inv --> TUM : Xác nhận thêm công cụ mới thành công
+TUM --> UI : Hoàn tất đơn rèn & thông báo người chơi
+deactivate TUM
+deactivate UI
+
+@enduml

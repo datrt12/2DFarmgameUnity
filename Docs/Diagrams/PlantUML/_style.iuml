@@ -1,0 +1,110 @@
+' Strict academic monochrome PlantUML theme (black borders, white background)
+skinparam monochrome true
+skinparam backgroundColor #FFFFFF
+skinparam dpi 240
+skinparam shadowing false
+skinparam roundcorner 6
+skinparam defaultFontName "Segoe UI"
+skinparam defaultFontSize 13
+skinparam defaultFontColor #000000
+
+skinparam title {
+  FontName "Segoe UI"
+  FontSize 16
+  FontStyle bold
+  FontColor #000000
+}
+
+' Use Case styling (pure white fill, black borders)
+skinparam actor {
+  BackgroundColor #FFFFFF
+  BorderColor #000000
+  BorderThickness 1.5
+  FontColor #000000
+  FontStyle bold
+}
+
+skinparam rectangle {
+  BackgroundColor #FFFFFF
+  BorderColor #000000
+  BorderThickness 1.4
+  FontColor #000000
+  FontStyle bold
+}
+
+skinparam package {
+  BackgroundColor #FFFFFF
+  BorderColor #000000
+  BorderThickness 1.2
+  FontColor #000000
+  FontStyle bold
+}
+
+skinparam usecase {
+  BackgroundColor #FFFFFF
+  BorderColor #000000
+  BorderThickness 1.3
+  FontColor #000000
+  FontSize 12
+}
+
+' Sequence styling (crisp black-on-white, generous readable font)
+skinparam sequence {
+  ArrowColor #000000
+  ArrowThickness 1.4
+  ArrowFontSize 14
+  ArrowFontColor #000000
+  LifeLineBorderColor #000000
+  LifeLineBackgroundColor #FFFFFF
+  ParticipantBorderColor #000000
+  ParticipantBackgroundColor #FFFFFF
+  ParticipantFontColor #000000
+  ParticipantFontStyle bold
+  ParticipantFontSize 14
+  ActorBorderColor #000000
+  ActorBackgroundColor #FFFFFF
+  ActorFontColor #000000
+  ActorFontStyle bold
+  ActorFontSize 14
+  BoxBorderColor #000000
+  BoxBackgroundColor #FFFFFF
+  GroupBorderColor #000000
+  GroupBorderThickness 1.2
+  GroupBackgroundColor #FFFFFF
+  GroupBodyBackgroundColor #FFFFFF
+  GroupHeaderFontColor #000000
+  GroupHeaderFontSize 13
+  GroupFontColor #000000
+  GroupFontSize 13
+  DividerBackgroundColor #FFFFFF
+  DividerBorderColor #000000
+  DividerBorderThickness 1.2
+  DividerFontColor #000000
+  DividerFontSize 13
+}
+
+skinparam note {
+  BackgroundColor #FFFFFF
+  BorderColor #000000
+  FontColor #000000
+  FontSize 12
+}
+
+' ERD / Entity styling (pure white fill, crisp black borders)
+skinparam class {
+  BackgroundColor #FFFFFF
+  BorderColor #000000
+  BorderThickness 1.4
+  HeaderBackgroundColor #FFFFFF
+  FontColor #000000
+  FontSize 12
+  AttributeFontSize 11
+  AttributeFontColor #000000
+}
+
+skinparam arrow {
+  Color #000000
+  Thickness 1.3
+  FontSize 11
+  FontColor #000000
+}

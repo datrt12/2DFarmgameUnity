@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e748c3c27310bf64dbd1d71403852475, type: 3}
+  m_Name: WheatCrop
+  m_EditorClassIdentifier: Assembly-CSharp::CropData
+  cropID: crop_wheat
+  cropName: "L\xFAa m\xEC"
+  englishName: Wheat
+  seedItem: {fileID: 11400000, guid: 97fb57ea9c354f0d9e5f6bdee77f93b7, type: 2}
+  growthSprites:
+  - {fileID: 21300000, guid: 94ec202ce75d22243ad59468ab26c3b9, type: 3}
+  - {fileID: 21300000, guid: f82da25df89aace4d956997cb1ebe4ab, type: 3}
+  - {fileID: 21300000, guid: 8277250f39dd3dc46ba81d788509ecfd, type: 3}
+  - {fileID: 21300000, guid: e10965382a82cd041aeb3405ba9a2cfd, type: 3}
+  - {fileID: 21300000, guid: 83349877df23833469c2f0cf7562c9a0, type: 3}
+  stageDuration: 1440
+  legacyStageSeconds: 3
+  requireWaterToGrow: 1
+  regrowsAfterHarvest: 0
+  regrowDurationMinutes: 4320
+  regrowSprite: {fileID: 0}
+  growInSpring: 0
+  growInSummer: 1
+  growInAutumn: 1
+  growInWinter: 0
+  allowInGreenhouse: 1
+  harvestItem: {fileID: 11400000, guid: a369302dc2b893642b75a31a7a90049d, type: 2}
+  harvestAmount: 1
+  matureDropDelay: 0
